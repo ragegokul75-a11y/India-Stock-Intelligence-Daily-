@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-25T16:05:52.679380+00:00",
+  "updated_at": "2026-11-25T16:05:53.233379+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE371P01015",
@@ -369,6 +369,15 @@
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=70/100)",
       "added_at": "2026-11-15T06:18:33.715976+00:00",
       "updated_at": "2026-11-25T16:05:49.443525+00:00"
+    },
+    {
+      "security_key": "NSE:id:INE385F01024",
+      "symbol": "SGMART",
+      "company_name": "SG MART LIMITED",
+      "added_by": "independent_judge",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
+      "added_at": "2026-11-25T16:05:53.233379+00:00",
+      "updated_at": "2026-11-25T16:05:53.233379+00:00"
     },
     {
       "security_key": "NSE:id:INE0RYR01018",
