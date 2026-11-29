@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T06:35:30.402872+00:00",
+  "updated_at": "2026-11-29T06:35:33.714386+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE371P01015",
@@ -144,6 +144,15 @@
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=60/100)",
       "added_at": "2026-11-20T15:40:45.118680+00:00",
       "updated_at": "2026-11-29T06:35:28.826533+00:00"
+    },
+    {
+      "security_key": "NSE:id:INE705X01026",
+      "symbol": "GOYALALUM",
+      "company_name": "GOYAL ALUMINIUMS LIMITED",
+      "added_by": "independent_judge",
+      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=58/100)",
+      "added_at": "2026-11-29T06:35:33.714386+00:00",
+      "updated_at": "2026-11-29T06:35:33.714386+00:00"
     },
     {
       "security_key": "NSE:id:INE0HOQ01053",
