@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T13:52:58.962916+00:00",
+  "updated_at": "2026-12-03T13:53:01.048531+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE371P01015",
@@ -144,6 +144,15 @@
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=65/100)",
       "added_at": "2026-11-16T14:36:31.521835+00:00",
       "updated_at": "2026-12-03T13:52:44.598319+00:00"
+    },
+    {
+      "security_key": "NSE:id:INE0R9I01021",
+      "symbol": "ENSER",
+      "company_name": "ENSER COMMUNICATIONS LTD",
+      "added_by": "independent_judge",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=83/100)",
+      "added_at": "2026-12-03T13:53:01.047307+00:00",
+      "updated_at": "2026-12-03T13:53:01.047307+00:00"
     },
     {
       "security_key": "NSE:id:INE0RHD01013",
