@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T13:52:54.991853+00:00",
+  "updated_at": "2026-12-03T13:52:58.962916+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE371P01015",
@@ -423,6 +423,15 @@
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
       "added_at": "2026-11-25T16:05:53.233379+00:00",
       "updated_at": "2026-12-03T13:52:50.758833+00:00"
+    },
+    {
+      "security_key": "NSE:id:INE0SN801015",
+      "symbol": "SILKY",
+      "company_name": "SILKY OVERSEAS LIMITED",
+      "added_by": "independent_judge",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=79/100)",
+      "added_at": "2026-12-03T13:52:58.962916+00:00",
+      "updated_at": "2026-12-03T13:52:58.962916+00:00"
     },
     {
       "security_key": "NSE:id:INE0RYR01018",
