@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T13:52:51.802765+00:00",
+  "updated_at": "2026-12-03T13:52:54.991853+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE371P01015",
@@ -450,6 +450,15 @@
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=76/100)",
       "added_at": "2026-11-15T06:18:33.367280+00:00",
       "updated_at": "2026-12-03T13:52:50.966686+00:00"
+    },
+    {
+      "security_key": "NSE:id:INE152A01029",
+      "symbol": "THERMAX",
+      "company_name": "THERMAX LTD",
+      "added_by": "independent_judge",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=69/100)",
+      "added_at": "2026-12-03T13:52:54.991853+00:00",
+      "updated_at": "2026-12-03T13:52:54.991853+00:00"
     },
     {
       "security_key": "NSE:id:INE332A01027",
