@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T13:52:49.398932+00:00",
+  "updated_at": "2026-12-03T13:52:51.802765+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE371P01015",
@@ -375,18 +375,18 @@
       "symbol": "PAYTM",
       "company_name": "ONE 97 COMMUNICATIONS LTD",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=86/100)",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=83/100)",
       "added_at": "2026-11-19T12:37:13.940985+00:00",
-      "updated_at": "2026-11-30T15:07:23.635483+00:00"
+      "updated_at": "2026-12-03T13:52:49.852983+00:00"
     },
     {
       "security_key": "NSE:id:INE418E01018",
       "symbol": "PERMAGN",
       "company_name": "PERMANENT MAGNETS LTD.",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=89/100)",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
       "added_at": "2026-11-24T14:26:41.431415+00:00",
-      "updated_at": "2026-11-30T15:07:23.676487+00:00"
+      "updated_at": "2026-12-03T13:52:50.214986+00:00"
     },
     {
       "security_key": "NSE:id:INE07Y701011",
@@ -395,7 +395,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
       "added_at": "2026-11-15T06:18:33.441886+00:00",
-      "updated_at": "2026-11-30T15:07:23.731952+00:00"
+      "updated_at": "2026-12-03T13:52:50.422878+00:00"
     },
     {
       "security_key": "NSE:id:INE002A01018",
@@ -413,7 +413,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=73/100)",
       "added_at": "2026-11-15T06:18:33.715976+00:00",
-      "updated_at": "2026-11-30T15:07:23.786740+00:00"
+      "updated_at": "2026-12-03T13:52:50.472965+00:00"
     },
     {
       "security_key": "NSE:id:INE385F01024",
@@ -422,7 +422,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
       "added_at": "2026-11-25T16:05:53.233379+00:00",
-      "updated_at": "2026-11-30T15:07:23.825221+00:00"
+      "updated_at": "2026-12-03T13:52:50.758833+00:00"
     },
     {
       "security_key": "NSE:id:INE0RYR01018",
@@ -431,7 +431,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
       "added_at": "2026-11-16T14:36:36.344109+00:00",
-      "updated_at": "2026-11-30T15:07:23.866557+00:00"
+      "updated_at": "2026-12-03T13:52:50.805294+00:00"
     },
     {
       "security_key": "NSE:id:INE467B01029",
@@ -447,18 +447,18 @@
       "symbol": "TDPOWERSYS",
       "company_name": "TD POWER SYSTEMS LTD.",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=79/100)",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=76/100)",
       "added_at": "2026-11-15T06:18:33.367280+00:00",
-      "updated_at": "2026-11-30T15:07:23.924663+00:00"
+      "updated_at": "2026-12-03T13:52:50.966686+00:00"
     },
     {
       "security_key": "NSE:id:INE332A01027",
       "symbol": "THOMASCOOK",
       "company_name": "THOMAS COOK (INDIA) LTD",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=88/100)",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=91/100)",
       "added_at": "2026-11-25T16:05:50.276882+00:00",
-      "updated_at": "2026-11-30T15:07:23.971957+00:00"
+      "updated_at": "2026-12-03T13:52:51.126742+00:00"
     },
     {
       "security_key": "NSE:id:INE0Q0M01015",
@@ -467,7 +467,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=57/100)",
       "added_at": "2026-11-19T12:37:19.693653+00:00",
-      "updated_at": "2026-11-30T15:07:24.010342+00:00"
+      "updated_at": "2026-12-03T13:52:51.510604+00:00"
     },
     {
       "security_key": "NSE:id:INE0OWX01025",
@@ -476,7 +476,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
       "added_at": "2026-11-15T06:18:34.167275+00:00",
-      "updated_at": "2026-11-30T15:07:24.048066+00:00"
+      "updated_at": "2026-12-03T13:52:51.801235+00:00"
     }
   ]
 }
