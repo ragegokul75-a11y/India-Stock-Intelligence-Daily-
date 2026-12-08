@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T13:14:53.968838+00:00",
+  "updated_at": "2026-12-08T13:14:54.788037+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE371P01015",
@@ -72,6 +72,15 @@
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=68/100)",
       "added_at": "2026-11-29T06:35:30.402872+00:00",
       "updated_at": "2026-12-08T13:14:49.939718+00:00"
+    },
+    {
+      "security_key": "NSE:id:INE465A01025",
+      "symbol": "BHARATFORG",
+      "company_name": "BHARAT FORGE LTD",
+      "added_by": "independent_judge",
+      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=55/100)",
+      "added_at": "2026-12-08T13:14:54.788037+00:00",
+      "updated_at": "2026-12-08T13:14:54.788037+00:00"
     },
     {
       "security_key": "NSE:id:INE397D01024",
