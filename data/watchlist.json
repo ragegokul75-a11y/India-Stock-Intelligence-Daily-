@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T13:14:50.884568+00:00",
+  "updated_at": "2026-12-08T13:14:51.313595+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE371P01015",
@@ -240,9 +240,9 @@
       "symbol": "INDIANB",
       "company_name": "INDIAN BANK",
       "added_by": "user",
-      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=61/100)",
+      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=58/100)",
       "added_at": "2026-11-15T06:19:28.248515+00:00",
-      "updated_at": "2026-12-03T13:52:46.937088+00:00"
+      "updated_at": "2026-12-08T13:14:51.005129+00:00"
     },
     {
       "security_key": "NSE:id:INE009A01021",
@@ -258,45 +258,45 @@
       "symbol": "IREDA",
       "company_name": "INDIAN RENEWABLE ENERGY",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=67/100)",
+      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=64/100)",
       "added_at": "2026-11-19T12:37:18.609886+00:00",
-      "updated_at": "2026-12-03T13:52:47.339618+00:00"
+      "updated_at": "2026-12-08T13:14:51.072518+00:00"
     },
     {
       "security_key": "NSE:id:INE154A01025",
       "symbol": "ITC",
       "company_name": "ITC LTD",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=65/100)",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=68/100)",
       "added_at": "2026-11-16T14:36:30.323053+00:00",
-      "updated_at": "2026-12-03T13:52:47.648061+00:00"
+      "updated_at": "2026-12-08T13:14:51.168847+00:00"
     },
     {
       "security_key": "NSE:id:INE209L01016",
       "symbol": "JWL",
       "company_name": "JUPITER WAGONS LIMITED",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=59/100)",
+      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=56/100)",
       "added_at": "2026-11-25T16:05:51.417787+00:00",
-      "updated_at": "2026-11-30T15:07:23.358716+00:00"
+      "updated_at": "2026-12-08T13:14:51.214046+00:00"
     },
     {
       "security_key": "NSE:id:INE303R01014",
       "symbol": "KALYANKJIL",
       "company_name": "KALYAN JEWELLERS IND LTD",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=68/100)",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=71/100)",
       "added_at": "2026-11-15T06:18:33.857328+00:00",
-      "updated_at": "2026-12-03T13:52:47.954649+00:00"
+      "updated_at": "2026-12-08T13:14:51.262321+00:00"
     },
     {
       "security_key": "NSE:id:INE918Z01012",
       "symbol": "KAYNES",
       "company_name": "KAYNES TECHNOLOGY IND LTD",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=57/100)",
+      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=63/100)",
       "added_at": "2026-11-16T14:36:25.432073+00:00",
-      "updated_at": "2026-12-03T13:52:48.031247+00:00"
+      "updated_at": "2026-12-08T13:14:51.311465+00:00"
     },
     {
       "security_key": "NSE:id:INE237A01036",
