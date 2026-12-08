@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T13:14:52.432116+00:00",
+  "updated_at": "2026-12-08T13:14:53.968838+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE371P01015",
@@ -108,6 +108,15 @@
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=88/100)",
       "added_at": "2026-11-18T13:07:03.061588+00:00",
       "updated_at": "2026-12-08T13:14:50.138600+00:00"
+    },
+    {
+      "security_key": "NSE:id:INE0IX101010",
+      "symbol": "DATAPATTNS",
+      "company_name": "DATA PATTERNS INDIA LTD",
+      "added_by": "independent_judge",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=90/100)",
+      "added_at": "2026-12-08T13:14:53.968838+00:00",
+      "updated_at": "2026-12-08T13:14:53.968838+00:00"
     },
     {
       "security_key": "NSE:id:INE385W01011",
