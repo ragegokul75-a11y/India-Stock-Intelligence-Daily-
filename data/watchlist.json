@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T13:14:54.788037+00:00",
+  "updated_at": "2026-12-08T13:14:59.873278+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE371P01015",
@@ -486,6 +486,15 @@
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=79/100)",
       "added_at": "2026-11-15T06:18:33.367280+00:00",
       "updated_at": "2026-12-08T13:14:52.283894+00:00"
+    },
+    {
+      "security_key": "NSE:id:INE014B01011",
+      "symbol": "TECILCHEM",
+      "company_name": "TECIL CHEMICALS",
+      "added_by": "independent_judge",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=81/100)",
+      "added_at": "2026-12-08T13:14:59.873278+00:00",
+      "updated_at": "2026-12-08T13:14:59.873278+00:00"
     },
     {
       "security_key": "NSE:id:INE152A01029",
