@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T12:48:18.236204+00:00",
+  "updated_at": "2026-12-11T12:48:20.128435+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE371P01015",
@@ -202,20 +202,20 @@
     {
       "security_key": "NSE:id:INE236A01020",
       "symbol": "HCL-INSYS",
-      "company_name": "HCL INFOSYSTEMS LTD",
+      "company_name": "HCL Infosystems Limited",
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=69/100)",
       "added_at": "2026-11-24T14:26:40.206073+00:00",
-      "updated_at": "2026-12-08T13:14:50.636138+00:00"
+      "updated_at": "2026-12-11T12:48:20.027209+00:00"
     },
     {
       "security_key": "NSE:id:INE040A01034",
       "symbol": "HDFCBANK",
-      "company_name": "HDFC BANK LTD",
+      "company_name": "HDFC Bank Limited",
       "added_by": "user",
-      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=73/100)",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=76/100)",
       "added_at": "2026-11-14T17:13:54.108257+00:00",
-      "updated_at": "2026-12-08T13:14:50.696264+00:00"
+      "updated_at": "2026-12-11T12:48:20.069431+00:00"
     },
     {
       "security_key": "NSE:id:INE1B7I01014",
@@ -224,7 +224,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=69/100)",
       "added_at": "2026-11-16T14:36:34.749970+00:00",
-      "updated_at": "2026-12-08T13:14:50.787423+00:00"
+      "updated_at": "2026-12-11T12:48:20.128435+00:00"
     },
     {
       "security_key": "NSE:id:INE0ECP01024",
