@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T12:48:29.487266+00:00",
+  "updated_at": "2026-12-11T12:48:31.279005+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE371P01015",
@@ -486,6 +486,15 @@
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=82/100)",
       "added_at": "2026-12-03T13:52:58.962916+00:00",
       "updated_at": "2026-12-11T12:48:24.084141+00:00"
+    },
+    {
+      "security_key": "NSE:id:INE260E01014",
+      "symbol": "SKCIL",
+      "company_name": "Shri Keshav Cements and Infra Limited",
+      "added_by": "independent_judge",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=82/100)",
+      "added_at": "2026-12-11T12:48:31.279005+00:00",
+      "updated_at": "2026-12-11T12:48:31.279005+00:00"
     },
     {
       "security_key": "NSE:id:INE0RYR01018",
