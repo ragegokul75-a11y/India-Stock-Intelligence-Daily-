@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T12:48:14.926454+00:00",
+  "updated_at": "2026-12-11T12:48:16.124434+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE371P01015",
@@ -76,47 +76,47 @@
     {
       "security_key": "NSE:id:INE465A01025",
       "symbol": "BHARATFORG",
-      "company_name": "BHARAT FORGE LTD",
+      "company_name": "Bharat Forge Limited",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=55/100)",
+      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=58/100)",
       "added_at": "2026-12-08T13:14:54.788037+00:00",
-      "updated_at": "2026-12-08T13:14:54.788037+00:00"
+      "updated_at": "2026-12-11T12:48:15.918597+00:00"
     },
     {
       "security_key": "NSE:id:INE397D01024",
       "symbol": "BHARTIARTL",
-      "company_name": "BHARTI AIRTEL LIMITED",
+      "company_name": "Bharti Airtel Limited",
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=60/100)",
       "added_at": "2026-11-16T14:36:28.175348+00:00",
-      "updated_at": "2026-12-08T13:14:50.005807+00:00"
+      "updated_at": "2026-12-11T12:48:15.994387+00:00"
     },
     {
       "security_key": "NSE:id:INE0ZCQ01019",
       "symbol": "BLSPOLY",
-      "company_name": "BLS POLYMERS LIMITED",
+      "company_name": "BLS Polymers Limited",
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
       "added_at": "2026-11-15T06:18:33.777784+00:00",
-      "updated_at": "2026-12-08T13:14:50.047157+00:00"
+      "updated_at": "2026-12-11T12:48:16.037841+00:00"
     },
     {
       "security_key": "NSE:id:INE0R4Z01018",
       "symbol": "BRACEPORT",
       "company_name": "BRACE PORT LOGISTICS LTD",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=70/100)",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=73/100)",
       "added_at": "2026-11-25T16:05:52.679380+00:00",
-      "updated_at": "2026-12-08T13:14:50.095325+00:00"
+      "updated_at": "2026-12-11T12:48:16.091553+00:00"
     },
     {
       "security_key": "NSE:id:INE118H01025",
       "symbol": "BSE",
-      "company_name": "BSE LIMITED",
+      "company_name": "BSE Limited",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=88/100)",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=82/100)",
       "added_at": "2026-11-18T13:07:03.061588+00:00",
-      "updated_at": "2026-12-08T13:14:50.138600+00:00"
+      "updated_at": "2026-12-11T12:48:16.123423+00:00"
     },
     {
       "security_key": "NSE:id:INE0IX101010",
