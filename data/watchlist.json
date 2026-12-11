@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T12:48:28.178971+00:00",
+  "updated_at": "2026-12-11T12:48:28.859090+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE371P01015",
@@ -243,6 +243,15 @@
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=62/100)",
       "added_at": "2026-11-20T15:40:41.211884+00:00",
       "updated_at": "2026-12-11T12:48:20.918922+00:00"
+    },
+    {
+      "security_key": "NSE:id:INE495S01016",
+      "symbol": "HPL",
+      "company_name": "HPL Electric & Power Limited",
+      "added_by": "independent_judge",
+      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=62/100)",
+      "added_at": "2026-12-11T12:48:28.859090+00:00",
+      "updated_at": "2026-12-11T12:48:28.859090+00:00"
     },
     {
       "security_key": "NSE:id:INE090A01021",
