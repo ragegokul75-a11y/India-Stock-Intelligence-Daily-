@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T12:48:25.514230+00:00",
+  "updated_at": "2026-12-11T12:48:26.403596+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE371P01015",
@@ -508,20 +508,20 @@
     {
       "security_key": "NSE:id:INE332A01027",
       "symbol": "THOMASCOOK",
-      "company_name": "THOMAS COOK (INDIA) LTD",
+      "company_name": "Thomas Cook  (India)  Limited",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=91/100)",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
       "added_at": "2026-11-25T16:05:50.276882+00:00",
-      "updated_at": "2026-12-08T13:14:52.348388+00:00"
+      "updated_at": "2026-12-11T12:48:26.293622+00:00"
     },
     {
       "security_key": "NSE:id:INE0Q0M01015",
       "symbol": "VEEFIN",
-      "company_name": "VEEFIN SOLUTIONS LIMITED",
+      "company_name": "Veefin Solutions Limited",
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=57/100)",
       "added_at": "2026-11-19T12:37:19.693653+00:00",
-      "updated_at": "2026-12-08T13:14:52.399121+00:00"
+      "updated_at": "2026-12-11T12:48:26.353626+00:00"
     },
     {
       "security_key": "NSE:id:INE0OWX01025",
@@ -530,7 +530,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
       "added_at": "2026-11-15T06:18:34.167275+00:00",
-      "updated_at": "2026-12-08T13:14:52.432116+00:00"
+      "updated_at": "2026-12-11T12:48:26.403596+00:00"
     }
   ]
 }
