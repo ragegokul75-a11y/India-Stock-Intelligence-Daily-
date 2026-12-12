@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T20:06:51.854858+00:00",
+  "generated_at": "2026-12-12T06:09:30.298757+00:00",
   "latest_trading_date": "2026-12-11",
   "market_google_news": [
     {
@@ -1218,7 +1218,7 @@
       "bear_case": [
         "📉 Overhead Supply & Upper-Wick Rejection (-0.09% from Day's High ₹1118.00): Sellers capped BAJFINANCE at ₹1118.00 and forced a close at ₹1117.00 (1/5 bearish sessions in the last 5 days), leaving the stock -0.09% below its 5-day peak of ₹1118.00.",
         "⚠️ Intraday Volatility & Supply Churn (2.77% High-Low Swing): Wide intraday gyrations between ₹1087.85 and ₹1118.00 on 11,898,219 shares expose buyers to profit-taking at resistance R1 ₹1127.39.",
-        "📰 Google News Caution / Market Risk Reference (scanx.trade): \"Bajaj Finance Director Rajiv Bajaj Steps Down: Resignation Effective at July 2026 AGM - scanx.trade\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
+        "📰 Google News Caution / Market Risk Reference (Kalkine Media): \"Bajaj Finance (NSE:BAJFINANCE) Allocates Rs 1,156 Crore in Secured NCDs: Key Details and Investor Impact - Kalkine Media\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
         "⏳ Expected Bear Period (1 to 2 Trading Sessions (Brief Profit-Booking Dip Only)) & Breakdown Risk: If BAJFINANCE stays below VWAP ₹1107.62 or breaches S1 ₹1097.24 (-1.77%), expect 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only) toward S2 ₹1077.47 (-3.54%) and 5D Low ₹1041.00 (Stop-Loss ₹1032.67)."
       ],
       "bull_rebuttal": "🐂 Agent 1 (Bull) Rebuts Agent 2 (Bear): \"Agent 2 warns of a 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only) pullback from ₹1118.00, but NSE data + Google News favor the bulls: BAJFINANCE holds +2.69% 5-day momentum (4 Bull Days vs 1 Bear Days) with volume at 1.16x of the 5-day average (11,898,219 vs 10,260,802 avg) and ₹1329.03 Cr turnover (Rank #11). Buyers defended ₹1087.85 (97% candle close), supporting a 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run) run toward R1 ₹1127.39 and R2 ₹1137.77!\"",
@@ -1235,18 +1235,18 @@
       },
       "google_news": [
         {
-          "title": "Bajaj Finance (NSE:BAJFINANCE): What Came Out of Its December 2026 Investor Meet? - Kalkine India",
-          "source": "Kalkine India",
-          "published_at": "Mon, 07 Dec 2026 16:55:00",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGhGVEhMYkp2NUdCTHpSYThrb1NmdkFvbU9SSkc2QmNBRkNnX0lYRHF3QzVzN0tqUlVERGs1TmRSdU84NlJmNVVEa0oyR0E0S2VZazcybk15aUtTalZKSE5OSGFwNU9nalFKTklNX3ZkSHdrUnJnbDZLb3VsZFp4NW9QdlRxcm9lSWVBWndRc2VrQnc4bG9Tb3pzV09xLWZwbmg2cTVoX1NUd080V0k4LURfVVNBUFdJNS14T2w3THdSUQ?oc=5",
+          "title": "Bajaj Finance Share Price - Live NSE: BAJFINANCE Stock Price & Chart - Upstox",
+          "source": "Upstox",
+          "published_at": "Fri, 11 Dec 2026 18:12:47",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uWDYwYU9rV1lTNktHU2ZCaFBmU3p2OWIxTjZJNWZ3dVpZU0F3bG1wTVQ1QzFta3RNbGlKam1rV3NPd0ZsUDVGMm9mX2JVZkUyZWRwckVSRWxTNmFzbzFJak5BRDY1VU1qblFtSQ?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=BAJAJ%20FINANCE%20BAJFINANCE%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
-          "title": "Bajaj Finance shares climb 5% as AUM grows 26.5% YoY to ₹5.85 lakh crore in Q2; check Q2 business updates - Upstox",
-          "source": "Upstox",
-          "published_at": "Sun, 04 Oct 2026 07:00:00",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPcEZHb0RLRVpHbjZXZXZPSFQ2NmZWOE9qTnFhWTgwdGhqY25oOVBXSjV3WEY1RjFuOS1YMlZRZ0dRa0dRcjI1OU1saVFaalQwSzYtdDN5MXhVYlRjSjM4X2lWNFpKMk02Ny11NzlKcWhuT0dpZFZ3V2Y2TmQ0SFd1Z1lRYURVSExxbzFObGdGN1dpLWFYQVVpXzVWZ1dQd3lxeEJ0c2NZN1lmeVVwMUUzdXItTzd5MGd2R3Y1SkZqSFp5R3RGb0tabjB2UnZpRERaSmkxOWI4aXlkUnVLNlkzZUlEZXdGZnJac2hnN3dBVUZhOFk?oc=5",
+          "title": "Bajaj Finance (NSE:BAJFINANCE): What Came Out of Its December 2026 Investor Meet? - Kalkine India",
+          "source": "Kalkine India",
+          "published_at": "Mon, 07 Dec 2026 16:55:00",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGhGVEhMYkp2NUdCTHpSYThrb1NmdkFvbU9SSkc2QmNBRkNnX0lYRHF3QzVzN0tqUlVERGs1TmRSdU84NlJmNVVEa0oyR0E0S2VZazcybk15aUtTalZKSE5OSGFwNU9nalFKTklNX3ZkSHdrUnJnbDZLb3VsZFp4NW9QdlRxcm9lSWVBWndRc2VrQnc4bG9Tb3pzV09xLWZwbmg2cTVoX1NUd080V0k4LURfVVNBUFdJNS14T2w3THdSUQ?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=BAJAJ%20FINANCE%20BAJFINANCE%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
@@ -1267,10 +1267,10 @@
           "google_search_url": "https://news.google.com/search?q=BAJAJ%20FINANCE%20BAJFINANCE%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
-          "title": "Bajaj Finance Director Rajiv Bajaj Steps Down: Resignation Effective at July 2026 AGM - scanx.trade",
-          "source": "scanx.trade",
-          "published_at": "Thu, 30 Jul 2026 07:00:00",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVXB5c0Z6SVZoTFl6TnJMWUVlLWoybjhTcnd4SVpDS25Fc0UzbXRMQjN4bktQVjAxMWdJR2dadS1RdGEyXzFBal85Zkc5UWxadE11cW9iSUtKa2M4Ul9oM0RGak93M19TaWdnamVWVmlhM2VDYy12QV93ZVQ3NXh5WGJKX3Z4YWJhSkszV0E4a0lUZ0VYVjJrZGdvRWRhNW44bnkzcUdfTmozYlY2R1Uwa3RwZWwxWjFzZVZybzF3cnZ2VmtWOTB2RzVQelozNUJ1QXlSeHZJTXE?oc=5",
+          "title": "Bajaj Finance (NSE:BAJFINANCE) Allocates Rs 1,156 Crore in Secured NCDs: Key Details and Investor Impact - Kalkine Media",
+          "source": "Kalkine Media",
+          "published_at": "Thu, 03 Dec 2026 07:43:00",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNc1NBdVFEWDV2OHM2d05mWXFVNUdyQnc0QnREQk55bEkzUFQ1eEhxRmRpQzJEZjdMVmh5eEFyWVFkNExZYUFrX3V5ZS1xX1FUQzRJVk5xaF8xQ0NDdXB2dWpzamFlQV85SFpobHRxOWJEdWJySHFzb2tWSkprbEhMb1Rocm5vREJtU1Bod1FycF9PTWxjeVZTMnlmUEdBZDJVWUFqdnBNZVlGcDVqOEkyQXUtSmdLWlRQdkhVQUl6akM5S0Jnck10dUVfZGRjX2pPN09KN3F2RzM5aUJQcTZJ?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=BAJAJ%20FINANCE%20BAJFINANCE%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         }
@@ -1438,7 +1438,7 @@
       "bear_case": [
         "📉 Overhead Supply & Upper-Wick Rejection (-1.65% from Day's High ₹691.95): Sellers capped BANCOINDIA at ₹691.95 and forced a close at ₹680.55 (1/5 bearish sessions in the last 5 days), leaving the stock -1.90% below its 5-day peak of ₹693.70.",
         "⚠️ Sub-Average Volume Conviction (0.25x of 5-Day Avg): Volume of 231,156 shares fell short of the 5-day average (907,265 shares), challenging Agent 1's claim that buyers have enough momentum to clear ₹691.95 / R1 ₹691.56.",
-        "📰 Google News Caution / Market Risk Reference (scanx.trade): \"Banco Products Updates Key Managerial Personnel Contact Details Under SEBI Regulations - scanx.trade\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
+        "📰 Google News Caution / Market Risk Reference (Simply Wall St): \"Concerns Surrounding Banco Products (India)'s (NSE:BANCOINDIA) Performance - Simply Wall St\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
         "⏳ Expected Bear Period (1 to 2 Trading Sessions (Brief Profit-Booking Dip Only)) & Breakdown Risk: If BANCOINDIA stays below VWAP ₹680.93 or breaches S1 ₹669.91 (-1.56%), expect 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only) toward S2 ₹659.28 (-3.13%) and 5D Low ₹593.50 (Stop-Loss ₹588.75)."
       ],
       "bull_rebuttal": "🐂 Agent 1 (Bull) Rebuts Agent 2 (Bear): \"Agent 2 warns of a 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only) pullback from ₹691.95, but NSE data + Google News favor the bulls: BANCOINDIA holds +13.77% 5-day momentum (4 Bull Days vs 1 Bear Days) with volume at 0.25x of the 5-day average (231,156 vs 907,265 avg) and ₹15.73 Cr turnover (Rank #718). Buyers defended ₹670.30 (47% candle close), supporting a 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run) run toward R1 ₹691.56 and R2 ₹702.58!\"",
@@ -1479,18 +1479,18 @@
           "google_search_url": "https://news.google.com/search?q=BANCO%20PRODUCTS%20BANCOINDIA%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
-          "title": "Concerns Surrounding Banco Products (India)'s (NSE:BANCOINDIA) Performance - Simply Wall St",
-          "source": "Simply Wall St",
-          "published_at": "Sat, 14 Nov 2026 08:00:00",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdlVOUjIzYm45bUFMVkl5Rkhfb0taUFZ6OFFsQkNQQmVacVlOYnp2c1dZdGkzLXVDZGFqaW9DemlKeUhrdUU3ZTNqYWtiWi15UEtnbi1OQ0lYSE1rU2VJOTFBU3Zxa2x0ekp6T0dzdmRNbmN3VW1kZWt0SWd2VC1ELTkwQWRRalJ6b3p5YS1qaUdTeFNlekd3b19FMERwSzdYUjhJQWZvNTNQdEwtTE5XT1k0S1pkeTc5b1Zwb0xRVG1lNVRXQk9QMG1mMkxLaXQwZjJBTmFTdmdjWjNHRkt2ZmFqQnN2eVXSAewBQVVfeXFMT21HMHNvOFM4bVZOaDNMTWlpOGEzTTZBQmJGWnNkcnVObUJlWmxzUS1VbDlBTTlNeTN3ckVxbWlXRm1kQU9LTzBPSy1QTl9VM21ldUxxSUpBZWJTT2pNNXJGcEtKaWFSWHE1b3B5YlJtTXJaOUVhWnpuZmUzYUZyMl80aEpIdHd5cERKNjFKTjliVHZVbEhQcWtzNGtESG5Db19jUXJmaHpkaVlkMmJwVXRkS2k1UzJVeUR2YkFQTnZwRnN5NjNLR3pMVGJ3U0U2U2VWZUgxR0NXZW1GLWFfLWlFV2o5MWYzZVotMFo?oc=5",
+          "title": "BANCOINDIA Forecast — Price Target — Prediction for 2027 - TradingView",
+          "source": "TradingView",
+          "published_at": "Fri, 02 Oct 2026 05:05:44",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JcW8xdDl1eldKbjJzWncwc3MxZEp3eUQ4MUJydDRlZFh6bjJOQ2U4bUJRTmRlYzFRY0RNQjVTdW1kWlFhVmlvVFJhX0IxcklvR1luZnI2SWRhSWp4Qi04VVlyUnAzSGgzOV9pNjhUYVlkY0RyQndRNkVMWWkxUQ?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=BANCO%20PRODUCTS%20BANCOINDIA%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
-          "title": "Banco Products Updates Key Managerial Personnel Contact Details Under SEBI Regulations - scanx.trade",
-          "source": "scanx.trade",
-          "published_at": "Fri, 17 Apr 2026 07:00:00",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRW9ORmxJcDlISXBCWGk3ZnlzYzZFaGtYT1ZxakM3YU1xSFpEemtibUZsemp2azRWN3F4c0gwRXp2R19fbUJ6eFAyMW9oRktLMm5MeTBpeC1EdUpIRjVkc3ZvTWhZaXBmdDV2d0U0QTlMZjRKdV9lOGlpekZ2ak9TNnVrWUV4TGZmVjVsYTRtTlh2ZjhuN1RkM182azdTNk1yMnZwNUVKZGNVVTZ6OVZ1OVVjV2pvRU96OFQzUzIyNVF0R1FLWDJMZ0xsTlByNWxGZm9GXzMwa2o2a0E?oc=5",
+          "title": "Concerns Surrounding Banco Products (India)'s (NSE:BANCOINDIA) Performance - Simply Wall St",
+          "source": "Simply Wall St",
+          "published_at": "Sat, 14 Nov 2026 08:00:00",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPdlVOUjIzYm45bUFMVkl5Rkhfb0taUFZ6OFFsQkNQQmVacVlOYnp2c1dZdGkzLXVDZGFqaW9DemlKeUhrdUU3ZTNqYWtiWi15UEtnbi1OQ0lYSE1rU2VJOTFBU3Zxa2x0ekp6T0dzdmRNbmN3VW1kZWt0SWd2VC1ELTkwQWRRalJ6b3p5YS1qaUdTeFNlekd3b19FMERwSzdYUjhJQWZvNTNQdEwtTE5XT1k0S1pkeTc5b1Zwb0xRVG1lNVRXQk9QMG1mMkxLaXQwZjJBTmFTdmdjWjNHRkt2ZmFqQnN2eVXSAewBQVVfeXFMT21HMHNvOFM4bVZOaDNMTWlpOGEzTTZBQmJGWnNkcnVObUJlWmxzUS1VbDlBTTlNeTN3ckVxbWlXRm1kQU9LTzBPSy1QTl9VM21ldUxxSUpBZWJTT2pNNXJGcEtKaWFSWHE1b3B5YlJtTXJaOUVhWnpuZmUzYUZyMl80aEpIdHd5cERKNjFKTjliVHZVbEhQcWtzNGtESG5Db19jUXJmaHpkaVlkMmJwVXRkS2k1UzJVeUR2YkFQTnZwRnN5NjNLR3pMVGJ3U0U2U2VWZUgxR0NXZW1GLWFfLWlFV2o5MWYzZVotMFo?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=BANCO%20PRODUCTS%20BANCOINDIA%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         }
@@ -1677,7 +1677,7 @@
         {
           "title": "Bharat Forge Share Price - Live NSE: BHARATFORG Stock Price & Chart - Upstox",
           "source": "Upstox",
-          "published_at": "Thu, 10 Dec 2026 20:15:47",
+          "published_at": "Fri, 11 Dec 2026 01:48:47",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrNnZuOUVCemktTFVfdGxELTFJa0FTd3R6OTl1TDBxMXl4cVdSbU8xRnA5aDdINXp0LWJUMHA1NWhWUUNXQVFUeGdmeVJOaVFILVpzYlZjeVRaOUVMZzhISGFlaGhCZw?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=BHARAT%20FORGE%20BHARATFORG%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
@@ -1753,22 +1753,22 @@
       "company_name": "BHARTI AIRTEL LIMITED",
       "verdict": "MODERATE BULLISH — BUY ON DIPS",
       "debate_winner": "🐂 AGENT 1 (BULL) WINS THE DEBATE",
-      "bull_score": 60,
-      "bear_score": 40,
-      "confidence_score": 60,
-      "risk_score": 40,
+      "bull_score": 63,
+      "bear_score": 37,
+      "confidence_score": 63,
+      "risk_score": 37,
       "watchlist_action": "ADD",
       "analyst_summary": "Open-Source NSE + Google News Analysis for BHARTI AIRTEL LIMITED (BHARTIARTL) on 2026-11-13: Close ₹2106.00 (1D +0.48%, 5D -0.06%), Bull Period: 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside), Bear Period: 1 to 3 Trading Sessions (Short Pullback / Consolidation).",
       "bull_case": [
         "📈 Fresh 1-Day Demand Rebound (+0.48% 1D return | 2 Bull Days vs 3 Bear Days): Buyers defended the ₹2082.00 intraday low and drove BHARTIARTL to ₹2106.00 (59% of the day's ₹2082.00–₹2122.90 range), protecting the 5-day support zone near ₹2040.40.",
         "🏛️ Liquid NSE Cash-Market Depth: BHARTIARTL recorded 6,106,256 shares (₹1285.98 Cr daily turnover, 0.67x of 5-day average 9,176,518 shares), ranking #12 out of 3456 traded NSE stocks (Top 0.3% liquidity).",
-        "📰 Google News Bullish Reference (Kalkine India): \"Bharti Airtel BHARTIARTL Partly Paid Share Conversion Dec 2026 - Kalkine India\" — supports positive catalyst attention for BHARTIARTL.",
+        "📰 Google News Bullish Reference (NDTV Profit): \"Bharti Airtel Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit\" — supports positive catalyst attention for BHARTIARTL.",
         "⏳ Expected Bull Period (3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside)) & Upside Targets (Risk:Reward 1.78x): Holding S1 ₹2084.36 projects a 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside) upside window toward R1 ₹2125.26 (+0.91%), R2 ₹2144.53 (+1.83%), and 5D High ₹2122.90."
       ],
       "bear_case": [
         "📉 Overhead Supply & Upper-Wick Rejection (-0.80% from Day's High ₹2122.90): Sellers capped BHARTIARTL at ₹2122.90 and forced a close at ₹2106.00 (3/5 bearish sessions in the last 5 days), leaving the stock -0.80% below its 5-day peak of ₹2122.90.",
         "⚠️ Sub-Average Volume Conviction (0.67x of 5-Day Avg): Volume of 6,106,256 shares fell short of the 5-day average (9,176,518 shares), challenging Agent 1's claim that buyers have enough momentum to clear ₹2122.90 / R1 ₹2125.26.",
-        "📰 Google News Caution / Market Risk Reference (TradingView): \"Key facts: NSE:BHARTIARTL 10.71M subs; tariff hike; Starlink data - TradingView\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
+        "📰 Google News Caution / Market Risk Reference (Upstox): \"Bharti Airtel, Vodafone Idea, MTNL: How did telecom stocks perform on Sept 29 after TRAI's data release? - Upstox\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
         "⏳ Expected Bear Period (1 to 3 Trading Sessions (Short Pullback / Consolidation)) & Breakdown Risk: If BHARTIARTL stays below VWAP ₹2103.63 or breaches S1 ₹2084.36 (-1.03%), expect 1 to 3 Trading Sessions (Short Pullback / Consolidation) toward S2 ₹2062.73 (-2.05%) and 5D Low ₹2040.40 (Stop-Loss ₹2024.08)."
       ],
       "bull_rebuttal": "🐂 Agent 1 (Bull) Rebuts Agent 2 (Bear): \"Agent 2 warns of a 1 to 3 Trading Sessions (Short Pullback / Consolidation) pullback from ₹2122.90, but NSE data + Google News favor the bulls: BHARTIARTL holds -0.06% 5-day momentum (2 Bull Days vs 3 Bear Days) with volume at 0.67x of the 5-day average (6,106,256 vs 9,176,518 avg) and ₹1285.98 Cr turnover (Rank #12). Buyers defended ₹2082.00 (59% candle close), supporting a 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside) run toward R1 ₹2125.26 and R2 ₹2144.53!\"",
@@ -1809,18 +1809,18 @@
           "google_search_url": "https://news.google.com/search?q=BHARTI%20AIRTEL%20BHARTIARTL%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
+          "title": "Bharti Airtel Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+          "source": "NDTV Profit",
+          "published_at": "Wed, 20 May 2026 17:48:09",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wbTI4bjRaX1pzbkxlM1Z4aU5ielEyWS1GSlhfaUxDSGRzU0oxUWxzNHZFTlNvVC16ajVmR2RuWkZtamd1MkpXT3dBbmNFV1BJVEc1Q3RPMXl5eTczSXFQdDg1U0RxZnpHWlg3eXFvOHN6d3hxWmpQMEhUWXRId1E?oc=5",
+          "sentiment": "BULLISH",
+          "google_search_url": "https://news.google.com/search?q=BHARTI%20AIRTEL%20BHARTIARTL%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
           "title": "Bharti Airtel, Vodafone Idea, MTNL: How did telecom stocks perform on Sept 29 after TRAI's data release? - Upstox",
           "source": "Upstox",
           "published_at": "Tue, 29 Sep 2026 07:00:00",
           "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQb2NrdDh5X1pMbFVKR2dPU0NFcDVLNDdBSGkxckxvd28zR3VGUlNzZkZxN1FCbklDS3EzblRDTm5ZZmhXNWFVdmpfZnNxaFZnQ0M5dmNoeXNldE5Gb3NDcTdiS2lmalpfbEZJT05VWG1fVWZNYW5SUC12WGEtM2x4RjJlZFh4TXQ3OHh6YlhPcmNDYTZjeVNPS18xSktCLUs0ZE5reV9hdUJhVWF1OWI2dnQzMFdOTkM4NGdNSl84X1AwTEJ3eE5obmVBYy1QSy1PMnVyeFZsTXpJNUs2MTNCY01PY1pqZzhHZloza0lFeWo?oc=5",
-          "sentiment": "NEUTRAL",
-          "google_search_url": "https://news.google.com/search?q=BHARTI%20AIRTEL%20BHARTIARTL%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
-          "title": "Key facts: NSE:BHARTIARTL 10.71M subs; tariff hike; Starlink data - TradingView",
-          "source": "TradingView",
-          "published_at": "Wed, 07 Oct 2026 07:00:00",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObXZZdk1LV2otc1F6Z2lFTnVUd0hqOENXZHVudEdvdzJ5bUQyT0JPNEVJWG81MUdTQmFXMjROTThoYVgxcnZPQ0RTYUJrZk5CcHI2Wm9VdDhJNVJaMFZqQXlSY1JWV0lyUkpuclhQN25xeGxJYWJwQ01PUW5nT3JJOXhZTmt1TzlzVkJ3WW9kelAwVFVhOGs4cWhhMkxWN25FNWZucW8zYWpGeDZfZTExNS1MY1d2bkMtSGkxZEdTcHpVQQ?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=BHARTI%20AIRTEL%20BHARTIARTL%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         }
@@ -1829,7 +1829,7 @@
         "Intraday volatility band is 1.96% (₹2082.00–₹2122.90); breach of S1 ₹2084.36 exposes S2 ₹2062.73 (Stop-Loss ₹2024.08).",
         "5-Day range spans ₹2040.40 to ₹2122.90; overhead supply sits at R1 ₹2125.26 and R2 ₹2144.53."
       ],
-      "judge_verdict_reasoning": "⚖️ COURTROOM RULING (🐂 AGENT 1 (BULL) WINS THE DEBATE | Bull Score: 60/100 vs. Bear Score: 40/100): After hearing Agent 1 (Bull) and Agent 2 (Bear) cross-examine the official NSE dataset and Google News references for BHARTI AIRTEL LIMITED (BHARTIARTL) as of 2026-11-13, the Judge rules: (1) Price & 5D History: Close ₹2106.00 (1D +0.48%, 5D -0.06%, 2 Bull Days vs 3 Bear Days, 59% intraday candle close vs VWAP ₹2103.63); (2) Bull vs. Bear Period Forecast: Expected Bull Window = 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside) | Expected Bear Risk Window = 1 to 3 Trading Sessions (Short Pullback / Consolidation); (3) Google News Pulse: 0 Bullish / 0 Bearish / 5 Neutral headlines tracked; (4) Final Directive [MODERATE BULLISH — BUY ON DIPS]: Buy on dips above Support S1 ₹2084.36 for 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside); breakout above R1 ₹2125.26 targets R2 ₹2144.53 and 5D High ₹2122.90. Stop-loss: ₹2024.08.",
+      "judge_verdict_reasoning": "⚖️ COURTROOM RULING (🐂 AGENT 1 (BULL) WINS THE DEBATE | Bull Score: 63/100 vs. Bear Score: 37/100): After hearing Agent 1 (Bull) and Agent 2 (Bear) cross-examine the official NSE dataset and Google News references for BHARTI AIRTEL LIMITED (BHARTIARTL) as of 2026-11-13, the Judge rules: (1) Price & 5D History: Close ₹2106.00 (1D +0.48%, 5D -0.06%, 2 Bull Days vs 3 Bear Days, 59% intraday candle close vs VWAP ₹2103.63); (2) Bull vs. Bear Period Forecast: Expected Bull Window = 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside) | Expected Bear Risk Window = 1 to 3 Trading Sessions (Short Pullback / Consolidation); (3) Google News Pulse: 1 Bullish / 0 Bearish / 4 Neutral headlines tracked; (4) Final Directive [MODERATE BULLISH — BUY ON DIPS]: Buy on dips above Support S1 ₹2084.36 for 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside); breakout above R1 ₹2125.26 targets R2 ₹2144.53 and 5D High ₹2122.90. Stop-loss: ₹2024.08.",
       "trade_levels": {
         "latest_date": "2026-11-13",
         "open": 2082.0,
@@ -2092,13 +2092,13 @@
       "bull_case": [
         "📈 5-Session NSE Uptrend (+3.62% 5D gain | 5 Bull Days vs 0 Bear Days): BSE rallied +6.01% from its 5-day base of ₹3714.30 to settle at ₹3937.70 on 2026-11-13 (1D move +0.73%, intraday range ₹3875.00–₹3955.00), recovering +1.62% off the session low (78% candle range position).",
         "🏛️ Liquid NSE Cash-Market Depth: BSE recorded 2,931,648 shares (₹1154.40 Cr daily turnover, 0.88x of 5-day average 3,325,735 shares), ranking #14 out of 3456 traded NSE stocks (Top 0.4% liquidity).",
-        "📰 Google News Bullish Reference (Moneycontrol.com): \"NSE, BSE stock ratings: HSBC initiates coverage; sees strong growth prospects for BSE, limited upside for... - Moneycontrol.com\" — supports positive catalyst attention for BSE.",
+        "📰 Google News Bullish Reference (Kotak Neo): \"Why Is the Stock Market Up Today? BSE Sensex Soars Over 700 Points; Nifty Over 25,900 - Kotak Neo\" — supports positive catalyst attention for BSE.",
         "⏳ Expected Bull Period (5 to 12 Trading Sessions (1–2.5 Weeks Bull Run)) & Upside Targets (Risk:Reward 1.36x): Holding S1 ₹3890.14 projects a 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run) upside window toward R1 ₹3970.14 (+0.82%), R2 ₹4002.57 (+1.65%), and 5D High ₹3955.00."
       ],
       "bear_case": [
         "📉 Overhead Supply & Upper-Wick Rejection (-0.44% from Day's High ₹3955.00): Sellers capped BSE at ₹3955.00 and forced a close at ₹3937.70 (0/5 bearish sessions in the last 5 days), leaving the stock -0.44% below its 5-day peak of ₹3955.00.",
         "⚠️ Sub-Average Volume Conviction (0.88x of 5-Day Avg): Volume of 2,931,648 shares fell short of the 5-day average (3,325,735 shares), challenging Agent 1's claim that buyers have enough momentum to clear ₹3955.00 / R1 ₹3970.14.",
-        "📰 Google News Caution / Market Risk Reference (The Economist): \"The battle between India’s stock exchanges is heating up again - The Economist\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
+        "📰 Google News Caution / Market Risk Reference (Kotak Neo): \"InCred Holdings IPO Allotment Status: Check Online on MUFG Intime India, NSE & BSE for Live Updates - Kotak Neo\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
         "⏳ Expected Bear Period (1 to 2 Trading Sessions (Brief Profit-Booking Dip Only)) & Breakdown Risk: If BSE stays below VWAP ₹3922.57 or breaches S1 ₹3890.14 (-1.21%), expect 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only) toward S2 ₹3842.57 (-2.42%) and 5D Low ₹3714.30 (Stop-Loss ₹3684.59)."
       ],
       "bull_rebuttal": "🐂 Agent 1 (Bull) Rebuts Agent 2 (Bear): \"Agent 2 warns of a 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only) pullback from ₹3955.00, but NSE data + Google News favor the bulls: BSE holds +3.62% 5-day momentum (5 Bull Days vs 0 Bear Days) with volume at 0.88x of the 5-day average (2,931,648 vs 3,325,735 avg) and ₹1154.40 Cr turnover (Rank #14). Buyers defended ₹3875.00 (78% candle close), supporting a 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run) run toward R1 ₹3970.14 and R2 ₹4002.57!\"",
@@ -2115,35 +2115,27 @@
       },
       "google_news": [
         {
-          "title": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com - NSE",
-          "source": "NSE",
-          "published_at": "Wed, 09 Dec 2026 08:00:00",
-          "url": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE15aFBDQy1lOHpHNnVLU3dRM1lsWmNDMVRQNWJPcXBDSklxT1VIUnVxVDMwRHJsRTJtdmNLcEd3?oc=5",
-          "sentiment": "NEUTRAL",
-          "google_search_url": "https://news.google.com/search?q=BSE%20BSE%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
-          "title": "NSE or BSE: Which Is Better for Beginners & Traders in India? - Kotak Neo",
+          "title": "Why Is the Stock Market Up Today? BSE Sensex Soars Over 700 Points; Nifty Over 25,900 - Kotak Neo",
           "source": "Kotak Neo",
-          "published_at": "Fri, 20 Nov 2026 08:00:00",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRDBua2RMS0dsSFFrNGdwRmZvMEhiOWppa0F2dURJel9VRllyY1hWMXpmTnFRZWNmal9LaDQtOUlFVEpGMGhuM3ZOZ214SHAzd3U2UlB1NWN5eGQySDVOQ0ZETHRZbUZtdkZrNEFnSmdWc3djSmhJSnVJbVU3ZlM3ZTZ3YndLaVdW?oc=5",
-          "sentiment": "NEUTRAL",
-          "google_search_url": "https://news.google.com/search?q=BSE%20BSE%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
-          "title": "BSE (NSEI:BSE) - Stock Analysis - Simply Wall St",
-          "source": "Simply Wall St",
-          "published_at": "Wed, 09 Dec 2026 08:00:00",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15YUU4elRnb3NVMjc0Yi1qLWx1eTBtZEo3UnU5ZHpsVjRFX1FvODVCN2Vpc1VrUTFxY0d5VFA5dGxiY3dfeG9MaWRiWXJORUx6eFVDaV9UWFdZaGFpUWJkV1dtamd0WW5ySHFyR2wxcjROdU9BWjBXdzV3cFdKdw?oc=5",
-          "sentiment": "NEUTRAL",
-          "google_search_url": "https://news.google.com/search?q=BSE%20BSE%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
-          "title": "NSE, BSE stock ratings: HSBC initiates coverage; sees strong growth prospects for BSE, limited upside for... - Moneycontrol.com",
-          "source": "Moneycontrol.com",
-          "published_at": "Thu, 26 Nov 2026 08:00:00",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZ0ZaWFFlQlJQbXlMQXhUbDNzaHVGMWRlQWVVSmF2Wnh0aHpjUnlTOFJmLVZEOUFCVndtTGpORURKN0tBYmYtaXluZXA3dGRSTnpjQUZTelJVSE9Jd1Rjdy16YnFXTVdZdmw3RlhWZEFFcl91TzdIRTZkZDZJeEJDdmhRNEd5eExjZWtrdG9EdzNMY2t2RmR1UHRsUVotR25xbzZPYnRFOHhhdTQ4My1DZUNzVGEwcko1WlJCWHJZdGdsaXB1WnBDV2hGZVU5V25sbnQzbUdUVnpxRmNKRy1ZaHR0RGJRbWxpbUg3ajBoSmpldjhvM09NaS16QnBBbUXSAYQCQVVfeXFMTmtNNEJCZW16NldFWnpmanlYM3QxZW14c1NEZ1Bfb1lleTZFcTEwQ0xRYmM2dzV0d01zUktxQ0NyMUFGcGp0VktkVDBNM0RwdEhNN1oyMDVmTkJPcDZ1OGNLSmFNcEp3RWQ3UjJuakJrTWJwWUdyRUhFSFp4UFhfOFJ4NlV4X01QUDVrNVR2dWJlRWtvYnFaVjhYNk9Pb3FrRzVyQWtBaWhxTTk5ZE84Q1l0V2JPaThTNlJvZmVEejlIanVRb1hCS1NncXpMcVI5N1NlbXhNaFpQLUVRa2R3Nk9qMWtSenNJS2hlM1UwM0pOSXRPemdHNXhORE9zeUdFMzR3YUM?oc=5",
+          "published_at": "Sat, 12 Dec 2026 01:28:37",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
           "sentiment": "BULLISH",
+          "google_search_url": "https://news.google.com/search?q=BSE%20BSE%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
+          "title": "Monomark Engineering shares hit 5% upper circuit on BSE, NSE after listing at 24% premium - Moneycontrol.com",
+          "source": "Moneycontrol.com",
+          "published_at": "Wed, 09 Dec 2026 04:22:10",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNHZNR3R6NXZZWVM4bFFxZEpodDAybm92NjZ3bWJhZDdFYXBwb3hUR1dYNldOX2lIcFA1MlhqUlREVEFnRlVMZTdvTDNrTWpWN0FGYmtGQUtiY0ZmemxJdzcwREo2SzFzWW5tZU9Ja2dqbUp3dmk3ajI4OENGTnYwd011a01jOFhGLTNtd1c0emp6Y1pxalhSVHBMekprd21hVWdBeUJiaHk0b1d3TmRCR1d3MUpXNVRob1ItN29YSWljSUxMbU82ejhxOUZnSHlFS1QwUHhSYklNQdIB3wFBVV95cUxQZ0MxXzRKcjhobVJyNUlmQl9tMHNVRHFKZm9WOUVwQjBJUHpBaS1uVWt5ZkJmRFZXOXB0ZzduOWZFT2lrMm9QbmFkVmk4YmFuYWQxc0VuUHNLdzd6VmdMeWZiWHJnUXlDV196V3c4bkVpdDgybUJsdWpWbm96b3djREJ5VmttU3dIX0V3UEtrMnVaeWpzZVNLdzlfWVI5QUQ0alZJVTh1NXFhV3FQYVRLanZxS1ZHamF6YlRXa2hMTXhqVWY2Znl3ZmtkT0xRYno4WmY0NmRac2xGNEh2TTE4?oc=5",
+          "sentiment": "NEUTRAL",
+          "google_search_url": "https://news.google.com/search?q=BSE%20BSE%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
+          "title": "NSE vs BSE: How BSE performed since its listing - India Infoline",
+          "source": "India Infoline",
+          "published_at": "Fri, 04 Sep 2026 07:00:00",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYWRxTHJVU05oTTlrLUVBRUFZWmtJTDlBSHBEMDdUUlhQOGlWVU44azhvMlBBSHlZaHE4bko2MzZiY2lwc09oXzNjOEZJNzBJWW9oTnRVSUdOY3VyYnpFTVVCWGxvWW1sVHBoRkhjTXJYOVRvMXN5WWQxY0tkczJGN2VXQjZySVIzUDBwb2M2aGV0OXJlenc?oc=5",
+          "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=BSE%20BSE%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
@@ -2152,6 +2144,14 @@
           "published_at": "Thu, 24 Sep 2026 07:00:00",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSllxZjNuQ0l0ZExkQlp2RmVURXBuMm5WRjUyUkZsOXNaeF90Zy1GWXMyZFAzYmlGMGFfTWlhSl9lT2JNMmVnclFGYlg3bjNZQTRUeERZRkFScXBYc0IxZnhEcUF4Q0tzcWhhQTZXaXR6NjA5Y1pTSWdDQXBPQS1HZWpMOWJHN0NzN0lLWkdiMlJWWjN3OC1Ha1VDQ1ViSE9QTmZmSHBYTVpFM1FiUEJtZ1B4Y01nd2dabTlwTw?oc=5",
           "sentiment": "BULLISH",
+          "google_search_url": "https://news.google.com/search?q=BSE%20BSE%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
+          "title": "InCred Holdings IPO Allotment Status: Check Online on MUFG Intime India, NSE & BSE for Live Updates - Kotak Neo",
+          "source": "Kotak Neo",
+          "published_at": "Thu, 10 Dec 2026 11:30:04",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT3VfT3NOOUM5emZ0T3M5YWNTREpyS0xsMHlENDZGZTFNZkoyaEJkdndNTWJJNXAtMVhyT0l1aUxfZWFNVGRxbjlxZ21JVERKNFR4Y01BekZEWjV3NEk5NFNZRm5qSlhXdk1MRnRjR3V5akpINlFsRVZhbUhuTEk4cEZjMkE2SWdDeHNtN01R?oc=5",
+          "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=BSE%20BSE%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         }
       ],
@@ -2351,19 +2351,19 @@
           "google_search_url": "https://news.google.com/search?q=DATA%20PATTERNS%20INDIA%20DATAPATTNS%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
-          "title": "Data Patterns (India) Ltd. Share Price Rise and Valuation - Univest",
-          "source": "Univest",
-          "published_at": "Fri, 11 Dec 2026 06:55:00",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTEVXTjhLRFBrVTJjNGF2UHc2cC1CQ3hCMVdqUnM4MHZGZTBNeWhqeGRoN1hiVTBkU2dvQWE2WGlOV2MtY2pQU3lRM1hpZzlWanNORUE4SXpXS2Q0ZDI5aHhDMzZMU01tVURUVXJYVXNUMjFlaDUtTWdUbjQtRnpxLU91eW5sYzFEbXVLQWhtRQ?oc=5",
-          "sentiment": "BULLISH",
-          "google_search_url": "https://news.google.com/search?q=DATA%20PATTERNS%20INDIA%20DATAPATTNS%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
           "title": "Concerns Surrounding Data Patterns (India)'s (NSE:DATAPATTNS) Performance - Simply Wall St",
           "source": "Simply Wall St",
           "published_at": "Tue, 26 May 2026 07:00:00",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOM3pCbkF6YmRLWUtfQThOQmJGbUZ6Wm13aHY1V3pEYkMwYjU0bXlKWXBDejZYbmNaVGZVRHBfS1oyVC1pbVA3T2haTHI4d0E1eXNYajgyc1ZOOXBrUmlVQlEzZU45dmxpczZKUTIxVXRhc0U5UEhiWnhLT245RHl5b09ySC1VMnRHVkRWeEZVVUFRVVp3REVITzBNNzRCdEF4SllkUTA3YXc2dEQ5dTBaeFNMMXZZVWhtWnFkVUNVaXpJZnVrT1JqVm5zVk12ZGFFRmRkODBSMk1OQkdTWUJvY0VqSkRGam5K0gHuAUFVX3lxTE92a3p0OWdoY0M0Y25Od2kybXJudWZBTkhRR0JSajdpUHFjUWlNNU5pUkdZejJUQ294YW1kcjk5SEd0Rk5mdk1YMmVVMkd1ak1wS1lyT0NWVFdEMUpaTm1nNWZLV2luNTVMMV9ybXRURnFNWG5Rd3ZCekpTTDIyN0JoMEJVSHBCU3M5c3RtS2pCX2NkY2xIUmhrT01FdDhPMF9Ua1ZzWV9zM0hjZVprM1UzMU9MWWlSX1hHUFcwNndyTGJmb0RVT3VzTzN4X0plcHdNQThPVHIxa09FNFBZZjUzUUlKOVhtNkN6ajUwSGc?oc=5",
           "sentiment": "NEUTRAL",
+          "google_search_url": "https://news.google.com/search?q=DATA%20PATTERNS%20INDIA%20DATAPATTNS%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
+          "title": "Data Patterns (India) Ltd. Share Price Rise and Valuation - Univest",
+          "source": "Univest",
+          "published_at": "Fri, 11 Dec 2026 06:55:00",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTEVXTjhLRFBrVTJjNGF2UHc2cC1CQ3hCMVdqUnM4MHZGZTBNeWhqeGRoN1hiVTBkU2dvQWE2WGlOV2MtY2pQU3lRM1hpZzlWanNORUE4SXpXS2Q0ZDI5aHhDMzZMU01tVURUVXJYVXNUMjFlaDUtTWdUbjQtRnpxLU91eW5sYzFEbXVLQWhtRQ?oc=5",
+          "sentiment": "BULLISH",
           "google_search_url": "https://news.google.com/search?q=DATA%20PATTERNS%20INDIA%20DATAPATTNS%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
@@ -2499,10 +2499,10 @@
       "company_name": "DELPHI WORLD MONEY LTD",
       "verdict": "STRONG BULLISH — BUY / ACCUMULATE",
       "debate_winner": "🐂 AGENT 1 (BULL) WINS THE DEBATE",
-      "bull_score": 87,
-      "bear_score": 13,
-      "confidence_score": 87,
-      "risk_score": 13,
+      "bull_score": 90,
+      "bear_score": 10,
+      "confidence_score": 90,
+      "risk_score": 10,
       "watchlist_action": "ADD",
       "analyst_summary": "Open-Source NSE + Google News Analysis for DELPHI WORLD MONEY LTD (DELPHIFX) on 2026-11-13: Close ₹6.04 (1D +4.86%, 5D +14.18%), Bull Period: 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run), Bear Period: 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only).",
       "bull_case": [
@@ -2514,7 +2514,7 @@
       "bear_case": [
         "📉 Overhead Supply & Upper-Wick Rejection (-0.00% from Day's High ₹6.04): Sellers capped DELPHIFX at ₹6.04 and forced a close at ₹6.04 (2/5 bearish sessions in the last 5 days), leaving the stock +0.00% below its 5-day peak of ₹6.04.",
         "⚠️ Sub-Average Volume Conviction (0.39x of 5-Day Avg): Volume of 37,948 shares fell short of the 5-day average (98,023 shares), challenging Agent 1's claim that buyers have enough momentum to clear ₹6.04 / R1 ₹6.09.",
-        "📰 Google News Caution / Market Risk Reference (Univest): \"Why Is Delphi World Money Share Price Falling Key Reasons 2026 - Univest\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
+        "📰 Google News Caution / Market Risk Reference (scanx.trade): \"Delphi World Money Limited Responds to Stock Exchange Clarification on Price Movement - scanx.trade\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
         "⏳ Expected Bear Period (1 to 2 Trading Sessions (Brief Profit-Booking Dip Only)) & Breakdown Risk: If DELPHIFX stays below VWAP ₹6.04 or breaches S1 ₹5.99 (-0.83%), expect 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only) toward S2 ₹5.99 (-0.83%) and 5D Low ₹5.05 (Stop-Loss ₹5.01)."
       ],
       "bull_rebuttal": "🐂 Agent 1 (Bull) Rebuts Agent 2 (Bear): \"Agent 2 warns of a 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only) pullback from ₹6.04, but NSE data + Google News favor the bulls: DELPHIFX holds +14.18% 5-day momentum (3 Bull Days vs 2 Bear Days) with volume at 0.39x of the 5-day average (37,948 vs 98,023 avg) and ₹0.02 Cr turnover (Rank #2996). Buyers defended ₹6.04 (50% candle close), supporting a 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run) run toward R1 ₹6.09 and R2 ₹6.09!\"",
@@ -2536,14 +2536,6 @@
           "published_at": "Tue, 17 Nov 2026 04:08:18",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBodTZScEdlZ0tJRzlLR2ZCeE1UYldxRXlkcC1ubmF2YlF2b0xyQTBPNEYzZGo1cXIyS0lhNFJ0d0ZacDhwVnZrTWZjaTF6cHBieEN5UjFheGxTaFVfVDFpUjdLcFBZbEhndHhMM1UtT2hEUjZ0SEZj?oc=5",
           "sentiment": "NEUTRAL",
-          "google_search_url": "https://news.google.com/search?q=DELPHI%20WORLD%20MONEY%20DELPHIFX%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
-          "title": "Why Is Delphi World Money Share Price Falling Key Reasons 2026 - Univest",
-          "source": "Univest",
-          "published_at": "Wed, 10 Jun 2026 07:00:00",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE43cHpFTm1JVXh2WkhFbUh5YWtpU2hwcS15Uzc0QjcxaGtaeDBNVXlBX1BhWmw0TXZJXzl5U2tsajlLOUF6cFd5cGZUMmI0N1dTWkV0aVV5WlZfcldaVjZKTVNGUVdBMlZZUkd4R1RtcXhZUVcwX2g0RXpB?oc=5",
-          "sentiment": "BEARISH",
           "google_search_url": "https://news.google.com/search?q=DELPHI%20WORLD%20MONEY%20DELPHIFX%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
@@ -2569,13 +2561,21 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RcHlYM1NxWjRKVktHR0ctY0ZrQnBrNHM4RGdjSFNTVDdnWndMLXBTbnFLMUp4dTZiTzV6Q1g4VFVXQnM3eENSQlZxMkhXRWZmZFFkbkFlR0dkWFBTU0JhNXU4MHI4UTZnVmJFb2Jn?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=DELPHI%20WORLD%20MONEY%20DELPHIFX%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
+          "title": "Delphi World Money Limited Responds to Stock Exchange Clarification on Price Movement - scanx.trade",
+          "source": "scanx.trade",
+          "published_at": "Sun, 12 Apr 2026 07:00:00",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQzhMeWVCRXpiUkllWmYxWWZGcElwOVp1Nl9CYXMydmZHcUM0NEU0UWdOcWg5MnlZdDhCMWh2Uk85Ry1TNmlCVXpzc3BMbWV0ZzdULW82WVVRX0hQQnM1VTJueWYtNjVya0hIODlFRmtTaTc4dnYwNFJiMm1XX1BwbjdLMC1WY2tzWHI5M0lPaHBjaE0zT2JCWjJSRkpLb0hoTURQcEU4TG9CM2N4RWFWdXBWVVh5TmdFaC1Cd1JtN1ozWjBmOUo5Vk9NVk9wUGIxUGFuVnZpeDFBQQ?oc=5",
+          "sentiment": "NEUTRAL",
+          "google_search_url": "https://news.google.com/search?q=DELPHI%20WORLD%20MONEY%20DELPHIFX%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         }
       ],
       "hidden_risks": [
         "Intraday volatility band is 0.00% (₹6.04–₹6.04); breach of S1 ₹5.99 exposes S2 ₹5.99 (Stop-Loss ₹5.01).",
         "5-Day range spans ₹5.05 to ₹6.04; overhead supply sits at R1 ₹6.09 and R2 ₹6.09."
       ],
-      "judge_verdict_reasoning": "⚖️ COURTROOM RULING (🐂 AGENT 1 (BULL) WINS THE DEBATE | Bull Score: 87/100 vs. Bear Score: 13/100): After hearing Agent 1 (Bull) and Agent 2 (Bear) cross-examine the official NSE dataset and Google News references for DELPHI WORLD MONEY LTD (DELPHIFX) as of 2026-11-13, the Judge rules: (1) Price & 5D History: Close ₹6.04 (1D +4.86%, 5D +14.18%, 3 Bull Days vs 2 Bear Days, 50% intraday candle close vs VWAP ₹6.04); (2) Bull vs. Bear Period Forecast: Expected Bull Window = 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run) | Expected Bear Risk Window = 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only); (3) Google News Pulse: 1 Bullish / 1 Bearish / 3 Neutral headlines tracked; (4) Final Directive [STRONG BULLISH — BUY / ACCUMULATE]: Accumulate in ₹5.99–₹6.04 zone for 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run); target R1 ₹6.09 & R2 ₹6.09 (5D breakout ₹6.04). Stop-loss: ₹5.01.",
+      "judge_verdict_reasoning": "⚖️ COURTROOM RULING (🐂 AGENT 1 (BULL) WINS THE DEBATE | Bull Score: 90/100 vs. Bear Score: 10/100): After hearing Agent 1 (Bull) and Agent 2 (Bear) cross-examine the official NSE dataset and Google News references for DELPHI WORLD MONEY LTD (DELPHIFX) as of 2026-11-13, the Judge rules: (1) Price & 5D History: Close ₹6.04 (1D +4.86%, 5D +14.18%, 3 Bull Days vs 2 Bear Days, 50% intraday candle close vs VWAP ₹6.04); (2) Bull vs. Bear Period Forecast: Expected Bull Window = 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run) | Expected Bear Risk Window = 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only); (3) Google News Pulse: 1 Bullish / 0 Bearish / 4 Neutral headlines tracked; (4) Final Directive [STRONG BULLISH — BUY / ACCUMULATE]: Accumulate in ₹5.99–₹6.04 zone for 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run); target R1 ₹6.09 & R2 ₹6.09 (5D breakout ₹6.04). Stop-loss: ₹5.01.",
       "trade_levels": {
         "latest_date": "2026-11-13",
         "open": 6.04,
@@ -2767,18 +2767,18 @@
           "google_search_url": "https://news.google.com/search?q=EICHER%20MOTORS%20EICHERMOT%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
-          "title": "Eicher Motors (NSE:EICHERMOT): Why Did It Appoint Walker Chandiok as New Auditor? - Kalkine India",
-          "source": "Kalkine India",
-          "published_at": "Tue, 08 Dec 2026 03:35:00",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeFVGaUFjSGhPSk5rVURLRHJlRWJUX1ZuQUNpNDVzWmt2M3h6X1Bkd3NQeDlsT1J2ZldJdHc0X2w0RmtjeWhDZzdYb1d1VFRvNGJENk94ZUNQZVk1OF84UUdESVgyYzZLbVpLTFNxemZORFlwXzA0N1hEQ3J2U010NUpXempYeGtvTHg4NlRWVXNmeVpfVGVPV3BFclJ3dlY1QWJWRkJoamt4OXFDbzByU3JJM3ZnLTVVSHFWS2FIM3U4dw?oc=5",
-          "sentiment": "NEUTRAL",
-          "google_search_url": "https://news.google.com/search?q=EICHER%20MOTORS%20EICHERMOT%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
           "title": "Eicher Motors Limited Revenue Breakdown – NSE:EICHERMOT - TradingView",
           "source": "TradingView",
           "published_at": "Sat, 25 Jul 2026 07:53:58",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ka0t0U0sxN05HTjQzdnJyX0pDYXFFRnFuU3ZfbG03WnRNQWUyN3ZsY2hEV2hTRi1PZkZsZ0Q1SXhOblFtUDFWVTdIWGl1ZDFNU1E1blY1SnZlaGNlTk1zWXQ4aTNoTl9lNEhGNWEzR1gzTVNUU0hxdVBR?oc=5",
+          "sentiment": "NEUTRAL",
+          "google_search_url": "https://news.google.com/search?q=EICHER%20MOTORS%20EICHERMOT%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
+          "title": "Eicher Motors (NSE:EICHERMOT): Why Did It Appoint Walker Chandiok as New Auditor? - Kalkine India",
+          "source": "Kalkine India",
+          "published_at": "Tue, 08 Dec 2026 03:35:00",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeFVGaUFjSGhPSk5rVURLRHJlRWJUX1ZuQUNpNDVzWmt2M3h6X1Bkd3NQeDlsT1J2ZldJdHc0X2w0RmtjeWhDZzdYb1d1VFRvNGJENk94ZUNQZVk1OF84UUdESVgyYzZLbVpLTFNxemZORFlwXzA0N1hEQ3J2U010NUpXempYeGtvTHg4NlRWVXNmeVpfVGVPV3BFclJ3dlY1QWJWRkJoamt4OXFDbzByU3JJM3ZnLTVVSHFWS2FIM3U4dw?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=EICHER%20MOTORS%20EICHERMOT%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
@@ -2954,7 +2954,7 @@
       "bear_case": [
         "📉 Overhead Supply & Upper-Wick Rejection (-0.00% from Day's High ₹68.30): Sellers capped ETML at ₹68.30 and forced a close at ₹68.30 (2/5 bearish sessions in the last 5 days), leaving the stock -11.30% below its 5-day peak of ₹77.00.",
         "⚠️ Sub-Average Volume Conviction (0.15x of 5-Day Avg): Volume of 1,200 shares fell short of the 5-day average (7,920 shares), challenging Agent 1's claim that buyers have enough momentum to clear ₹68.30 / R1 ₹68.85.",
-        "📰 Google News Caution / Market Risk Reference (TradingView): \"GOODYEAR Stock Price and Chart — NSE:GOODYEAR - TradingView\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
+        "📰 Google News Caution / Market Risk Reference (Univest): \"EMERALD TYRE MANUF LTD Share Price today: valuation view - Univest\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
         "⏳ Expected Bear Period (1 to 3 Trading Sessions (Short Pullback / Consolidation)) & Breakdown Risk: If ETML stays below VWAP ₹68.30 or breaches S1 ₹67.75 (-0.81%), expect 1 to 3 Trading Sessions (Short Pullback / Consolidation) toward S2 ₹67.75 (-0.81%) and 5D Low ₹66.00 (Stop-Loss ₹65.47)."
       ],
       "bull_rebuttal": "🐂 Agent 1 (Bull) Rebuts Agent 2 (Bear): \"Agent 2 warns of a 1 to 3 Trading Sessions (Short Pullback / Consolidation) pullback from ₹68.30, but NSE data + Google News favor the bulls: ETML holds +2.55% 5-day momentum (3 Bull Days vs 2 Bear Days) with volume at 0.15x of the 5-day average (1,200 vs 7,920 avg) and ₹0.01 Cr turnover (Rank #3234). Buyers defended ₹68.30 (50% candle close), supporting a 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside) run toward R1 ₹68.85 and R2 ₹68.85!\"",
@@ -3003,10 +3003,10 @@
           "google_search_url": "https://news.google.com/search?q=EMERALD%20TYRE%20MANUF%20ETML%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
-          "title": "GOODYEAR Stock Price and Chart — NSE:GOODYEAR - TradingView",
-          "source": "TradingView",
-          "published_at": "Fri, 02 Oct 2020 17:55:37",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1icUNPNk1ycjRsQTVsRnRTWlJlU1p1YmszU2NGSmVSMUFqUWliUmFrWGEyUUpQUnFyejFxdGxybXZzVG9kQ2twTHVLLUpYendPc1RvUUpzeU8zRDc2bkE?oc=5",
+          "title": "EMERALD TYRE MANUF LTD Share Price today: valuation view - Univest",
+          "source": "Univest",
+          "published_at": "Mon, 31 Aug 2026 07:00:00",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUGdtZEQxNlpHZUZDVUVObVZYbGVDZDhoR1o4U1UtRUtJdTB4SkxkSVoyNDJhWHBoLXJ3eURzclV6eVlSbVR1T3JFZWxzTkg4NGd3NWVlOWtSN2YtVy12V01aR3YyNnVRLTRreWxiZnhtZXpYX0xUSDdJcmlDNWE3RDF6c0ZkTzFnZDhsdzZR?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=EMERALD%20TYRE%20MANUF%20ETML%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         }
@@ -3159,16 +3159,16 @@
       "company_name": "BILLIONBRAINS GARAGE VN L",
       "verdict": "STRONG BULLISH — BUY / ACCUMULATE",
       "debate_winner": "🐂 AGENT 1 (BULL) WINS THE DEBATE",
-      "bull_score": 80,
-      "bear_score": 20,
-      "confidence_score": 80,
-      "risk_score": 20,
+      "bull_score": 77,
+      "bear_score": 23,
+      "confidence_score": 77,
+      "risk_score": 23,
       "watchlist_action": "ADD",
       "analyst_summary": "Open-Source NSE + Google News Analysis for BILLIONBRAINS GARAGE VN L (GROWW) on 2026-11-13: Close ₹224.95 (1D +1.48%, 5D +4.59%), Bull Period: 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run), Bear Period: 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only).",
       "bull_case": [
         "📈 5-Session NSE Uptrend (+4.59% 5D gain | 4 Bull Days vs 1 Bear Days): GROWW rallied +7.86% from its 5-day base of ₹208.55 to settle at ₹224.95 on 2026-11-13 (1D move +1.48%, intraday range ₹218.68–₹229.16), recovering +2.87% off the session low (60% candle range position).",
         "🏛️ Liquid NSE Cash-Market Depth: GROWW recorded 38,206,011 shares (₹859.44 Cr daily turnover, 0.59x of 5-day average 64,524,119 shares), ranking #19 out of 3456 traded NSE stocks (Top 0.5% liquidity).",
-        "📰 Google News Bullish Reference (Univest): \"GROWW 52 Week High Streak: repeated highs and valuation - Univest\" — supports positive catalyst attention for GROWW.",
+        "📰 Google News Bullish Reference (Upstox): \"Groww Share Price - Upstox\" — supports positive catalyst attention for GROWW.",
         "⏳ Expected Bull Period (5 to 12 Trading Sessions (1–2.5 Weeks Bull Run)) & Upside Targets (Risk:Reward 1.75x): Holding S1 ₹219.36 projects a 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run) upside window toward R1 ₹229.84 (+2.17%), R2 ₹234.74 (+4.35%), and 5D High ₹229.16."
       ],
       "bear_case": [
@@ -3191,11 +3191,11 @@
       },
       "google_news": [
         {
-          "title": "GROWW 52 Week High Streak: repeated highs and valuation - Univest",
-          "source": "Univest",
-          "published_at": "Fri, 04 Dec 2026 04:14:00",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQakd3YjVYblk2MGtGVzJEOWd6eUhCcUJCQ1FydHBQamtueHpEczBtdm9KWnh1bndsekt4UEtOWnBQeEkyZGI1aGRtVHBiN3pfOVNaRDY4eFdUZ2N0V0loLUFRQTdMMC1BdXJiR3F3NEJUTEt6YWQxNVpVa2lwOVQ2Slg3ZHpWSFZEanRKNmhMTUs4bTllbERTUWF0TQ?oc=5",
-          "sentiment": "BULLISH",
+          "title": "Groww Share Price - Upstox",
+          "source": "Upstox",
+          "published_at": "Fri, 11 Dec 2026 04:18:42",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BTUlLMDBUd3d1LTR1MnptREhXalo0N0ZvRmltUEZVandlaEx2NVVZM01OT01SRnktU01wbms3Y2prOVVXdFcxZklJb0xqQ3BWOUNZcndXWTJkMkgtRU1oQW1fYVZWSTNqZlU4bVBtejNCUQ?oc=5",
+          "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=BILLIONBRAINS%20GARAGE%20VN%20L%20GROWW%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
@@ -3204,6 +3204,14 @@
           "published_at": "Thu, 13 Nov 2025 17:26:35",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE00cHh2RFFQallkMTZJNVZuQTU5dGF0dGEyUVRIM1lpLXlYaXV5dkJJQnN2clpudmlMQVpZVlVLWlQydGpQRjhkemhwQnd1eGNPUUhxQTY5MA?oc=5",
           "sentiment": "NEUTRAL",
+          "google_search_url": "https://news.google.com/search?q=BILLIONBRAINS%20GARAGE%20VN%20L%20GROWW%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
+          "title": "Groww Share Price Falls 3.45%: Valuation and Sector View - Univest",
+          "source": "Univest",
+          "published_at": "Mon, 23 Nov 2026 08:00:00",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRTZCM2p2bVBUS2lhSnA1UHNTZWpFVFR1YlNjaTN2VTB4bHJUMGJ6Y1BRdV9ldTNwdlhKeHVNSHhob1JZYk1vMUlGV0p4YlYzdDV6RWtBNHk1ejZrYXBBT2dWTUlGa2M4NkFCaUNCcHh6eEhnSWctbXRjT0xTUmNEei1yRGFWVFhiaUE?oc=5",
+          "sentiment": "BEARISH",
           "google_search_url": "https://news.google.com/search?q=BILLIONBRAINS%20GARAGE%20VN%20L%20GROWW%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
@@ -3221,21 +3229,13 @@
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5MUjZKN0tGcG44VFhPbWIzZGFjRjNqN2dPVWJIUHlMVkc2b2RBNFlZZVFkTWtRaVNJTTJZUWltYy1ENGtfOU1tOTlsVHc5YVFobnRsVzVoSQ?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=BILLIONBRAINS%20GARAGE%20VN%20L%20GROWW%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
-          "title": "Groww Share Price Falls 3.45%: Valuation and Sector View - Univest",
-          "source": "Univest",
-          "published_at": "Mon, 23 Nov 2026 08:00:00",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRTZCM2p2bVBUS2lhSnA1UHNTZWpFVFR1YlNjaTN2VTB4bHJUMGJ6Y1BRdV9ldTNwdlhKeHVNSHhob1JZYk1vMUlGV0p4YlYzdDV6RWtBNHk1ejZrYXBBT2dWTUlGa2M4NkFCaUNCcHh6eEhnSWctbXRjT0xTUmNEei1yRGFWVFhiaUE?oc=5",
-          "sentiment": "BEARISH",
-          "google_search_url": "https://news.google.com/search?q=BILLIONBRAINS%20GARAGE%20VN%20L%20GROWW%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         }
       ],
       "hidden_risks": [
         "Intraday volatility band is 4.79% (₹218.68–₹229.16); breach of S1 ₹219.36 exposes S2 ₹213.78 (Stop-Loss ₹206.88).",
         "5-Day range spans ₹208.55 to ₹229.16; overhead supply sits at R1 ₹229.84 and R2 ₹234.74."
       ],
-      "judge_verdict_reasoning": "⚖️ COURTROOM RULING (🐂 AGENT 1 (BULL) WINS THE DEBATE | Bull Score: 80/100 vs. Bear Score: 20/100): After hearing Agent 1 (Bull) and Agent 2 (Bear) cross-examine the official NSE dataset and Google News references for BILLIONBRAINS GARAGE VN L (GROWW) as of 2026-11-13, the Judge rules: (1) Price & 5D History: Close ₹224.95 (1D +1.48%, 5D +4.59%, 4 Bull Days vs 1 Bear Days, 60% intraday candle close vs VWAP ₹224.26); (2) Bull vs. Bear Period Forecast: Expected Bull Window = 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run) | Expected Bear Risk Window = 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only); (3) Google News Pulse: 1 Bullish / 1 Bearish / 3 Neutral headlines tracked; (4) Final Directive [STRONG BULLISH — BUY / ACCUMULATE]: Accumulate in ₹219.36–₹224.95 zone for 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run); target R1 ₹229.84 & R2 ₹234.74 (5D breakout ₹229.16). Stop-loss: ₹206.88.",
+      "judge_verdict_reasoning": "⚖️ COURTROOM RULING (🐂 AGENT 1 (BULL) WINS THE DEBATE | Bull Score: 77/100 vs. Bear Score: 23/100): After hearing Agent 1 (Bull) and Agent 2 (Bear) cross-examine the official NSE dataset and Google News references for BILLIONBRAINS GARAGE VN L (GROWW) as of 2026-11-13, the Judge rules: (1) Price & 5D History: Close ₹224.95 (1D +1.48%, 5D +4.59%, 4 Bull Days vs 1 Bear Days, 60% intraday candle close vs VWAP ₹224.26); (2) Bull vs. Bear Period Forecast: Expected Bull Window = 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run) | Expected Bear Risk Window = 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only); (3) Google News Pulse: 0 Bullish / 1 Bearish / 4 Neutral headlines tracked; (4) Final Directive [STRONG BULLISH — BUY / ACCUMULATE]: Accumulate in ₹219.36–₹224.95 zone for 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run); target R1 ₹229.84 & R2 ₹234.74 (5D breakout ₹229.16). Stop-loss: ₹206.88.",
       "trade_levels": {
         "latest_date": "2026-11-13",
         "open": 220.0,
@@ -3599,22 +3599,22 @@
       "company_name": "HMA AGRO INDUSTRIES LTD",
       "verdict": "MODERATE BULLISH — BUY ON DIPS",
       "debate_winner": "🐂 AGENT 1 (BULL) WINS THE DEBATE",
-      "bull_score": 65,
-      "bear_score": 35,
-      "confidence_score": 65,
-      "risk_score": 35,
+      "bull_score": 62,
+      "bear_score": 38,
+      "confidence_score": 62,
+      "risk_score": 38,
       "watchlist_action": "ADD",
       "analyst_summary": "Open-Source NSE + Google News Analysis for HMA AGRO INDUSTRIES LTD (HMAAGRO) on 2026-11-13: Close ₹27.40 (1D +0.62%, 5D +1.18%), Bull Period: 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside), Bear Period: 1 to 3 Trading Sessions (Short Pullback / Consolidation).",
       "bull_case": [
         "📈 5-Session NSE Uptrend (+1.18% 5D gain | 3 Bull Days vs 2 Bear Days): HMAAGRO rallied +3.75% from its 5-day base of ₹26.41 to settle at ₹27.40 on 2026-11-13 (1D move +0.62%, intraday range ₹26.78–₹27.75), recovering +2.32% off the session low (64% candle range position).",
         "🏛️ Liquid NSE Cash-Market Depth: HMAAGRO recorded 837,581 shares (₹2.29 Cr daily turnover, 0.63x of 5-day average 1,322,937 shares), ranking #1439 out of 3456 traded NSE stocks (Top 41.6% liquidity).",
-        "📰 Google News Bullish Reference (NDTV Profit): \"HMA Agro Industries Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit\" — supports positive catalyst attention for HMAAGRO.",
+        "📰 Google News Bullish Reference (Kalkine India): \"HMA Agro Industries Stock: Price Action, Valuation and Momentum - Kalkine India\" — supports positive catalyst attention for HMAAGRO.",
         "⏳ Expected Bull Period (3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside)) & Upside Targets (Risk:Reward 1.66x): Holding S1 ₹26.87 projects a 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside) upside window toward R1 ₹27.84 (+1.61%), R2 ₹28.28 (+3.21%), and 5D High ₹28.92."
       ],
       "bear_case": [
         "📉 Overhead Supply & Upper-Wick Rejection (-1.26% from Day's High ₹27.75): Sellers capped HMAAGRO at ₹27.75 and forced a close at ₹27.40 (2/5 bearish sessions in the last 5 days), leaving the stock -5.26% below its 5-day peak of ₹28.92.",
         "⚠️ Sub-Average Volume Conviction (0.63x of 5-Day Avg): Volume of 837,581 shares fell short of the 5-day average (1,322,937 shares), challenging Agent 1's claim that buyers have enough momentum to clear ₹27.75 / R1 ₹27.84.",
-        "📰 Google News Caution / Market Risk Reference (Kalkine India): \"HMA Agro Industries Limited (NSE:HMAAGRO) Showcases Basmati Rice Brands at Food Africa 2026 in Cairo - Kalkine India\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
+        "📰 Google News Caution / Market Risk Reference (Alice Blue): \"HMA Agro Industries Ltd Share Price Today NSE/BSE Charts - Alice Blue\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
         "⏳ Expected Bear Period (1 to 3 Trading Sessions (Short Pullback / Consolidation)) & Breakdown Risk: If HMAAGRO stays below VWAP ₹27.31 or breaches S1 ₹26.87 (-1.93%), expect 1 to 3 Trading Sessions (Short Pullback / Consolidation) toward S2 ₹26.34 (-3.87%) and 5D Low ₹26.41 (Stop-Loss ₹26.20)."
       ],
       "bull_rebuttal": "🐂 Agent 1 (Bull) Rebuts Agent 2 (Bear): \"Agent 2 warns of a 1 to 3 Trading Sessions (Short Pullback / Consolidation) pullback from ₹27.75, but NSE data + Google News favor the bulls: HMAAGRO holds +1.18% 5-day momentum (3 Bull Days vs 2 Bear Days) with volume at 0.63x of the 5-day average (837,581 vs 1,322,937 avg) and ₹2.29 Cr turnover (Rank #1439). Buyers defended ₹26.78 (64% candle close), supporting a 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside) run toward R1 ₹27.84 and R2 ₹28.28!\"",
@@ -3655,18 +3655,18 @@
           "google_search_url": "https://news.google.com/search?q=HMA%20AGRO%20INDUSTRIES%20HMAAGRO%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
-          "title": "HMA Agro Industries Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
-          "source": "NDTV Profit",
-          "published_at": "Tue, 26 May 2026 07:08:54",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DZjgzRWtoelRFTlY1MVlJWVhJeVNMODVQTG9NRkhkd0JkMDVMaTl6VlVKRFJLLWhTamNDNDRTdmRvUHBpVmdfaGRSc0UwRHJSM1gzb1FHbzh0czNmQmpYSmZzTmNiMk1KOTk0c2xENA?oc=5",
-          "sentiment": "BULLISH",
-          "google_search_url": "https://news.google.com/search?q=HMA%20AGRO%20INDUSTRIES%20HMAAGRO%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
           "title": "HMA Agro Industries Limited (NSE:HMAAGRO) Showcases Basmati Rice Brands at Food Africa 2026 in Cairo - Kalkine India",
           "source": "Kalkine India",
           "published_at": "Tue, 08 Dec 2026 09:54:00",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbzl5emkzWnZtaUJrMlJVVEg0elNsUmN2X2JBV0NRUEVNemxOV21XMjFnZUIxb2hFQVhCTVFjeW9MLU9pTUQxYW5DbWJOeDg2a01wd0pvN0xlUFAzOTZINzA2LTlndGNBZk0yVE9kUlBud3ZwTmswSGVYeEh6RFFGR2sxN2Nrck05R1VsZW9pcC02RWVocVR1R3NMS0syNm9uYlZ3T3l3R2FOVE5TS3BuVTJtdTZjbjQxZTZuakk1ZDlqeFNvbnlMUkhoaW5uUHNKUTZJd29Saw?oc=5",
+          "sentiment": "NEUTRAL",
+          "google_search_url": "https://news.google.com/search?q=HMA%20AGRO%20INDUSTRIES%20HMAAGRO%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
+          "title": "HMA Agro Industries Ltd Share Price Today NSE/BSE Charts - Alice Blue",
+          "source": "Alice Blue",
+          "published_at": "Tue, 08 Sep 2026 17:04:56",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1VOC01YTNQVTZpNHVtd3NlLVFtdGplODlOV0RnaFRtclM2TUxRaDJaUVpjV1RCb0FDN1I5QkRZeWxHT0lyczQ0VmFvUjhxX2hrT0RaN0tlLWN2dnlsM05NYUlXZDBsR2MzOUV0MGhRdHRUaldJb0cxag?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=HMA%20AGRO%20INDUSTRIES%20HMAAGRO%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         }
@@ -3675,7 +3675,7 @@
         "Intraday volatility band is 3.62% (₹26.78–₹27.75); breach of S1 ₹26.87 exposes S2 ₹26.34 (Stop-Loss ₹26.20).",
         "5-Day range spans ₹26.41 to ₹28.92; overhead supply sits at R1 ₹27.84 and R2 ₹28.28."
       ],
-      "judge_verdict_reasoning": "⚖️ COURTROOM RULING (🐂 AGENT 1 (BULL) WINS THE DEBATE | Bull Score: 65/100 vs. Bear Score: 35/100): After hearing Agent 1 (Bull) and Agent 2 (Bear) cross-examine the official NSE dataset and Google News references for HMA AGRO INDUSTRIES LTD (HMAAGRO) as of 2026-11-13, the Judge rules: (1) Price & 5D History: Close ₹27.40 (1D +0.62%, 5D +1.18%, 3 Bull Days vs 2 Bear Days, 64% intraday candle close vs VWAP ₹27.31); (2) Bull vs. Bear Period Forecast: Expected Bull Window = 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside) | Expected Bear Risk Window = 1 to 3 Trading Sessions (Short Pullback / Consolidation); (3) Google News Pulse: 1 Bullish / 0 Bearish / 4 Neutral headlines tracked; (4) Final Directive [MODERATE BULLISH — BUY ON DIPS]: Buy on dips above Support S1 ₹26.87 for 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside); breakout above R1 ₹27.84 targets R2 ₹28.28 and 5D High ₹28.92. Stop-loss: ₹26.20.",
+      "judge_verdict_reasoning": "⚖️ COURTROOM RULING (🐂 AGENT 1 (BULL) WINS THE DEBATE | Bull Score: 62/100 vs. Bear Score: 38/100): After hearing Agent 1 (Bull) and Agent 2 (Bear) cross-examine the official NSE dataset and Google News references for HMA AGRO INDUSTRIES LTD (HMAAGRO) as of 2026-11-13, the Judge rules: (1) Price & 5D History: Close ₹27.40 (1D +0.62%, 5D +1.18%, 3 Bull Days vs 2 Bear Days, 64% intraday candle close vs VWAP ₹27.31); (2) Bull vs. Bear Period Forecast: Expected Bull Window = 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside) | Expected Bear Risk Window = 1 to 3 Trading Sessions (Short Pullback / Consolidation); (3) Google News Pulse: 0 Bullish / 0 Bearish / 5 Neutral headlines tracked; (4) Final Directive [MODERATE BULLISH — BUY ON DIPS]: Buy on dips above Support S1 ₹26.87 for 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside); breakout above R1 ₹27.84 targets R2 ₹28.28 and 5D High ₹28.92. Stop-loss: ₹26.20.",
       "trade_levels": {
         "latest_date": "2026-11-13",
         "open": 27.2,
@@ -4149,10 +4149,10 @@
       "company_name": "INDIAN RENEWABLE ENERGY",
       "verdict": "MODERATE BULLISH — BUY ON DIPS",
       "debate_winner": "🐂 AGENT 1 (BULL) WINS THE DEBATE",
-      "bull_score": 67,
-      "bear_score": 33,
-      "confidence_score": 67,
-      "risk_score": 33,
+      "bull_score": 64,
+      "bear_score": 36,
+      "confidence_score": 64,
+      "risk_score": 36,
       "watchlist_action": "ADD",
       "analyst_summary": "Open-Source NSE + Google News Analysis for INDIAN RENEWABLE ENERGY (IREDA) on 2026-11-13: Close ₹118.30 (1D -1.29%, 5D +6.14%), Bull Period: 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside), Bear Period: 1 to 3 Trading Sessions (Short Pullback / Consolidation).",
       "bull_case": [
@@ -4164,7 +4164,7 @@
       "bear_case": [
         "📉 Overhead Supply & Upper-Wick Rejection (-1.27% from Day's High ₹119.82): Sellers capped IREDA at ₹119.82 and forced a close at ₹118.30 (2/5 bearish sessions in the last 5 days), leaving the stock -4.59% below its 5-day peak of ₹123.99.",
         "⚠️ Sub-Average Volume Conviction (0.29x of 5-Day Avg): Volume of 4,892,290 shares fell short of the 5-day average (16,601,142 shares), challenging Agent 1's claim that buyers have enough momentum to clear ₹119.82 / R1 ₹119.65.",
-        "📰 Google News Caution / Market Risk Reference (NDTV Profit): \"Indian Renewable Energy Development Agency Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
+        "📰 Google News Caution / Market Risk Reference (Kotak Neo): \"NSE F&O Changes From November 25: IREDA and IEX Exit Derivatives Segment; Acutaas Chemicals and Apar Industries Added - Kotak Neo\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
         "⏳ Expected Bear Period (1 to 3 Trading Sessions (Short Pullback / Consolidation)) & Breakdown Risk: If IREDA stays below VWAP ₹118.48 or breaches S1 ₹117.14 (-0.98%), expect 1 to 3 Trading Sessions (Short Pullback / Consolidation) toward S2 ₹115.97 (-1.97%) and 5D Low ₹108.00 (Stop-Loss ₹107.14)."
       ],
       "bull_rebuttal": "🐂 Agent 1 (Bull) Rebuts Agent 2 (Bear): \"Agent 2 warns of a 1 to 3 Trading Sessions (Short Pullback / Consolidation) pullback from ₹119.82, but NSE data + Google News favor the bulls: IREDA holds +6.14% 5-day momentum (3 Bull Days vs 2 Bear Days) with volume at 0.29x of the 5-day average (4,892,290 vs 16,601,142 avg) and ₹57.88 Cr turnover (Rank #375). Buyers defended ₹117.31 (39% candle close), supporting a 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside) run toward R1 ₹119.65 and R2 ₹120.99!\"",
@@ -4185,14 +4185,6 @@
           "source": "Kotak Neo",
           "published_at": "Mon, 30 Nov 2026 08:00:00",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNlNwTlJFMVEyUmFWVTlvSkNiYkdadWFRUUVIVE8tWFNZRVp0YzFYSVJWa2o3aDE5clhwMWZHZmRxb2ZTVDRnRVRxekFJb01fb0JUaHNTUEFFTURieWVYMHhBYWFxanM5N084ZUtOanRjNzZFSFBNM25VSW43YTNVM3BiSlFGd1g1aUJETUY0N2tQNjNuV0tCREtMamRQM2FhQl9teEUzWWxVUQ?oc=5",
-          "sentiment": "NEUTRAL",
-          "google_search_url": "https://news.google.com/search?q=INDIAN%20RENEWABLE%20ENERGY%20IREDA%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
-          "title": "IREDA (NSE:IREDA) Announces Officials Authorized for Stock Exchange Disclosures - Kalkine Media",
-          "source": "Kalkine Media",
-          "published_at": "Fri, 11 Dec 2026 04:57:00",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN2piaVBkUEZLSWpqQnRwV1RhWU9XdWdWWnJ6Qm81RWtrWkpGQy1RdlYyZ0hxWlVuei1qWW1iTEhRMTZadWZ4NktNa2dDUmNJbkE3ckpSdzlkaVpSd0NPcmVsZGFIZ3BHOVN1ZG0xMnZFRVBQMlV4QXpVaGFVNmNycnhiMkRMN1N0R2E4dW5tbVhSM3FGeC1RSDQzVVRaQzJRaDlIYU9rV3llNDRhT1p5bVdsQVV5UllGUm52NVZXamU?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=INDIAN%20RENEWABLE%20ENERGY%20IREDA%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
@@ -4219,13 +4211,21 @@
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxON3Nybi1hYmhHZWVxNDFQSGVhWVVDUXhweWstdXBqTVVqdjBxbWZieFcxdDdkblVmSTZ4QUcxTFJ1bkYzVjgwMHBWMlF1VDRNRGw3aVRNaFphMnZ5ZXRzV054UE95UUNQME9rRElwRHpYbDJiY1V3a0pYU1NwcnhuS1UtQlVGS093aHFrRGFsM0VOZWdtSm9KbmFheVRCR1U?oc=5",
           "sentiment": "BULLISH",
           "google_search_url": "https://news.google.com/search?q=INDIAN%20RENEWABLE%20ENERGY%20IREDA%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
+          "title": "NSE F&O Changes From November 25: IREDA and IEX Exit Derivatives Segment; Acutaas Chemicals and Apar Industries Added - Kotak Neo",
+          "source": "Kotak Neo",
+          "published_at": "Wed, 25 Nov 2026 08:00:00",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNnJoQ3pQeVEwaWhXcjNfcTFhcTAyampMWnJ2bVFhNkQ4YmV5V0I1cG1kUnQ4S1FKczF4R0EtVlNQNkktNXRBM1J4NEcyUzZhZEhCQlI0eVhTelYzX3lGZTJuV09JX2JmTktiRUtBUHZ1RktONF9YUmxPMTROSmJWMURPNzhUZWRsSl9nbTRzYWpOUFFqN3V5S1NZMDlhVFhYd0xEVzNtVmJDTEZNYWN1YXNBMGtpWnZtbGRVeWtRRkE5SFVCQ3RqUFJwaGNkaUJTSGlIZzZueVQ5bWMwNmpuRg?oc=5",
+          "sentiment": "BEARISH",
+          "google_search_url": "https://news.google.com/search?q=INDIAN%20RENEWABLE%20ENERGY%20IREDA%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         }
       ],
       "hidden_risks": [
         "Intraday volatility band is 2.14% (₹117.31–₹119.82); breach of S1 ₹117.14 exposes S2 ₹115.97 (Stop-Loss ₹107.14).",
         "5-Day range spans ₹108.00 to ₹123.99; overhead supply sits at R1 ₹119.65 and R2 ₹120.99."
       ],
-      "judge_verdict_reasoning": "⚖️ COURTROOM RULING (🐂 AGENT 1 (BULL) WINS THE DEBATE | Bull Score: 67/100 vs. Bear Score: 33/100): After hearing Agent 1 (Bull) and Agent 2 (Bear) cross-examine the official NSE dataset and Google News references for INDIAN RENEWABLE ENERGY (IREDA) as of 2026-11-13, the Judge rules: (1) Price & 5D History: Close ₹118.30 (1D -1.29%, 5D +6.14%, 3 Bull Days vs 2 Bear Days, 39% intraday candle close vs VWAP ₹118.48); (2) Bull vs. Bear Period Forecast: Expected Bull Window = 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside) | Expected Bear Risk Window = 1 to 3 Trading Sessions (Short Pullback / Consolidation); (3) Google News Pulse: 1 Bullish / 0 Bearish / 4 Neutral headlines tracked; (4) Final Directive [MODERATE BULLISH — BUY ON DIPS]: Buy on dips above Support S1 ₹117.14 for 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside); breakout above R1 ₹119.65 targets R2 ₹120.99 and 5D High ₹123.99. Stop-loss: ₹107.14.",
+      "judge_verdict_reasoning": "⚖️ COURTROOM RULING (🐂 AGENT 1 (BULL) WINS THE DEBATE | Bull Score: 64/100 vs. Bear Score: 36/100): After hearing Agent 1 (Bull) and Agent 2 (Bear) cross-examine the official NSE dataset and Google News references for INDIAN RENEWABLE ENERGY (IREDA) as of 2026-11-13, the Judge rules: (1) Price & 5D History: Close ₹118.30 (1D -1.29%, 5D +6.14%, 3 Bull Days vs 2 Bear Days, 39% intraday candle close vs VWAP ₹118.48); (2) Bull vs. Bear Period Forecast: Expected Bull Window = 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside) | Expected Bear Risk Window = 1 to 3 Trading Sessions (Short Pullback / Consolidation); (3) Google News Pulse: 1 Bullish / 1 Bearish / 3 Neutral headlines tracked; (4) Final Directive [MODERATE BULLISH — BUY ON DIPS]: Buy on dips above Support S1 ₹117.14 for 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside); breakout above R1 ₹119.65 targets R2 ₹120.99 and 5D High ₹123.99. Stop-loss: ₹107.14.",
       "trade_levels": {
         "latest_date": "2026-11-13",
         "open": 118.8,
@@ -4307,18 +4307,18 @@
           "google_search_url": "https://news.google.com/search?q=ITC%20ITC%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
-          "title": "ITC Ltd (ITC) Share Price Today, Live Chart and News - TechGraph",
-          "source": "TechGraph",
-          "published_at": "Fri, 11 Sep 2026 09:53:50",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pREZ2bW1vU3VDQU9pay1XWW1xSzJxRTVFeFBoOERaQW1IMWFqRUJhTzZfcVhDQVNMYjJud0ZMVWJXVjZURkZQQndTRHJtYXkzSmxXYjlBN1VWWlk?oc=5",
-          "sentiment": "NEUTRAL",
-          "google_search_url": "https://news.google.com/search?q=ITC%20ITC%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
           "title": "Stocks to watch, Nov 3: Lupin, ITC, Marico, NBCC, SBI, NSE, VMS TMT, Samvardhana Motherson, PTC India - Upstox",
           "source": "Upstox",
           "published_at": "Mon, 02 Nov 2026 08:00:00",
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPS21ydHRNLUcwRkVLcG1SNFo4aWVuWWt3UFJscDJGZUZvMzduNXNjcHJLNlY4MEVKSEpFWDJZSWxteUZKZURCUi1Rb0NLaW1aSVVGOFdsSDRvOHFJX0JHZF9XVVpGTTd2aTdwbWtjdW5WUm9hdWotQWdKQkVOazlwRmM5ckxBQmJmM2JZSnZVTnlfZWVhTVl5YzFBYjBTVWFablZ6TEJSLVU4bEpQQkY2R0JNRFcwd0tqYTRVb0lqZkI4YUlXY0QwYW9JbG5vQVBPNEp4Q09tVEI5ekdxMVlZbHE0TG4?oc=5",
+          "sentiment": "NEUTRAL",
+          "google_search_url": "https://news.google.com/search?q=ITC%20ITC%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
+          "title": "ITC Ltd (ITC) Share Price Today, Live Chart and News - TechGraph",
+          "source": "TechGraph",
+          "published_at": "Fri, 11 Sep 2026 09:53:50",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pREZ2bW1vU3VDQU9pay1XWW1xSzJxRTVFeFBoOERaQW1IMWFqRUJhTzZfcVhDQVNMYjJud0ZMVWJXVjZURkZQQndTRHJtYXkzSmxXYjlBN1VWWlk?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=ITC%20ITC%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
@@ -4367,60 +4367,44 @@
       "security_key": "NSE:id:INE209L01016",
       "symbol": "JWL",
       "company_name": "JUPITER WAGONS LIMITED",
-      "verdict": "MODERATE BULLISH — BUY ON DIPS",
-      "debate_winner": "🐂 AGENT 1 (BULL) WINS THE DEBATE",
-      "bull_score": 56,
-      "bear_score": 44,
-      "confidence_score": 56,
-      "risk_score": 44,
-      "watchlist_action": "ADD",
-      "analyst_summary": "Open-Source NSE + Google News Analysis for JUPITER WAGONS LIMITED (JWL) on 2026-11-13: Close ₹206.96 (1D -2.24%, 5D +4.56%), Bull Period: 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside), Bear Period: 1 to 3 Trading Sessions (Short Pullback / Consolidation).",
+      "verdict": "NEUTRAL / HOLD — WATCH BREAKOUT",
+      "debate_winner": "⚖️ SPLIT DECISION — TACTICAL RANGE DEBATE",
+      "bull_score": 53,
+      "bear_score": 47,
+      "confidence_score": 53,
+      "risk_score": 47,
+      "watchlist_action": "HOLD_WATCH",
+      "analyst_summary": "Open-Source NSE + Google News Analysis for JUPITER WAGONS LIMITED (JWL) on 2026-11-13: Close ₹206.96 (1D -2.24%, 5D +4.56%), Bull Period: 2 to 4 Trading Sessions (Range Bounce to R1), Bear Period: 2 to 4 Trading Sessions (Range Pullback to S1).",
       "bull_case": [
         "📈 5-Session NSE Uptrend (+4.56% 5D gain | 3 Bull Days vs 2 Bear Days): JWL rallied +6.62% from its 5-day base of ₹194.11 to settle at ₹206.96 on 2026-11-13 (1D move -2.24%, intraday range ₹205.50–₹210.90), recovering +0.71% off the session low (27% candle range position).",
         "🏛️ Bullish Volume Dry-Up on Pullback (0.46x of 5-Day Avg): Today's -2.24% dip occurred on just 820,982 shares vs the 5-day average of 1,797,174 shares (₹16.99 Cr turnover, NSE Rank #689 / 3456), proving institutions are not dumping shares.",
-        "📰 Google News Bullish Reference (Upstox): \"Jupiter Wagons shares in green as arm wins BESS project in Uttarakhand; reiterates ₹1,000 crore order book target by FY27 - Upstox\" — supports positive catalyst attention for JWL.",
-        "⏳ Expected Bull Period (3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside)) & Upside Targets (Risk:Reward 2.73x): Holding S1 ₹204.68 projects a 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside) upside window toward R1 ₹210.08 (+1.51%), R2 ₹213.19 (+3.01%), and 5D High ₹221.54."
+        "📰 Google News Bullish Reference (Simply Wall St): \"Jupiter Wagons (NSEI:JWL) Stock Forecast & Analyst Predictions - Simply Wall St\" — supports positive catalyst attention for JWL.",
+        "⏳ Expected Bull Period (2 to 4 Trading Sessions (Range Bounce to R1)) & Upside Targets (Risk:Reward 2.73x): Holding S1 ₹204.68 projects a 2 to 4 Trading Sessions (Range Bounce to R1) upside window toward R1 ₹210.08 (+1.51%), R2 ₹213.19 (+3.01%), and 5D High ₹221.54."
       ],
       "bear_case": [
         "📉 Overhead Supply & Upper-Wick Rejection (-1.87% from Day's High ₹210.90): Sellers capped JWL at ₹210.90 and forced a close at ₹206.96 (2/5 bearish sessions in the last 5 days), leaving the stock -6.58% below its 5-day peak of ₹221.54.",
         "⚠️ Sub-Average Volume Conviction (0.46x of 5-Day Avg): Volume of 820,982 shares fell short of the 5-day average (1,797,174 shares), challenging Agent 1's claim that buyers have enough momentum to clear ₹210.90 / R1 ₹210.08.",
-        "📰 Google News Caution / Market Risk Reference (CNBC TV18): \"Jupiter Wagons Ltd. Share Price Today - Jupiter Wagons Ltd. Stock Price Live NSE/BSE - CNBC TV18\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
-        "⏳ Expected Bear Period (1 to 3 Trading Sessions (Short Pullback / Consolidation)) & Breakdown Risk: If JWL stays below VWAP ₹207.79 or breaches S1 ₹204.68 (-1.10%), expect 1 to 3 Trading Sessions (Short Pullback / Consolidation) toward S2 ₹202.39 (-2.21%) and 5D Low ₹194.11 (Stop-Loss ₹192.56)."
+        "📰 Google News Caution / Market Risk Reference (Univest): \"Jupiter Wagons Share Price Target 2026 Analyst Forecast Bull and Bear Case - Univest\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
+        "⏳ Expected Bear Period (2 to 4 Trading Sessions (Range Pullback to S1)) & Breakdown Risk: If JWL stays below VWAP ₹207.79 or breaches S1 ₹204.68 (-1.10%), expect 2 to 4 Trading Sessions (Range Pullback to S1) toward S2 ₹202.39 (-2.21%) and 5D Low ₹194.11 (Stop-Loss ₹192.56)."
       ],
-      "bull_rebuttal": "🐂 Agent 1 (Bull) Rebuts Agent 2 (Bear): \"Agent 2 warns of a 1 to 3 Trading Sessions (Short Pullback / Consolidation) pullback from ₹210.90, but NSE data + Google News favor the bulls: JWL holds +4.56% 5-day momentum (3 Bull Days vs 2 Bear Days) with volume at 0.46x of the 5-day average (820,982 vs 1,797,174 avg) and ₹16.99 Cr turnover (Rank #689). Buyers defended ₹205.50 (27% candle close), supporting a 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside) run toward R1 ₹210.08 and R2 ₹213.19!\"",
-      "bear_rebuttal": "🐻 Agent 2 (Bear) Rebuts Agent 1 (Bull): \"Agent 1 claims a 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside) rally to R1 ₹210.08, yet buyers could not hold ₹210.90 today and settled at ₹206.96 vs VWAP ₹207.79 (-6.58% off the 5-day high ₹221.54). Unless JWL breaks above ₹210.08 on volume > 1,797,174 shares, a slip below S1 ₹204.68 activates 1 to 3 Trading Sessions (Short Pullback / Consolidation) toward S2 ₹202.39!\"",
+      "bull_rebuttal": "🐂 Agent 1 (Bull) Rebuts Agent 2 (Bear): \"Agent 2 warns of a 2 to 4 Trading Sessions (Range Pullback to S1) pullback from ₹210.90, but NSE data + Google News favor the bulls: JWL holds +4.56% 5-day momentum (3 Bull Days vs 2 Bear Days) with volume at 0.46x of the 5-day average (820,982 vs 1,797,174 avg) and ₹16.99 Cr turnover (Rank #689). Buyers defended ₹205.50 (27% candle close), supporting a 2 to 4 Trading Sessions (Range Bounce to R1) run toward R1 ₹210.08 and R2 ₹213.19!\"",
+      "bear_rebuttal": "🐻 Agent 2 (Bear) Rebuts Agent 1 (Bull): \"Agent 1 claims a 2 to 4 Trading Sessions (Range Bounce to R1) rally to R1 ₹210.08, yet buyers could not hold ₹210.90 today and settled at ₹206.96 vs VWAP ₹207.79 (-6.58% off the 5-day high ₹221.54). Unless JWL breaks above ₹210.08 on volume > 1,797,174 shares, a slip below S1 ₹204.68 activates 2 to 4 Trading Sessions (Range Pullback to S1) toward S2 ₹202.39!\"",
       "period_analysis": {
         "historical_bull_sessions_5d": "3 of 5 Sessions Bullish",
         "historical_bear_sessions_5d": "2 of 5 Sessions Bearish",
-        "expected_bull_period": "3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside)",
-        "expected_bear_period": "1 to 3 Trading Sessions (Short Pullback / Consolidation)",
-        "dominant_cycle": "🐂 BULL SWING CYCLE (3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside))",
+        "expected_bull_period": "2 to 4 Trading Sessions (Range Bounce to R1)",
+        "expected_bear_period": "2 to 4 Trading Sessions (Range Pullback to S1)",
+        "dominant_cycle": "⚖️ BALANCED SIDEWAYS CYCLE (2–4 Sessions Each Side)",
         "intraday_1d_bias": "🐻 Bearish / Below VWAP",
         "short_term_5d_bias": "🐂 Bullish (+4.56%)",
-        "swing_10_15d_outlook": "🐂 Bullish Accumulation"
+        "swing_10_15d_outlook": "⚖️ Range Consolidation"
       },
       "google_news": [
-        {
-          "title": "Jupiter Wagons shares in green as arm wins BESS project in Uttarakhand; reiterates ₹1,000 crore order book target by FY27 - Upstox",
-          "source": "Upstox",
-          "published_at": "Mon, 05 Oct 2026 07:00:00",
-          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOR05sRTB5SElQcEdfcWdvUVFWbFhONXFZOGlFNm44ekd4bmprUGxoV3VxcXFRZDFGS0lfekI3dE1Qd1I0eUpyWjN1WEo2a0t6TER1OTVSTVRWQ0tKTGNGNjFCLTc2YUVfU2ItMzc1bTlxWDFDcXdsYTVCTEVvTDhzMUsyODhxSmlieGxyVkxydGNGQ0hHblE3OElxNDZaVGtKRHlrdlF3dFBDSnV6aFVzSTJuSlVMRkp3ZlZYQUx0WG9zd19SNi1tcWc4SFRnZFpaRDBHUUZIZ3FoNWF4dUE2azlPOXpQY1NDRjQ0TkNOdUpuWlNIWnhoRkZvb29JbXJTRi1ZbkRKVlI5Q2M?oc=5",
-          "sentiment": "BULLISH",
-          "google_search_url": "https://news.google.com/search?q=JUPITER%20WAGONS%20JWL%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
         {
           "title": "Jupiter Wagons (NSEI:JWL) Stock Forecast & Analyst Predictions - Simply Wall St",
           "source": "Simply Wall St",
           "published_at": "Mon, 16 Nov 2026 08:00:00",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWTJFd1JTR2o4MWJ0SHV6NVVCblppZ1BLODFpSE9qbFFLU1ZEWGJ2OFRiTGo4Z2JoYXBmYkVMS1pLNTJkREx2S0g4OVExejFiaVlQUHpEZGdkQjh2a1ZJYUw2cHZ1QkRtM3BMX2RwUW4wM1g5b3h0SXRmb0NnMFl4aUozMmhvU2pacGc?oc=5",
-          "sentiment": "NEUTRAL",
-          "google_search_url": "https://news.google.com/search?q=JUPITER%20WAGONS%20JWL%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
-          "title": "Jupiter Wagons JWL New Subsidiary Jupiter Green Power Solutions - Kalkine India",
-          "source": "Kalkine India",
-          "published_at": "Tue, 03 Nov 2026 08:00:00",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV0lha2IwcHZfcHl4dW1TVUxjX1RnLUpfWHBRaDFPSW1BRUlJQ3ozcm9fTjV3Z0Nfbm1RdGt0cXJyZlVDSDBkcFVHYWdERUlpS09fc2U4VXhqejFoazFyZ3ZDYWpudDU1SEU4MFp0S3JPazdhNFNDbnY0cktNa0I5ajc3Qy04SzhCMFdJb3l2WlFvVTFuZlZnSWxMVVVIQVk4eG9iWEtwa2FkZ1VnU1M2bTRCd2hjU3FuYmc?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=JUPITER%20WAGONS%20JWL%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
@@ -4433,10 +4417,26 @@
           "google_search_url": "https://news.google.com/search?q=JUPITER%20WAGONS%20JWL%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
+          "title": "Jupiter Wagons (NSE:JWL): Did It Sign a JV Deal With Korea's Woojin for Metro Trains? - Kalkine India",
+          "source": "Kalkine India",
+          "published_at": "Mon, 23 Nov 2026 10:16:00",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMTZ6dGRuZjluLXBPMEVtUXMyWFBid1hqaWt2clY4S0RfUFlKeERPd0RuV0hRRG9nbjNSd29fcm1pNV80T2d4TnhCNFU5WU1KRGhtWEhDYm9Gc0UybTA5QzAzZGF2WmxRRTNqbE1fZDVaMlc5R0Utdm1kcHhuLVlfRmh2RXlSRjVYMi1JZVNsMV9DZ09zaXZvQU9fRjc3UjBMNnBhdjQ0TzJpYnJMWEExUm5EakFMV1JERElLMUNJajB4c2htaUE?oc=5",
+          "sentiment": "NEUTRAL",
+          "google_search_url": "https://news.google.com/search?q=JUPITER%20WAGONS%20JWL%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
           "title": "Jupiter Wagons Ltd. Share Price Today - Jupiter Wagons Ltd. Stock Price Live NSE/BSE - CNBC TV18",
           "source": "CNBC TV18",
           "published_at": "Sat, 03 Jan 2026 20:25:03",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YTDFVdm9uVXNyczNtbFNCb3ktY0I4RndPTVlWdFZGRWVqMEtwa0s0dGR2SnQtQlFHQXdVN1JPdUFvNlY4Nk9hYnA0aUhGZ3JVMEZ1SFhNSjhSdV9IQnRndmxOcjJIeGZERlppYUNwSTNtd0oyWnVFQUd5bWxGSGs?oc=5",
+          "sentiment": "NEUTRAL",
+          "google_search_url": "https://news.google.com/search?q=JUPITER%20WAGONS%20JWL%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
+          "title": "Jupiter Wagons Share Price Target 2026 Analyst Forecast Bull and Bear Case - Univest",
+          "source": "Univest",
+          "published_at": "Fri, 24 Apr 2026 07:00:00",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KWUlnaEdWNUJPNHlwY0xkRDdCUi1NLURmaE4wM3c2TW9hTjlueGRnWDhIVXpjQVBDWkhYVkJkZW1Ea2FOd1ZpMV9hX3pURThaaFZ2bDBKNC1OUTJWR3FVZEVMT1NfbkY0WlBMNktLS0s?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=JUPITER%20WAGONS%20JWL%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         }
@@ -4445,7 +4445,7 @@
         "Intraday volatility band is 2.63% (₹205.50–₹210.90); breach of S1 ₹204.68 exposes S2 ₹202.39 (Stop-Loss ₹192.56).",
         "5-Day range spans ₹194.11 to ₹221.54; overhead supply sits at R1 ₹210.08 and R2 ₹213.19."
       ],
-      "judge_verdict_reasoning": "⚖️ COURTROOM RULING (🐂 AGENT 1 (BULL) WINS THE DEBATE | Bull Score: 56/100 vs. Bear Score: 44/100): After hearing Agent 1 (Bull) and Agent 2 (Bear) cross-examine the official NSE dataset and Google News references for JUPITER WAGONS LIMITED (JWL) as of 2026-11-13, the Judge rules: (1) Price & 5D History: Close ₹206.96 (1D -2.24%, 5D +4.56%, 3 Bull Days vs 2 Bear Days, 27% intraday candle close vs VWAP ₹207.79); (2) Bull vs. Bear Period Forecast: Expected Bull Window = 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside) | Expected Bear Risk Window = 1 to 3 Trading Sessions (Short Pullback / Consolidation); (3) Google News Pulse: 1 Bullish / 0 Bearish / 4 Neutral headlines tracked; (4) Final Directive [MODERATE BULLISH — BUY ON DIPS]: Buy on dips above Support S1 ₹204.68 for 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside); breakout above R1 ₹210.08 targets R2 ₹213.19 and 5D High ₹221.54. Stop-loss: ₹192.56.",
+      "judge_verdict_reasoning": "⚖️ COURTROOM RULING (⚖️ SPLIT DECISION — TACTICAL RANGE DEBATE | Bull Score: 53/100 vs. Bear Score: 47/100): After hearing Agent 1 (Bull) and Agent 2 (Bear) cross-examine the official NSE dataset and Google News references for JUPITER WAGONS LIMITED (JWL) as of 2026-11-13, the Judge rules: (1) Price & 5D History: Close ₹206.96 (1D -2.24%, 5D +4.56%, 3 Bull Days vs 2 Bear Days, 27% intraday candle close vs VWAP ₹207.79); (2) Bull vs. Bear Period Forecast: Expected Bull Window = 2 to 4 Trading Sessions (Range Bounce to R1) | Expected Bear Risk Window = 2 to 4 Trading Sessions (Range Pullback to S1); (3) Google News Pulse: 0 Bullish / 0 Bearish / 5 Neutral headlines tracked; (4) Final Directive [NEUTRAL / HOLD — WATCH BREAKOUT]: Wait for directional breakout (2 to 4 Trading Sessions (Range Bounce to R1) vs 2 to 4 Trading Sessions (Range Pullback to S1)): Buy only above R1 ₹210.08 for ₹213.19 target, or reduce if S1 ₹204.68 breaks toward S2 ₹202.39.",
       "trade_levels": {
         "latest_date": "2026-11-13",
         "open": 210.9,
@@ -4456,8 +4456,8 @@
         "return_1d_pct": -2.24,
         "return_5d_pct": 4.56,
         "up_sessions_5d": "3 Bull / 2 Bear",
-        "bull_period_forecast": "3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside)",
-        "bear_period_forecast": "1 to 3 Trading Sessions (Short Pullback / Consolidation)",
+        "bull_period_forecast": "2 to 4 Trading Sessions (Range Bounce to R1)",
+        "bear_period_forecast": "2 to 4 Trading Sessions (Range Pullback to S1)",
         "volume": 820982,
         "avg_volume_5d": 1797174,
         "volume_ratio_5d": 0.46,
@@ -4621,19 +4621,19 @@
       },
       "google_news": [
         {
-          "title": "Kaynes Technology India (NSEI:KAYNES) - Stock Analysis - Simply Wall St",
-          "source": "Simply Wall St",
-          "published_at": "Wed, 09 Dec 2026 08:00:00",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYXRvTHhSRUI3MmdJTDdPVlptUnJ5bVB5c01QRTlKYUVKYnl1VlFRVjB3cDZnOUNvNXc4T2Q4UW1FczZWc1lnTEZwb0VqRFBIRUxzSHA0TUo1NThERTNxTDhyQldoekZ2QjY2dnV2QmtJQ1F1Y29vcUc2TUVhZDdYQmxyRWc?oc=5",
-          "sentiment": "NEUTRAL",
-          "google_search_url": "https://news.google.com/search?q=KAYNES%20TECHNOLOGY%20IND%20KAYNES%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
           "title": "Kaynes Technology Shares Surge 13% as Company Plans Semiconductor Supply Chain Expansion Under ISM 2.0 - India Infoline",
           "source": "India Infoline",
           "published_at": "Wed, 29 Jul 2026 07:00:00",
           "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNV2VZUF9Xa1B6czd2YkhxbUFWRGNpQnNzdTR1d0RNakF0YzQ4VkhiODhfYm9nbGFqRFB4RkRvdkdvYkNUbTNTc2psQ2RRSEVmWEJVc1Y5RXJDbGVJNmswTF9lSEU0VVFmWXVrVTJsazJPUnBVRXJzRzJiMFlMZVpYdzNrdWlOYkJaNC1DZlhXQmV4bmNjeFhyUUhUQ3FIc0dnSHZXa1Raby1yQjlDaDFfeXVVWGxSN1ZMMHNXNjZuREdZM2hoTm92dC00V1ZudGhNTWxqV3d4dWl6cjRkUGxN?oc=5",
           "sentiment": "BULLISH",
+          "google_search_url": "https://news.google.com/search?q=KAYNES%20TECHNOLOGY%20IND%20KAYNES%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
+          "title": "Kaynes Technology India (NSEI:KAYNES) Stock Forecast & Analyst Predictions - Simply Wall St",
+          "source": "Simply Wall St",
+          "published_at": "Tue, 24 Nov 2026 08:00:00",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ3JQYmJBeVIxekxzeElJc21MNGxVRDNveWFUM2VvOTJBbmZwbHN0UkNvMHEzN2FCMXNwdUwtbGd1VWVVdEdDdS1xMzNYYVVYTGtjSFJrcGVTQWhFanZYWHNSQURNZHoycnBZaTFfVGJkTzVrN080cEVIMWxhUmZoQU95SGFEMWhxOG9hWWJn?oc=5",
+          "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=KAYNES%20TECHNOLOGY%20IND%20KAYNES%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
@@ -4739,19 +4739,19 @@
           "google_search_url": "https://news.google.com/search?q=KOTAK%20MAHINDRA%20BANK%20KOTAKBANK%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
-          "title": "Kotak Mahindra Bank Ltd (KOTAKBANK) Share Price Today, Live Chart and News - TechGraph",
-          "source": "TechGraph",
-          "published_at": "Mon, 07 Sep 2026 01:01:06",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12YlRBd3NkTDZtU1ZicGltWkhMQWdKc2dhSE43Um0xd3M4T0hmUWEyUVRRVUdoYUlBWnM4cjFwRnotXzJQeDk4b3M5OGJqYmZ6QVZPOGRRNVYtNFlGYWhwRVlvbw?oc=5",
-          "sentiment": "NEUTRAL",
-          "google_search_url": "https://news.google.com/search?q=KOTAK%20MAHINDRA%20BANK%20KOTAKBANK%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
           "title": "Kotak Mahindra Bank Shares Fall 3% As Investors React To Margin Pressure - HDFC Sky",
           "source": "HDFC Sky",
           "published_at": "Mon, 20 Jul 2026 07:00:00",
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQWZ2RXlYamF3Ym42bk9oXzBDNWRscjJhbE5GbGY2ZndXNmxWMlRkZERmSkZDVm9tNmNvcUFhRlBZakQ5RC13V3JSVzhWT1QyZzlQUWNkbU85R24yVzV0ZmU0RnNxMjVYNkpoR3V0QVR0NldEVVpoUi1JWmEzWHVkLVhIZ1hSU1RfUU9CbA?oc=5",
           "sentiment": "BEARISH",
+          "google_search_url": "https://news.google.com/search?q=KOTAK%20MAHINDRA%20BANK%20KOTAKBANK%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
+          "title": "Only 9% up since last MD but Jefferies sees 10% more in Kotak Mahindra Bank shares after Anup Saha's appointment - Livemint",
+          "source": "Livemint",
+          "published_at": "Fri, 02 Oct 2026 07:00:00",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRVpfZW0yUTNLLXhiY0ttTTFZVnFsUUp5aWFFXzREU2lmdzlmUEpaRDZfS3kwQ2gwWEVzMmhEQkF1WGwxQU10dkQ5aElTUzUxc1k5Wk14U2pjMDhMUVhQTHNkUF9YY3d6eDFjZVdVcnliRHAzdXNRY0N0b1BNNW1WLWtLaGgyR3haMHBWMlhfbW1wQ05ldW5JaDk1SnUwMTlScWVtVTd3RWNScmxsRDFoOVQ0NExKV1RkYXFzY2pwWjhBUkR3bW5ocHFIN291OWtMTTQxZ2NTVWx0czRxWmRrbXAzOHQ0MGt3MWxRN3k0UUI4UW9FTDU0U2VvOTNtTVNjbjRLbjFrUF9LQTTSAZACQVVfeXFMTzZWZENwZ2ZvS1JzZ1d4MmRpdC1FSERieU12Y1d2cTk0NHh3cTBiRnZFcmlZb25jUUlwLUdtT3hrU1gzRVRRQkJJVDh3TlZHR196UVFsOF9lYlBGOHlIWFVHeGRsOTluWGV0eVZZZlkxOWpuNnliTVlVdG1wRWgxV1gza040VlhUbl8zcV80V1QwMGdua3hQaXEtVXNyNmk1aGp5ZFBuYXhuV1RFaDVtSXhqUUd2LUJWWWZuX3lBeTg0Y0Uxdy1VdkpIaVpHVTlDNEhWd1QwXzdUQTFLckRqQ0o3WnpzdmcxcGJPRERfMm5wZWJBNHhVQ3NHckhGVUQxTjNIN25DQUxUM1ZCbzIxZmc?oc=5",
+          "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=KOTAK%20MAHINDRA%20BANK%20KOTAKBANK%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
@@ -4763,10 +4763,10 @@
           "google_search_url": "https://news.google.com/search?q=KOTAK%20MAHINDRA%20BANK%20KOTAKBANK%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
-          "title": "Kotak Mahindra Bank Limited (NSE:KOTAKBANK) Receives SEBI Administrative Warning Letter - Kalkine India",
-          "source": "Kalkine India",
-          "published_at": "Mon, 07 Dec 2026 09:38:00",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONzdobEd2c2dVWklBcnhjZUplMmIxV3dUT1VGVlI5ZnJ5ZTh1Qm9VYnl6dFBxSk1VWmtUYzhEZDhRaXZxbkc0am9tck9nV1lEVUo5c2FaWnBMTXF4VXpCMmtMV09xeldUQkR0R2FWamdVMm9HTDFXY1pTRDBoWjgyWlI3bVRmalhFTlVPaUZFemJBOVpud0NmVjFoNFRNT04taXhLcjdVSDVNbzVVTzVBUUE2WVBUZW03Z2p0TzNXekV0ejRqTDgxRUdjMERIUGxJa2FrNGhWNXFQNG9YZGQzRzIweFVrNHNhdHk5ZjJvSHpOcldO?oc=5",
+          "title": "Kotak Mahindra Bank Ltd (KOTAKBANK) Share Price Today, Live Chart and News - TechGraph",
+          "source": "TechGraph",
+          "published_at": "Mon, 07 Sep 2026 01:01:06",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE12YlRBd3NkTDZtU1ZicGltWkhMQWdKc2dhSE43Um0xd3M4T0hmUWEyUVRRVUdoYUlBWnM4cjFwRnotXzJQeDk4b3M5OGJqYmZ6QVZPOGRRNVYtNFlGYWhwRVlvbw?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=KOTAK%20MAHINDRA%20BANK%20KOTAKBANK%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         }
@@ -4919,22 +4919,22 @@
       "company_name": "LENSKART SOLUTIONS LTD",
       "verdict": "MODERATE BULLISH — BUY ON DIPS",
       "debate_winner": "🐂 AGENT 1 (BULL) WINS THE DEBATE",
-      "bull_score": 57,
-      "bear_score": 43,
-      "confidence_score": 57,
-      "risk_score": 43,
+      "bull_score": 60,
+      "bear_score": 40,
+      "confidence_score": 60,
+      "risk_score": 40,
       "watchlist_action": "ADD",
       "analyst_summary": "Open-Source NSE + Google News Analysis for LENSKART SOLUTIONS LTD (LENSKART) on 2026-11-13: Close ₹727.00 (1D -0.06%, 5D +0.31%), Bull Period: 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside), Bear Period: 1 to 3 Trading Sessions (Short Pullback / Consolidation).",
       "bull_case": [
         "📈 5-Session NSE Uptrend (+0.31% 5D gain | 3 Bull Days vs 2 Bear Days): LENSKART rallied +3.64% from its 5-day base of ₹701.50 to settle at ₹727.00 on 2026-11-13 (1D move -0.06%, intraday range ₹716.30–₹734.95), recovering +1.49% off the session low (57% candle range position).",
         "🏛️ Bullish Volume Dry-Up on Pullback (0.42x of 5-Day Avg): Today's -0.06% dip occurred on just 2,473,367 shares vs the 5-day average of 5,904,102 shares (₹179.81 Cr turnover, NSE Rank #161 / 3456), proving institutions are not dumping shares.",
-        "📰 Google News Bullish Reference (Yahoo Finance UK): \"Lenskart Solutions Limited (LENSKART.NS) stock price, news, quote and history - Yahoo Finance UK\" — supports positive catalyst attention for LENSKART.",
+        "📰 Google News Bullish Reference (Yahoo Finance Singapore): \"Lenskart Solutions Limited (LENSKART.NS) stock price, news, quote and history - Yahoo Finance Singapore\" — supports positive catalyst attention for LENSKART.",
         "⏳ Expected Bull Period (3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside)) & Upside Targets (Risk:Reward 1.81x): Holding S1 ₹717.21 projects a 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside) upside window toward R1 ₹735.86 (+1.22%), R2 ₹744.73 (+2.44%), and 5D High ₹738.80."
       ],
       "bear_case": [
         "📉 Overhead Supply & Upper-Wick Rejection (-1.08% from Day's High ₹734.95): Sellers capped LENSKART at ₹734.95 and forced a close at ₹727.00 (2/5 bearish sessions in the last 5 days), leaving the stock -1.60% below its 5-day peak of ₹738.80.",
         "⚠️ Sub-Average Volume Conviction (0.42x of 5-Day Avg): Volume of 2,473,367 shares fell short of the 5-day average (5,904,102 shares), challenging Agent 1's claim that buyers have enough momentum to clear ₹734.95 / R1 ₹735.86.",
-        "📰 Google News Caution / Market Risk Reference (Kotak Neo): \"Lenskart Block Deal: Steadview Capital Sells 1.26 Crore Shares to Goldman Sachs Entities and Societe Generale - Kotak Neo\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
+        "📰 Google News Caution / Market Risk Reference (Yahoo Finance UK): \"Lenskart Solutions Limited (LENSKART.NS) stock price, news, quote and history - Yahoo Finance UK\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
         "⏳ Expected Bear Period (1 to 3 Trading Sessions (Short Pullback / Consolidation)) & Breakdown Risk: If LENSKART stays below VWAP ₹726.08 or breaches S1 ₹717.21 (-1.35%), expect 1 to 3 Trading Sessions (Short Pullback / Consolidation) toward S2 ₹707.43 (-2.69%) and 5D Low ₹701.50 (Stop-Loss ₹695.89)."
       ],
       "bull_rebuttal": "🐂 Agent 1 (Bull) Rebuts Agent 2 (Bear): \"Agent 2 warns of a 1 to 3 Trading Sessions (Short Pullback / Consolidation) pullback from ₹734.95, but NSE data + Google News favor the bulls: LENSKART holds +0.31% 5-day momentum (3 Bull Days vs 2 Bear Days) with volume at 0.42x of the 5-day average (2,473,367 vs 5,904,102 avg) and ₹179.81 Cr turnover (Rank #161). Buyers defended ₹716.30 (57% candle close), supporting a 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside) run toward R1 ₹735.86 and R2 ₹744.73!\"",
@@ -4951,10 +4951,18 @@
       },
       "google_news": [
         {
-          "title": "Lenskart Solutions Limited (LENSKART.NS) stock price, news, quote and history - Yahoo Finance UK",
-          "source": "Yahoo Finance UK",
-          "published_at": "Wed, 09 Dec 2026 01:17:24",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sZmROejRDLXpydkxrLXRtRl9qVEx6c2xWQWg4LW1sb3ZTSU1iVFliTmFxN3lFaG55RUFQbGNqaHctUzBxV252WVhDMFRXS0hXYmxiU1Y0NVVVSGc?oc=5",
+          "title": "Lenskart Solutions Limited (LENSKART.NS) stock price, news, quote and history - Yahoo Finance Singapore",
+          "source": "Yahoo Finance Singapore",
+          "published_at": "Wed, 09 Dec 2026 22:45:52",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUTnVzQUNRNk11R1pLUk9td09rZkdYY0FrN3BDWU5vbEVlYmJnalJPQjRYMXZKT0NyMFRkTEtBVldPN1FZYWpZQkJfWnVkdWVwTzVPcFpyamtYbjQ?oc=5",
+          "sentiment": "NEUTRAL",
+          "google_search_url": "https://news.google.com/search?q=LENSKART%20SOLUTIONS%20LENSKART%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
+          "title": "Lenskart Share Price - Upstox",
+          "source": "Upstox",
+          "published_at": "Thu, 10 Dec 2026 20:33:54",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1qWUhFX0NxTzJHaTBjZlNpZlU2Mkd5UE1aMlhIWF91UmJIdFRkb1BROEVDWDlTS2QwcnJpM1RWeElBRTlreURLX1c2a1lDLVd2ME14UXNwQUZTanptcnRBeGdva2hrM05wZEFGazR3?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=LENSKART%20SOLUTIONS%20LENSKART%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
@@ -4975,18 +4983,10 @@
           "google_search_url": "https://news.google.com/search?q=LENSKART%20SOLUTIONS%20LENSKART%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
-          "title": "Lenskart Block Deal: Steadview Capital Sells 1.26 Crore Shares to Goldman Sachs Entities and Societe Generale - Kotak Neo",
-          "source": "Kotak Neo",
-          "published_at": "Tue, 24 Nov 2026 08:00:00",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSnRNM3B3TGtqWm9vbldPYVFSUFNfMUtaS29xVENmZ3MzN2JYZ3BVNUhjOWpkX2NBM2xKWjN6WEpPUEY4WXN5TW5nbW9VbUhvamNaZ29EY0oyZzlPQW56OFdxMmlUazBnUFZxbGFmVTcteEdMcUR6MERRWHNxSDByc3djNmtXeHhmeFRjN3lSQlZPUmF6VWdjZ0NoRVVhcmdocmZoOUFTVkx3VW14V0RMc2FnOGxVZS1FVUpqcDdaT0ZleC1nbVdPZS1SaVZPY0FWZnotU0ViSDJ6SWVmVmI4dkVhQ19LUQ?oc=5",
-          "sentiment": "BEARISH",
-          "google_search_url": "https://news.google.com/search?q=LENSKART%20SOLUTIONS%20LENSKART%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
-          "title": "Block deal alert: Lenskart Solutions slips 3% amid heavy volume on NSE - Business Standard",
-          "source": "Business Standard",
-          "published_at": "Mon, 21 Sep 2026 07:00:00",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMzJXSlBxWWthRWJZSFRPWUFid1pGQWUwc0puUWRlZ1AySTNDR25fal85ak93VHdPcVUzSnJFWlByd1I1WjR3ZUFDc2tHZGlhWHZyZHQ4Tk9NUzNfWlZEaHFDZGJhM3lEa0hmMmp4T2V3eHNBTXZMS3kzQzRlLXp3emdiWVZldkFaOXlIcG1PRzZYdm9NUUtpWmNxcVNESjJwLTlvYUFhM3JFcnhSSUZtcnQ4Q0JZQ2EtTHJMNXNRNmNVM0I0Q1NEblJWMGVQNlI20gHWAUFVX3lxTE9maVpodkJJbU9MUkFBUU1hYy1QTFJUcnlkUFJQejZndktaSUNCWFd1UzVkM2lXWEFUU1ZPVmQ3R1BNblE0ZTNZMktxTWVHQ2xsWkNNOGlxZkZGZ0g1NmUwbWZFbWhkMXhrNFV5UC1hNUs1YUhyb2NNOEdpUi03Z3RoYjl6LVo5aEZwSjFwZlkwYWZYQ0tzWDZZT0xxcndoVnJ5YnZSUTQ3d0JyRGNkWTkydG1fcV9QNlZHODJrMW1ldHctSmJrU2NOaGFiSGdzaVVPaEZwamc?oc=5",
+          "title": "Lenskart Solutions Limited (LENSKART.NS) stock price, news, quote and history - Yahoo Finance UK",
+          "source": "Yahoo Finance UK",
+          "published_at": "Wed, 09 Dec 2026 01:17:24",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sZmROejRDLXpydkxrLXRtRl9qVEx6c2xWQWg4LW1sb3ZTSU1iVFliTmFxN3lFaG55RUFQbGNqaHctUzBxV252WVhDMFRXS0hXYmxiU1Y0NVVVSGc?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=LENSKART%20SOLUTIONS%20LENSKART%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         }
@@ -4995,7 +4995,7 @@
         "Intraday volatility band is 2.60% (₹716.30–₹734.95); breach of S1 ₹717.21 exposes S2 ₹707.43 (Stop-Loss ₹695.89).",
         "5-Day range spans ₹701.50 to ₹738.80; overhead supply sits at R1 ₹735.86 and R2 ₹744.73."
       ],
-      "judge_verdict_reasoning": "⚖️ COURTROOM RULING (🐂 AGENT 1 (BULL) WINS THE DEBATE | Bull Score: 57/100 vs. Bear Score: 43/100): After hearing Agent 1 (Bull) and Agent 2 (Bear) cross-examine the official NSE dataset and Google News references for LENSKART SOLUTIONS LTD (LENSKART) as of 2026-11-13, the Judge rules: (1) Price & 5D History: Close ₹727.00 (1D -0.06%, 5D +0.31%, 3 Bull Days vs 2 Bear Days, 57% intraday candle close vs VWAP ₹726.08); (2) Bull vs. Bear Period Forecast: Expected Bull Window = 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside) | Expected Bear Risk Window = 1 to 3 Trading Sessions (Short Pullback / Consolidation); (3) Google News Pulse: 0 Bullish / 1 Bearish / 4 Neutral headlines tracked; (4) Final Directive [MODERATE BULLISH — BUY ON DIPS]: Buy on dips above Support S1 ₹717.21 for 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside); breakout above R1 ₹735.86 targets R2 ₹744.73 and 5D High ₹738.80. Stop-loss: ₹695.89.",
+      "judge_verdict_reasoning": "⚖️ COURTROOM RULING (🐂 AGENT 1 (BULL) WINS THE DEBATE | Bull Score: 60/100 vs. Bear Score: 40/100): After hearing Agent 1 (Bull) and Agent 2 (Bear) cross-examine the official NSE dataset and Google News references for LENSKART SOLUTIONS LTD (LENSKART) as of 2026-11-13, the Judge rules: (1) Price & 5D History: Close ₹727.00 (1D -0.06%, 5D +0.31%, 3 Bull Days vs 2 Bear Days, 57% intraday candle close vs VWAP ₹726.08); (2) Bull vs. Bear Period Forecast: Expected Bull Window = 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside) | Expected Bear Risk Window = 1 to 3 Trading Sessions (Short Pullback / Consolidation); (3) Google News Pulse: 0 Bullish / 0 Bearish / 5 Neutral headlines tracked; (4) Final Directive [MODERATE BULLISH — BUY ON DIPS]: Buy on dips above Support S1 ₹717.21 for 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside); breakout above R1 ₹735.86 targets R2 ₹744.73 and 5D High ₹738.80. Stop-loss: ₹695.89.",
       "trade_levels": {
         "latest_date": "2026-11-13",
         "open": 720.6,
@@ -5085,19 +5085,19 @@
           "google_search_url": "https://news.google.com/search?q=MARUTI%20SUZUKI%20INDIA%20MARUTI%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
-          "title": "Maruti Suzuki Shares Fall 25% In 2026 So Far; What’s Driving The Decline? - Kotak Neo",
-          "source": "Kotak Neo",
-          "published_at": "Fri, 14 Aug 2026 07:00:00",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWGVicTR2aFR4ZnA1WmgwckRGakc5NXUxT2Q3U2xENnpvQ0Z6XzJ0ZWVYcnlIcXFUVDBDclVVdUF5LTJlU1lrS0ZMcEd5MjV5RjNveUNyOFVvY0RJeGQyOGdMRDFhckJIT1RmY1l3a1NnZlFOTjB5UVh3cG9mVTdFSVRXZ0ZpZnZaSzEySWl6Zm1FWEs1a24zR3ozUnF0d2JqbkVpZkxIX2NqanpTTjg0?oc=5",
-          "sentiment": "BEARISH",
-          "google_search_url": "https://news.google.com/search?q=MARUTI%20SUZUKI%20INDIA%20MARUTI%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
           "title": "Maruti Suzuki November Sales: Domestic Volumes Rise 11%, But Exports Crash 23% - NDTV Profit",
           "source": "NDTV Profit",
           "published_at": "Tue, 01 Dec 2026 08:00:00",
           "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPazdyUkdHeG1iU1pFTlV3NXJtWkR3VFVhelhYZUNuMGpLeGJmc202M0hzdEJscWRDT1l3MFlrQnM0WUNQXzYxOFhPRFBoSEd3LVgyRkVvMWZiQ1JXaTFMazVzeWRsRDVMVlRPeEZid01YYzN5aTBtemZ1UHo5VXphUTFqLWU5aVlLWC1BY0JtNl9NMXZvaW01cHBxejMxcWVESU10T3AzbEtCM0plVkRFMk9JQzhkNWFmcXFZSHV2emF6X2duOWpPdXdEcTdJb1ZxV3d0VWdpRWNYYUpXVEkzQklGNTJiUWd4MWJPNVJLUHM0a0c0U0tsd0Mtajk4SWRxcGZ2S1NQOWZYMXM4QUs2VU8tWTl6UdIBngJBVV95cUxOdjIyZ3Y1VkJPT2ROSmdLbEVpcy02ZTBKQVNqMmpabjJjNVg3Y214Um5meENybHVqbUI5b2dhVkptbEJMbjljSUoyN3FkNUZjNG1EQkRnZ3lFQWw5cWVfLUZUSlJQWTNEZGlySU5YVFEzcE91czhGdkZHTXpJS2lDSDQ0dnBxbm5aSmlIQ2h1T1NwZjdJTVVSVlZCbnRONzJhVFBXcEVUYi1wMUF5dGFNd3pTSldxQmFQYmxtUDhZX2dXSzFLdU1KRE5wdE04WW9xRTJHT1lLcEdEamNHcmV6alVzbzQ1ZmdXT2ZsM2FzclMzU0RxY1luYnItVmhaZmIzZkN6SWZiNzh6RzEwU1NsN1RKVXp4YU1odDlFaGd3?oc=5",
           "sentiment": "BULLISH",
+          "google_search_url": "https://news.google.com/search?q=MARUTI%20SUZUKI%20INDIA%20MARUTI%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
+          "title": "Maruti Suzuki Shares Fall 25% In 2026 So Far; What’s Driving The Decline? - Kotak Neo",
+          "source": "Kotak Neo",
+          "published_at": "Fri, 14 Aug 2026 07:00:00",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWGVicTR2aFR4ZnA1WmgwckRGakc5NXUxT2Q3U2xENnpvQ0Z6XzJ0ZWVYcnlIcXFUVDBDclVVdUF5LTJlU1lrS0ZMcEd5MjV5RjNveUNyOFVvY0RJeGQyOGdMRDFhckJIT1RmY1l3a1NnZlFOTjB5UVh3cG9mVTdFSVRXZ0ZpZnZaSzEySWl6Zm1FWEs1a24zR3ozUnF0d2JqbkVpZkxIX2NqanpTTjg0?oc=5",
+          "sentiment": "BEARISH",
           "google_search_url": "https://news.google.com/search?q=MARUTI%20SUZUKI%20INDIA%20MARUTI%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         }
       ],
@@ -5258,7 +5258,7 @@
       "bull_case": [
         "📈 5-Session NSE Uptrend (+10.10% 5D gain | 4 Bull Days vs 1 Bear Days): MEESHO rallied +12.38% from its 5-day base of ₹228.75 to settle at ₹257.07 on 2026-11-13 (1D move +1.16%, intraday range ₹253.36–₹258.07), recovering +1.46% off the session low (79% candle range position).",
         "🏛️ Institutional Volume Expansion (1.13x of 5-Day Avg): MEESHO traded 20,870,338 shares vs its 5-day average of 18,510,622 shares (₹536.51 Cr turnover, NSE Liquidity Rank #42 / 3456 — Top 1.2%), confirming strong accumulation.",
-        "📰 Google News Bullish Reference (Business Standard): \"Meesho share price surges 10% in two days on heavy volume - Business Standard\" — supports positive catalyst attention for MEESHO.",
+        "📰 Google News Bullish Reference (NDTV Profit): \"Meesho Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit\" — supports positive catalyst attention for MEESHO.",
         "⏳ Expected Bull Period (5 to 12 Trading Sessions (1–2.5 Weeks Bull Run)) & Upside Targets (Risk:Reward 1.36x): Holding S1 ₹254.27 projects a 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run) upside window toward R1 ₹258.98 (+0.74%), R2 ₹260.88 (+1.48%), and 5D High ₹259.00."
       ],
       "bear_case": [
@@ -5281,11 +5281,27 @@
       },
       "google_news": [
         {
+          "title": "MEESHO LIMITED Share Price - Upstox",
+          "source": "Upstox",
+          "published_at": "Fri, 11 Dec 2026 12:23:07",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1naE1vQjdiUWJSS2xLZ2x6ZE41ZGd2T2UtTWFjTWFzZU5kQ2lBQ3gxOThkeUpJVXFOdWdHeTJnQ1JTUllPN2Qza1BnQ2xZXzhNVDhJUFd4RVh0Qm02UFJsMWtVWQ?oc=5",
+          "sentiment": "NEUTRAL",
+          "google_search_url": "https://news.google.com/search?q=MEESHO%20MEESHO%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
           "title": "MEESHO Share Price Today - Meesho on NSE/BSE - scanx.trade",
           "source": "scanx.trade",
           "published_at": "Thu, 10 Dec 2026 11:04:52",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCSXZ1SWp3R1NTcmU4VVlxUDNSQlp0akpyTTdSTDZwbzZnQlViWnlQbDY1LVE2X2FxUkVxVWxRNUtfMlIwV0p2V09xRVQ4VVE?oc=5",
           "sentiment": "NEUTRAL",
+          "google_search_url": "https://news.google.com/search?q=MEESHO%20MEESHO%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
+          "title": "Meesho Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
+          "source": "NDTV Profit",
+          "published_at": "Wed, 09 Dec 2026 08:00:00",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5CUXJhTmdTc2htNGNTaHI5d0k1NjlTVDUwSGpPRnYtaXNXaWN0ek9TRmdZYmI1aEo3a2tTZy1jV3gxWmtzMXFxbFdqcHFBemdCUGkwVEpMbV94VUtFa3BNZmN2VTk2ZWZkSkgyWk13YzQ?oc=5",
+          "sentiment": "BULLISH",
           "google_search_url": "https://news.google.com/search?q=MEESHO%20MEESHO%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
@@ -5301,22 +5317,6 @@
           "source": "Business Standard",
           "published_at": "Tue, 06 Oct 2026 07:00:00",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMUhyTVpYekZzTk5kU1pGZkM2RnMzdVlHYl91ZjdkX25DMXIxdUhBNmoteUZXcHBpV2tMLVJveGRXV00xdlNQSVF6a3lxMlJzUlQ5dHRzd0JKU1BzM2xYY0xGUjB3N0F6Z3FZWVYxV24wdXlIUk00OWlCd1RGZjdfbTRYcjlIN0t0V25nX295bWFDZXZ4RlpEM3JqVjE0SGE3NTFKU0dFNGZrVW9rWjVFS2dnV1FIOGkxenhNd0ptN0_SAcYBQVVfeXFMTlNieVdsNHNBczlIc19JNENsa2FDb1AzOHhiNHRlTWxibXN4RjJheWJvZkhwRHI5dmNRQnNKUlhhRkdlaElyQ2dOLVpOUWdES3pSYXVpUUltT3dQRENzYkEyUnBmNS1kUEc0bm5ULWMySjFjajY3T3ZLY0dXZ0sxZ1lqb0E0Q3dJeFEzSjlFU2owSS0ycm11REJrYTd3OVVidklOWUJMUlpiU0lIc3A2aWQzNXBjNGMzOG1aOGlOQmRpYkNqdnhR?oc=5",
-          "sentiment": "BULLISH",
-          "google_search_url": "https://news.google.com/search?q=MEESHO%20MEESHO%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
-          "title": "MEESHO LIMITED Share Price - Upstox",
-          "source": "Upstox",
-          "published_at": "Tue, 05 May 2026 11:36:51",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1naE1vQjdiUWJSS2xLZ2x6ZE41ZGd2T2UtTWFjTWFzZU5kQ2lBQ3gxOThkeUpJVXFOdWdHeTJnQ1JTUllPN2Qza1BnQ2xZXzhNVDhJUFd4RVh0Qm02UFJsMWtVWQ?oc=5",
-          "sentiment": "NEUTRAL",
-          "google_search_url": "https://news.google.com/search?q=MEESHO%20MEESHO%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
-          "title": "Meesho shares rise up to 6% on strong Q2 update - Moneycontrol.com",
-          "source": "Moneycontrol.com",
-          "published_at": "Tue, 06 Oct 2026 07:00:00",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQmVRMGpOdmN4Xy1GMk5lSDM4YW9BRXo2NV9lZEExWmFQRGx0c0diZEpPaGlrR0FVWnZXd1V2ZVRyNGx3TW9yVWpjdGFzZEZ4TXZPMHpNMXRtSXBwS0RIakJiN2Q0RE92Vk9IMktOaGR3T1pOOTFrbTNsUkNSX25NOTQzNVpjQkFFTTRhaUtaUDN2UTFMQXlLQ2JrQ2luTTVDWGFKWnBXb1FfbVBnVHRDZNIBtgFBVV95cUxQLXhVN25OTGFMLVFKb19zME9OVW14cHBjLW5WU21uSjd6dzQ2Vy16eUFnd2xwVy1JanZXbzhzaUJwRW04VXpZTkk4MHlja044d2xLdXZ5UVpmeUZqQUw0aTJUNUxFRVNFUHpqdGpXVUVlOHBqcXltZzlBQ3I2Umg1ejdyUUpJUmlSeVgzWHlaMjFnb1JVc19PZ1dWQnVDeVhBTktZcUhCRl9CWE1xN3lNdGQ1eF9lUQ?oc=5",
           "sentiment": "BULLISH",
           "google_search_url": "https://news.google.com/search?q=MEESHO%20MEESHO%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         }
@@ -5594,7 +5594,7 @@
       "bear_case": [
         "📉 Overhead Supply & Upper-Wick Rejection (-1.03% from Day's High ₹1960.00): Sellers capped PAYTM at ₹1960.00 and forced a close at ₹1939.90 (1/5 bearish sessions in the last 5 days), leaving the stock -1.03% below its 5-day peak of ₹1960.00.",
         "⚠️ Intraday Volatility & Supply Churn (3.00% High-Low Swing): Wide intraday gyrations between ₹1903.00 and ₹1960.00 on 4,254,928 shares expose buyers to profit-taking at resistance R1 ₹1965.60.",
-        "📰 Google News Caution / Market Risk Reference (Business Standard): \"Paytm soars 4% in weak market, nears new high; stock up 90% from March low - Business Standard\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
+        "📰 Google News Caution / Market Risk Reference (Kotak Neo): \"Paytm Block Deal Today: 1.27 Crore Shares Worth ₹2,233 Crore Change Hands - Kotak Neo\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
         "⏳ Expected Bear Period (1 to 2 Trading Sessions (Brief Profit-Booking Dip Only)) & Breakdown Risk: If PAYTM stays below VWAP ₹1934.30 or breaches S1 ₹1908.60 (-1.61%), expect 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only) toward S2 ₹1877.30 (-3.23%) and 5D Low ₹1741.60 (Stop-Loss ₹1727.67)."
       ],
       "bull_rebuttal": "🐂 Agent 1 (Bull) Rebuts Agent 2 (Bear): \"Agent 2 warns of a 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only) pullback from ₹1960.00, but NSE data + Google News favor the bulls: PAYTM holds +8.11% 5-day momentum (4 Bull Days vs 1 Bear Days) with volume at 1.08x of the 5-day average (4,254,928 vs 3,935,955 avg) and ₹825.41 Cr turnover (Rank #21). Buyers defended ₹1903.00 (65% candle close), supporting a 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run) run toward R1 ₹1965.60 and R2 ₹1991.30!\"",
@@ -5619,34 +5619,34 @@
           "google_search_url": "https://news.google.com/search?q=ONE%2097%20COMMUNICATIONS%20PAYTM%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
-          "title": "SAIF, Elevation cash out Rs 2,000 cr from Paytm in another round of stake trimming - The Economic Times",
-          "source": "The Economic Times",
-          "published_at": "Wed, 09 Dec 2026 15:37:54",
-          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOOU81dEowU0pZVjRIRGIxbUMtaF9GLUxpcnJNRElnWnh6Q1dzLTlsdUVWWUx3RzVwLVM5Rl9RMm5DR1gwLTNieW5Cd3JDVUs5UUpEQm9LRkt6U2w0OG1SNHdWVHRHUWg1azFaQlJubTR4c3A1dGk2eXg5RnlKZW9lQkN5RlZHclRVdDY5Rng1U3NfVWcxYXV3MzhtSHhYQjN3UzYxMnZOSmpRblh3N2xvNy12VnNWdlExNVN0aFdDajY3SllZMFhPOFdfa3g5ZEFJXzM2Y3piRmx6X0RsQ0VTRGVHNG9TMWZtcHfSAe8BQVVfeXFMUG5selNxM3pvLS1TNGdhWFZNejYtZmhDdWIzcDRGQkppX3ZIV2RCR1BRRlBjNXVSTldwS0otSTlOaHg2LXM5bS1CTnM1MkdfckFXVGc5Qlh2U0dIVnJROWlnMVRUZWdTZkdwaG55aGRkZ014dGxWa05jeEZjVG5EaDF3bG5GSUFBUHJqYjlxZVg1bHhBVzJHOWozeHJpRGZJVWtZNGM4c2MtQjA3cVBxOWZYZEdRbEgtdmpURzd4Q2RvaENJNDJHVnQ1czN2Y01HOGhDZmp6NE1RR1VHQXhyaVpJbjdDajU0WFRTdG45bVU?oc=5",
-          "sentiment": "NEUTRAL",
-          "google_search_url": "https://news.google.com/search?q=ONE%2097%20COMMUNICATIONS%20PAYTM%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
-          "title": "One 97 Communications Q2 Results 2026 - Find One 97 Communications Q2 Earnings Result | PAYTM Q2 results - Livemint",
-          "source": "Livemint",
-          "published_at": "Fri, 04 Dec 2026 08:00:00",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZVhqN2hfYnlpU0NWUWxHbkhSZWtPRXZrbDVGbnRSMFZkNVVrUldJM2JvdWpYTFhVR3B6N0MzTHl5Sk05SUN3ZWw0d1NhZUpFbkFVV1l4OVNjZ1hpdjVhNnp0ZkZVNFpEUGRfRUpKeDVuUnkyQ1E1a3RqdlVQa01oNXRlSmhrYzdRZXA5M0JqQQ?oc=5",
-          "sentiment": "NEUTRAL",
-          "google_search_url": "https://news.google.com/search?q=ONE%2097%20COMMUNICATIONS%20PAYTM%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
-          "title": "Paytm shares jump 5.6%, hit 52-week high; check what the firm said on Vijay Shekhar Sharma's pay - Upstox",
-          "source": "Upstox",
-          "published_at": "Tue, 25 Aug 2026 07:00:00",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSHRqMDl5cG1Zd1JXWDRjd2NKLTc2X2xRclRGQUU1OEU4YklWamlxdGczT2lnRG9ETmdJclNtRDdfZk9zb3ZibElzY0tMQ2RaTjU1TFcyNXFleEdBd3NBWXY4Ykx3SkZqM1JPaGJWQlNUM3dxZHBQWFhsY1RfM29WRlBvY3pQazktZEJXTE52VDVkelZwalhzMmxpOUN2akZ2OWhHbjlMNG02ZVJNVkVDN0h5Z3p4ckR3ekw2cndrRGpSajQ?oc=5",
-          "sentiment": "BULLISH",
-          "google_search_url": "https://news.google.com/search?q=ONE%2097%20COMMUNICATIONS%20PAYTM%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
           "title": "Paytm soars 4% in weak market, nears new high; stock up 90% from March low - Business Standard",
           "source": "Business Standard",
           "published_at": "Fri, 11 Sep 2026 07:00:00",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPaW5JM0x1RmZEVXNzSEV4dEJfOUoxaEpVMDVxSUxzQTV1bWwwZmpYUEtUV1V6Nlh6YklZM0lrNXQ4SVZ1MzlkMXoybWQ2SU0ydHF5ZU40TE9rdE4wbWNyUDVBSGRNSWM3TGV6OWwydHoySnB5VkVITzVyWVRsVXA2bmRYRWd5bFZIaHNwOUVpZG5SQ1ZhTVRIX3RaX2VULWhjcktLTFk0QkFMSnFqNnhZYmxEZ2ZkM0hlbWlWcUNzU211MUVaV0VuZW9oR2pieWE3TGdIM1lLMldIS0HSAeABQVVfeXFMTTZQckZQVS1lQ1ZCU0tQSDVQRVA1bzhkVFNKT2VVX0x3Y3NfcHZoREZHMWk4Q3pUMC15bDE2MFVBV1hIZW9yMzdXVjUwVDVfQm93RDZ5UFZlQjJva3plcEEzMmpLb3N1Q2ZHMmtUNUJWUUdQNWFsZ1hQSVFQVW1hSEJnSmE2X2FhVWlSSm9qZDBnUldwVVRSR1hJN3VyR3diM1I5cXVCWklSeXFsazdBMEVUaGY0U3hQdER2ZWlPWExYXzVvaExTNzFWNkZUd250cmxHOUNwblYwUGZDY3Jwa2g?oc=5",
+          "sentiment": "NEUTRAL",
+          "google_search_url": "https://news.google.com/search?q=ONE%2097%20COMMUNICATIONS%20PAYTM%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
+          "title": "One 97 Communications Paytm Shares Rise 2.06% to Rs 1,643.10 - Moneycontrol.com",
+          "source": "Moneycontrol.com",
+          "published_at": "Thu, 13 Aug 2026 07:00:00",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdnJVM1lDOVplblN5WXUzcjg0UjBYX0doaUZtWEpxaFdkQkczSVZBWFZIa1dLUG0yWng3bjdpX2VZQ1A2eEFKWGxleV8zY2o4Y291NHZULURMTGVrQU53bTJ3ZE1CRG1IRDI4VEt0WHlBLTlqdDNTMVUtTTlJVDM5bkIwbkp3WXJTVWZYRjBRQ2kxSHdyMHI2eWZjdHpCN21sbnRtcW5JQmdra0lac0hHaTZpRGpOSHBsLVdYQmV3X0VBTGpqYlVSeGFPVmc2N19hRjZn0gHYAUFVX3lxTE5sTUFPcWZSZlVyN0ZTeUhUc2ZvYW1Ja2JPUVBKeWxWOTA0dENtalZCOGd5eGk4am5OUll1SWJ0d3Z5YWt2dXFLRTJBS1FLMkM4WmRBV0VjZjg2U2VDMDNpVXRjUS1VVGR0OTZydFJqQ19lc2w1VVV3U003eGtlQjJjUEVPMmJaa21qbGVDcE1rY19ObHZyZl9IUmEwX1Y0akgxM0NjWHc5S2F3emRJcHZxSkcwLVc0U2ZBOUVlbDVuS3pkdmZJQThCNFI3eHJFcGJuUjRab1ViYQ?oc=5",
+          "sentiment": "BULLISH",
+          "google_search_url": "https://news.google.com/search?q=ONE%2097%20COMMUNICATIONS%20PAYTM%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
+          "title": "One97 Communications (NSEI:PAYTM) Stock Forecast & Analyst Predictions - Simply Wall St",
+          "source": "Simply Wall St",
+          "published_at": "Wed, 18 Nov 2026 08:00:00",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZW5feERSUmZQb2dYXzctRkZJTFlRT1JxTUJXM1p1am55ZEdJN1RMTHBzTmpMMUNXMzdxMjU1dXk4TDcxRnp5TG5uX2d3Mi1SU3p6Um92eEZ6M2lWTjhvOFM3MmlCbUdsUXBqTnpGOEhWc2VyT3c0ZmdjUzR4Y282NmxTeFZfUWFIZTJvNWhMdkd0YUVJdHY0WFYzUldtYm1j?oc=5",
+          "sentiment": "NEUTRAL",
+          "google_search_url": "https://news.google.com/search?q=ONE%2097%20COMMUNICATIONS%20PAYTM%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
+          "title": "Paytm Block Deal Today: 1.27 Crore Shares Worth ₹2,233 Crore Change Hands - Kotak Neo",
+          "source": "Kotak Neo",
+          "published_at": "Wed, 02 Dec 2026 08:00:00",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQk1uN1M4Wl9TYTJhQzcza0NidDZXdjlvUTJxQ1BfVUpieWMtWUJSX3hUb2RvdnFvVEg5dFVlWGhkWm81UjU4SUQxaVBueTZ2bGs4cVFHanV1cHZuZ2loQ2hpcFQxOW52M3NzVUlHM3c5XzBrQ1JxX1FJdnZlZU52RkVWZl9UbUpZbEFlaUQwRVV6dVRleThTNTZySm9TbTJBNWlISlJJRjk5M0ZvdUduT2trMzdlbXpUcGlhRHllNXdydVRC?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=ONE%2097%20COMMUNICATIONS%20PAYTM%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         }
@@ -5698,13 +5698,13 @@
       "bull_case": [
         "📈 5-Session NSE Uptrend (+11.16% 5D gain | 3 Bull Days vs 2 Bear Days): PERMAGN rallied +19.92% from its 5-day base of ₹999.60 to settle at ₹1198.70 on 2026-11-13 (1D move +4.14%, intraday range ₹1134.05–₹1206.70), recovering +5.70% off the session low (89% candle range position).",
         "🏛️ Liquid NSE Cash-Market Depth: PERMAGN recorded 24,852 shares (₹2.98 Cr daily turnover, 0.36x of 5-day average 69,995 shares), ranking #1335 out of 3456 traded NSE stocks (Top 38.6% liquidity).",
-        "📰 Google News Bullish Reference (Univest): \"Permanent Magnets Ltd. Share Price Rise Streak in focus - Univest\" — supports positive catalyst attention for PERMAGN.",
+        "📰 Google News Bullish Reference (TradingView): \"PERMAGN Stock Price and Chart — NSE:PERMAGN - TradingView\" — supports positive catalyst attention for PERMAGN.",
         "⏳ Expected Bull Period (5 to 12 Trading Sessions (1–2.5 Weeks Bull Run)) & Upside Targets (Risk:Reward 1.18x): Holding S1 ₹1152.94 projects a 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run) upside window toward R1 ₹1225.59 (+2.24%), R2 ₹1252.47 (+4.49%), and 5D High ₹1279.00."
       ],
       "bear_case": [
         "📉 Overhead Supply & Upper-Wick Rejection (-0.66% from Day's High ₹1206.70): Sellers capped PERMAGN at ₹1206.70 and forced a close at ₹1198.70 (2/5 bearish sessions in the last 5 days), leaving the stock -6.28% below its 5-day peak of ₹1279.00.",
         "⚠️ Sub-Average Volume Conviction (0.36x of 5-Day Avg): Volume of 24,852 shares fell short of the 5-day average (69,995 shares), challenging Agent 1's claim that buyers have enough momentum to clear ₹1206.70 / R1 ₹1225.59.",
-        "📰 Google News Caution / Market Risk Reference (TradingView): \"ANDREWYU Stock Price and Chart — NSE:ANDREWYU - TradingView\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
+        "📰 Google News Caution / Market Risk Reference (TradingView): \"ROTO Stock Price and Chart — NSE:ROTO - TradingView\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
         "⏳ Expected Bear Period (1 to 2 Trading Sessions (Brief Profit-Booking Dip Only)) & Breakdown Risk: If PERMAGN stays below VWAP ₹1179.82 or breaches S1 ₹1152.94 (-3.82%), expect 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only) toward S2 ₹1107.17 (-7.64%) and 5D Low ₹999.60 (Stop-Loss ₹991.60)."
       ],
       "bull_rebuttal": "🐂 Agent 1 (Bull) Rebuts Agent 2 (Bear): \"Agent 2 warns of a 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only) pullback from ₹1206.70, but NSE data + Google News favor the bulls: PERMAGN holds +11.16% 5-day momentum (3 Bull Days vs 2 Bear Days) with volume at 0.36x of the 5-day average (24,852 vs 69,995 avg) and ₹2.98 Cr turnover (Rank #1335). Buyers defended ₹1134.05 (89% candle close), supporting a 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run) run toward R1 ₹1225.59 and R2 ₹1252.47!\"",
@@ -5737,19 +5737,11 @@
           "google_search_url": "https://news.google.com/search?q=PERMANENT%20MAGNETS%20PERMAGN%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
-          "title": "Permanent Magnets Ltd. Share Price Today - Permanent Magnets Ltd. Stock Price Live NSE/BSE - CNBC TV18",
-          "source": "CNBC TV18",
-          "published_at": "Mon, 04 Aug 2025 06:44:58",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQclR5QlVpQXY5SGRxZlJJX2VfSmtuOFpVUHpaM0dSX1lfLWtDaUxPTkh6dnRVM1VwXzhab0xYUWxNQldVQk1vRXY0NGh6RTJLaVMwVWFwNmtQVkRtVkx3S2w1cGVpZXJmQU1nMlNyV0FvZU5KcGx2ZVdLSjU5eUdlN2kzWkxGRmc?oc=5",
+          "title": "EPACK Stock Price and Chart — NSE:EPACK - TradingView",
+          "source": "TradingView",
+          "published_at": "Tue, 30 Jan 2024 06:18:27",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5QVjRTX01HcWExRXdlR0haeHRwOU1TYWtreEp5ZEtpZjBhb3UwVEhOeWd4Y25BQVg0bVZlZXRsNjh0ZldlR1ZjX3JMZWZFdWhSV1lmbmJkdnpwQQ?oc=5",
           "sentiment": "NEUTRAL",
-          "google_search_url": "https://news.google.com/search?q=PERMANENT%20MAGNETS%20PERMAGN%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
-          "title": "Permanent Magnets Ltd. Share Price Rise Streak in focus - Univest",
-          "source": "Univest",
-          "published_at": "Wed, 25 Nov 2026 05:24:00",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSXZQYnZpZ240ckpYSXJvWnAwbmdOdWJaLWlBc0lHZDVhZHRKMHhMU1BocF9oa0wwYkNVY1Utb1VEQnlmbUNDUU04aHVkQU1qUE9BV0R5WklHNDV1WXVlVlozc083dDdQTXl2Ty1jQkZ4UzhRRTRya1I0T1BPLW56aUkwMGl0WElpNDAyNA?oc=5",
-          "sentiment": "BULLISH",
           "google_search_url": "https://news.google.com/search?q=PERMANENT%20MAGNETS%20PERMAGN%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
@@ -5759,13 +5751,21 @@
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kaHFsaXVTMThRdHVMcnRaU2tra3JnNy1VVGtxNm0wRkJoRnVpUkx4Z2FFbEhubDRpdU9tRXJpM2g5SEs5NmJ3a1MtZWswMk80dHdkU1dnMmdvejVrVnc?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=PERMANENT%20MAGNETS%20PERMAGN%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
+          "title": "ROTO Stock Price and Chart — NSE:ROTO - TradingView",
+          "source": "TradingView",
+          "published_at": "Thu, 21 Apr 2022 14:14:42",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aRHJxYkx1TWw5RGZuMFJ0QlFMbmE2NEZoSDNZSW9vTlU1cFBIRWlmNDhJOVQ2RE1vWFlweURWekYyaXpGTUNHSW04WnUxdEhsTjJLWkZHbnQ?oc=5",
+          "sentiment": "NEUTRAL",
+          "google_search_url": "https://news.google.com/search?q=PERMANENT%20MAGNETS%20PERMAGN%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         }
       ],
       "hidden_risks": [
         "Intraday volatility band is 6.41% (₹1134.05–₹1206.70); breach of S1 ₹1152.94 exposes S2 ₹1107.17 (Stop-Loss ₹991.60).",
         "5-Day range spans ₹999.60 to ₹1279.00; overhead supply sits at R1 ₹1225.59 and R2 ₹1252.47."
       ],
-      "judge_verdict_reasoning": "⚖️ COURTROOM RULING (🐂 AGENT 1 (BULL) WINS THE DEBATE | Bull Score: 92/100 vs. Bear Score: 8/100): After hearing Agent 1 (Bull) and Agent 2 (Bear) cross-examine the official NSE dataset and Google News references for PERMANENT MAGNETS LTD. (PERMAGN) as of 2026-11-13, the Judge rules: (1) Price & 5D History: Close ₹1198.70 (1D +4.14%, 5D +11.16%, 3 Bull Days vs 2 Bear Days, 89% intraday candle close vs VWAP ₹1179.82); (2) Bull vs. Bear Period Forecast: Expected Bull Window = 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run) | Expected Bear Risk Window = 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only); (3) Google News Pulse: 1 Bullish / 0 Bearish / 4 Neutral headlines tracked; (4) Final Directive [STRONG BULLISH — BUY / ACCUMULATE]: Accumulate in ₹1152.94–₹1198.70 zone for 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run); target R1 ₹1225.59 & R2 ₹1252.47 (5D breakout ₹1279.00). Stop-loss: ₹991.60.",
+      "judge_verdict_reasoning": "⚖️ COURTROOM RULING (🐂 AGENT 1 (BULL) WINS THE DEBATE | Bull Score: 92/100 vs. Bear Score: 8/100): After hearing Agent 1 (Bull) and Agent 2 (Bear) cross-examine the official NSE dataset and Google News references for PERMANENT MAGNETS LTD. (PERMAGN) as of 2026-11-13, the Judge rules: (1) Price & 5D History: Close ₹1198.70 (1D +4.14%, 5D +11.16%, 3 Bull Days vs 2 Bear Days, 89% intraday candle close vs VWAP ₹1179.82); (2) Bull vs. Bear Period Forecast: Expected Bull Window = 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run) | Expected Bear Risk Window = 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only); (3) Google News Pulse: 0 Bullish / 0 Bearish / 5 Neutral headlines tracked; (4) Final Directive [STRONG BULLISH — BUY / ACCUMULATE]: Accumulate in ₹1152.94–₹1198.70 zone for 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run); target R1 ₹1225.59 & R2 ₹1252.47 (5D breakout ₹1279.00). Stop-loss: ₹991.60.",
       "trade_levels": {
         "latest_date": "2026-11-13",
         "open": 1157.0,
@@ -6028,13 +6028,13 @@
       "bull_case": [
         "📈 5-Session NSE Uptrend (+9.58% 5D gain | 4 Bull Days vs 1 Bear Days): SGMART rallied +10.37% from its 5-day base of ₹853.00 to settle at ₹941.45 on 2026-11-13 (1D move +3.34%, intraday range ₹909.50–₹950.00), recovering +3.51% off the session low (79% candle range position).",
         "🏛️ Liquid NSE Cash-Market Depth: SGMART recorded 389,848 shares (₹36.70 Cr daily turnover, 0.85x of 5-day average 459,857 shares), ranking #481 out of 3456 traded NSE stocks (Top 13.9% liquidity).",
-        "📰 Google News Bullish Reference (Simply Wall St): \"SG Mart (NSEI:SGMART) - Stock Analysis - Simply Wall St\" — supports positive catalyst attention for SGMART.",
+        "📰 Google News Bullish Reference (Kalkine India): \"SG Mart SGMART Postal Ballot Result: Independent Director Approved - Kalkine India\" — supports positive catalyst attention for SGMART.",
         "⏳ Expected Bull Period (5 to 12 Trading Sessions (1–2.5 Weeks Bull Run)) & Upside Targets (Risk:Reward 1.35x): Holding S1 ₹917.30 projects a 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run) upside window toward R1 ₹957.80 (+1.74%), R2 ₹974.15 (+3.47%), and 5D High ₹950.00."
       ],
       "bear_case": [
         "📉 Overhead Supply & Upper-Wick Rejection (-0.90% from Day's High ₹950.00): Sellers capped SGMART at ₹950.00 and forced a close at ₹941.45 (1/5 bearish sessions in the last 5 days), leaving the stock -0.90% below its 5-day peak of ₹950.00.",
         "⚠️ Sub-Average Volume Conviction (0.85x of 5-Day Avg): Volume of 389,848 shares fell short of the 5-day average (459,857 shares), challenging Agent 1's claim that buyers have enough momentum to clear ₹950.00 / R1 ₹957.80.",
-        "📰 Google News Caution / Market Risk Reference (Kalkine Media): \"SG Mart Limited (NSE:SGMART) Postal Ballot Notice Dispatch: What Investors Should Know - Kalkine Media\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
+        "📰 Google News Caution / Market Risk Reference (Kalkine India): \"SG Mart Fundraising Proposal and Equity Capital - Kalkine India\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
         "⏳ Expected Bear Period (1 to 2 Trading Sessions (Brief Profit-Booking Dip Only)) & Breakdown Risk: If SGMART stays below VWAP ₹933.65 or breaches S1 ₹917.30 (-2.57%), expect 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only) toward S2 ₹893.15 (-5.13%) and 5D Low ₹853.00 (Stop-Loss ₹846.18)."
       ],
       "bull_rebuttal": "🐂 Agent 1 (Bull) Rebuts Agent 2 (Bear): \"Agent 2 warns of a 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only) pullback from ₹950.00, but NSE data + Google News favor the bulls: SGMART holds +9.58% 5-day momentum (4 Bull Days vs 1 Bear Days) with volume at 0.85x of the 5-day average (389,848 vs 459,857 avg) and ₹36.70 Cr turnover (Rank #481). Buyers defended ₹909.50 (79% candle close), supporting a 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run) run toward R1 ₹957.80 and R2 ₹974.15!\"",
@@ -6051,14 +6051,6 @@
       },
       "google_news": [
         {
-          "title": "SG Mart (NSEI:SGMART) - Stock Analysis - Simply Wall St",
-          "source": "Simply Wall St",
-          "published_at": "Tue, 08 Dec 2026 08:00:00",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94QkdHd19EWlRiRHI0dVJKb1E5b0VObmJOdDg0NDJxQ2NqWl9KNDVHQldmLUI1NVdCU28xVF9helFxSWhWd00ycVNsbnBGdTFwMWdoYVVWLTdPS2duQXdidURRMW83Tk9uMFpMenF0TWF6Tk1kR0NhSVJRWQ?oc=5",
-          "sentiment": "NEUTRAL",
-          "google_search_url": "https://news.google.com/search?q=SG%20MART%20SGMART%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
           "title": "SG Mart SGMART Postal Ballot Result: Independent Director Approved - Kalkine India",
           "source": "Kalkine India",
           "published_at": "Sat, 05 Dec 2026 06:43:00",
@@ -6067,10 +6059,18 @@
           "google_search_url": "https://news.google.com/search?q=SG%20MART%20SGMART%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
-          "title": "SG Mart Fundraising Proposal and Equity Capital - Kalkine India",
-          "source": "Kalkine India",
-          "published_at": "Wed, 25 Nov 2026 08:00:00",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNnlMVTl3bXh1VEFmazVvUGdLN04xaml1cDNHTm92eGtHQ0R0SUN6eGVrX2tMLW5JVFNOMlR0LVNkMi1pdkJ6UV9NblBaZTJhbkpESlJDQ0RuMFdGb0xQSnBqZmY2T1R1QU1uTDJETk44TG8wb1lJY3l2dkFOVHplWGppU3kwSnM3bDExdnVYUWR5ZF9Ra2JLc09QWHEzQnBabFo5NnBoMmF4aDdYdG13UjU5MkNrdw?oc=5",
+          "title": "We Think That There Are Some Issues For SG Mart (NSE:SGMART) Beyond Its Promising Earnings - Simply Wall St",
+          "source": "Simply Wall St",
+          "published_at": "Tue, 12 May 2026 07:00:00",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaS1YOS1KZ2lDcXBPdzRKSW5Rd1ltbHNvSE91WkJLWFd5Ym9sR3B4em1na1ZtdnBFWHNrYzdZXzBaTENIeWtkWTNTdGVxZi1LOTBKY3p6N0pHczE2ZWtGeURvazBuSEZuQm5jeTVUU2NIRTlJMS1aV1VnYTFVOEVUR285eDBkR3EyYVp1RVdoaGNTdHdLdlBEQThkZnkwYXlqU1Z3NzdxUUkzcHMzSzBBdHpKUVJMbGRnbVFFb2RCRDVwcWJpWjdEUFFvMUI2UW5FazlF?oc=5",
+          "sentiment": "NEUTRAL",
+          "google_search_url": "https://news.google.com/search?q=SG%20MART%20SGMART%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
+          "title": "SGMART Stock Price and Chart — NSE:SGMART - TradingView",
+          "source": "TradingView",
+          "published_at": "Fri, 12 Sep 2025 10:26:35",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTZ1RGZE5tWF9RT3hyaFBBZjZsUzIyZVRhR1BkekV6UWpKbk5BOEpGMDJFUkNlU2tSOHpVZjlka01TbjFEckdPeWJDeWVZMllUblZBcktfTHoycnc?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=SG%20MART%20SGMART%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
@@ -6083,10 +6083,10 @@
           "google_search_url": "https://news.google.com/search?q=SG%20MART%20SGMART%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
-          "title": "SG Mart Limited (NSE:SGMART) Postal Ballot Notice Dispatch: What Investors Should Know - Kalkine Media",
-          "source": "Kalkine Media",
-          "published_at": "Thu, 05 Nov 2026 08:00:00",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxON1pqSWxoVV9hVFlTeUNHcWNqd2dxelNablBLenhseXhGb1g4eDlJSjl1V3VBQS1pb2NfSURlcHl3dEVwSkZXNmNBaEZkSzJ2RDU2VlQ4N1Foa0U4Xy1EWmFPYnpLTmpZZkRXQWRBRjV1XzhqZW9LOVZub3ptT1B0bG14ZDAwVHpDejE5VDhQQThidjBKRTBYbXF3OTZkVEwyZEluT2NYYk5zUEdpZXV6ODNvLTE1SVVFZTlVQVZxT1RoSFV6Vm5TZg?oc=5",
+          "title": "SG Mart Fundraising Proposal and Equity Capital - Kalkine India",
+          "source": "Kalkine India",
+          "published_at": "Wed, 25 Nov 2026 08:00:00",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNnlMVTl3bXh1VEFmazVvUGdLN04xaml1cDNHTm92eGtHQ0R0SUN6eGVrX2tMLW5JVFNOMlR0LVNkMi1pdkJ6UV9NblBaZTJhbkpESlJDQ0RuMFdGb0xQSnBqZmY2T1R1QU1uTDJETk44TG8wb1lJY3l2dkFOVHplWGppU3kwSnM3bDExdnVYUWR5ZF9Ra2JLc09QWHEzQnBabFo5NnBoMmF4aDdYdG13UjU5MkNrdw?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=SG%20MART%20SGMART%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         }
@@ -6385,7 +6385,7 @@
           "title": "Suba Hotels Ltd marks Founder's Day with 7 new launches, expanding over 4,660 keys across 102 hotels in 73 destinations - ANI News",
           "source": "ANI News",
           "published_at": "Tue, 07 Apr 2026 07:00:00",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQM1M3R3NJbVhwRnlpZXdhRDQ3aXN6ak11NFdGNnNZT3RoWXpPUUV0N2ZjUkwyRE5ZMzRUVzdOSGw2RGJ3U29Sd211WmZhcVJVX1l4UXpweGp3OTV1cVp6ajJGWDc5OXhBWWZQWjlNbEZCenZHMU1QNHJFVVN2M1lsdnpFLTh4RzBKRW9zeGpvbXM0Q183MUxNUi1jOU9BMEpNaWhPNTBzTWgzd0F0elR5aTFmU1NqMkctVGFZejJBQnhYMllWWERuZUVyNlJPWnNzNWUtVTcyOUxjX2l3YXVES2J3SHhRZVdrTmZ4bkYyVTJfNEJKbTVsSDBqb3bSAYMCQVVfeXFMUHluN1dmZ2lRbXFERVYxNkxYeGMyZ3hpUm9fV3ZYSmNTZExLaldtLVpPZ0RLUWtaOGNDWjhreExhTHowd29yQUs1Zmp5TmNRek50eVZrLWZCejdvT18xUlVzWERsTUpCYW5qYmlOanBxbnN4UmF6bktzRTBKUlM0WFdXNkZibXM1ZXlLYkdDOXNLVi1iSngzVmluVVdxeXB5MW5HVnAtTlp1YnQ3eGhtd3pQSjlnOG9wSnZ1a01RWnRnelZ2eEZiY1FrNS12ODl1QjJzRlVEMGdvZkt1a2licG5xWHhQY19idVJXSjlJSmxiQkFBVlExa0R6TWxoR2tKZjNGcw?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQM1M3R3NJbVhwRnlpZXdhRDQ3aXN6ak11NFdGNnNZT3RoWXpPUUV0N2ZjUkwyRE5ZMzRUVzdOSGw2RGJ3U29Sd211WmZhcVJVX1l4UXpweGp3OTV1cVp6ajJGWDc5OXhBWWZQWjlNbEZCenZHMU1QNHJFVVN2M1lsdnpFLTh4RzBKRW9zeGpvbXM0Q183MUxNUi1jOU9BMEpNaWhPNTBzTWgzd0F0elR5aTFmU1NqMkctVGFZejJBQnhYMllWWERuZUVyNlJPWnNzNWUtVTcyOUxjX2l3YXVES2J3SHhRZVdrTmZ4bkYyVTJfNEJKbTVsSDBqb3Y?oc=5",
           "sentiment": "BULLISH",
           "google_search_url": "https://news.google.com/search?q=SUBA%20HOTELS%20SUBAHOTELS%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         }
@@ -6663,7 +6663,7 @@
       "bear_case": [
         "📉 Overhead Supply & Upper-Wick Rejection (-0.32% from Day's High ₹2785.00): Sellers capped THERMAX at ₹2785.00 and forced a close at ₹2776.20 (3/5 bearish sessions in the last 5 days), leaving the stock -8.93% below its 5-day peak of ₹3048.50.",
         "⚠️ Sub-Average Volume Conviction (0.49x of 5-Day Avg): Volume of 462,588 shares fell short of the 5-day average (934,972 shares), challenging Agent 1's claim that buyers have enough momentum to clear ₹2785.00 / R1 ₹2800.44.",
-        "📰 Google News Caution / Market Risk Reference (Univest): \"Thermax Share: Cons Every Investor Must Know in 2026 - Univest\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
+        "📰 Google News Caution / Market Risk Reference (Simply Wall St): \"We Think That There Are Issues Underlying Thermax's (NSE:THERMAX) Earnings - Simply Wall St\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
         "⏳ Expected Bear Period (1 to 2 Trading Sessions (Brief Profit-Booking Dip Only)) & Breakdown Risk: If THERMAX stays below VWAP ₹2760.77 or breaches S1 ₹2736.54 (-1.43%), expect 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only) toward S2 ₹2696.87 (-2.86%) and 5D Low ₹2666.60 (Stop-Loss ₹2645.27)."
       ],
       "bull_rebuttal": "🐂 Agent 1 (Bull) Rebuts Agent 2 (Bear): \"Agent 2 warns of a 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only) pullback from ₹2785.00, but NSE data + Google News favor the bulls: THERMAX holds +1.09% 5-day momentum (2 Bull Days vs 3 Bear Days) with volume at 0.49x of the 5-day average (462,588 vs 934,972 avg) and ₹128.42 Cr turnover (Rank #214). Buyers defended ₹2721.10 (86% candle close), supporting a 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run) run toward R1 ₹2800.44 and R2 ₹2824.67!\"",
@@ -6679,6 +6679,14 @@
         "swing_10_15d_outlook": "🐂 Bullish Accumulation"
       },
       "google_news": [
+        {
+          "title": "Thermax Shares Surge as Management Expects Margins to Recover to 9-10% in FY27 amid Easing Cost Pressures - Kotak Neo",
+          "source": "Kotak Neo",
+          "published_at": "Thu, 03 Dec 2026 08:00:00",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZWVjaFc1S0FfYUMzblhfM0xBY09VVGdXQTM4VV9MaXR4ZlltcFExaUFLN1ZwVmZES3JQbFRvcVVleHRWOVBGNVJHXzFxa1JibWtTWE1WVzFwWEZBUjJ5WjA1SDhEUG90VW5QZUdBcHQ5QWMzVmV4aExIQmhXeU5QWURBb2tCVjBoSVM2eE85bDh4SWgtLXRDYW5jenV1Rm1CSkZ6OUwtcG93TU0zQ3Vyb1FEYVhYcWlGMXp4TElQVWE?oc=5",
+          "sentiment": "NEUTRAL",
+          "google_search_url": "https://news.google.com/search?q=THERMAX%20THERMAX%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
         {
           "title": "Stock Picks Today: NSE, PhysicsWallah, Thermax, Adani Ports, And More On Brokerages' Radar - NDTV Profit",
           "source": "NDTV Profit",
@@ -6708,14 +6716,6 @@
           "source": "Simply Wall St",
           "published_at": "Thu, 21 May 2026 07:00:00",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQa05mZ3VlbmhqUjAwYXR0OXpoc3FDR1BaQkNfWC05SEJfQjlKXzY4VXhMWjh3Ym55SDJPMFhtaUs2QThPTWhQVEptV21yVndURW5jQUdteEVsTzVFWWtYM1EzZWNrYlktMUhLRDFZM0UwSmZGMTRYbjNla0pWa2NrbWFkUHNaU1ozR2xfVENqdTBaSllpN3FBRHVsTm1fOGFmWWJad3lHMW01blA1Y1lkRURQcjV4bV9Oa3RPTVdfOFdBRWI4RGxaa05VR2dXanpGYkpqYtIB2gFBVV95cUxQN19xWC1TaXI0N0VsMGZXQ2pxZEVpN0VVX0xub1VEdDFxY1NXMmlObGRkS0U0WXFFWHltbHhKS0pldzA3VXU5TmU0RTFLZUc2aWNReTlwWl9mRkFaa2t1eW14TG9xaUZlMW5JWHRvbEVoMHZSanZVa0ktTjZSdkNhR1MtYWJoNWc1MDhjbGp6N1pOaXllLTBCVHR0MUplSmt0Zl90NXV1NWRBRW0wZXBVNmpFRm42VVQybDdkWWQyUWlvVUFDQ0NldXlGY1RpSmV0eWRwendWazE2Zw?oc=5",
-          "sentiment": "NEUTRAL",
-          "google_search_url": "https://news.google.com/search?q=THERMAX%20THERMAX%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
-          "title": "Thermax Share: Cons Every Investor Must Know in 2026 - Univest",
-          "source": "Univest",
-          "published_at": "Sat, 21 Nov 2026 08:00:00",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vcFhRdGYzNjlBRmJBajJXZmNjaWgyR05lV0pFc0M2U1lvTC1LdmN4a2VGOWlRVi1STzU5bm5QQU5qNTBqdFFPV0lvcmRtRTdvek83Q1BxZWdGNE1LME5RYS1kM3lQQjNQdmc?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=THERMAX%20THERMAX%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         }
@@ -6773,7 +6773,7 @@
       "bear_case": [
         "📉 Overhead Supply & Upper-Wick Rejection (-0.23% from Day's High ₹110.12): Sellers capped THOMASCOOK at ₹110.12 and forced a close at ₹109.87 (0/5 bearish sessions in the last 5 days), leaving the stock -0.23% below its 5-day peak of ₹110.12.",
         "⚠️ Sub-Average Volume Conviction (0.81x of 5-Day Avg): Volume of 1,231,884 shares fell short of the 5-day average (1,516,665 shares), challenging Agent 1's claim that buyers have enough momentum to clear ₹110.12 / R1 ₹110.75.",
-        "📰 Google News Caution / Market Risk Reference (Univest): \"Thomas Cook (India) Share Price: 8.13% Fall Explained - Univest\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
+        "📰 Google News Caution / Market Risk Reference (Univest): \"Thomas Cook (India) Share Price Fall Streak and Peers - Univest\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
         "⏳ Expected Bear Period (1 to 2 Trading Sessions (Brief Profit-Booking Dip Only)) & Breakdown Risk: If THOMASCOOK stays below VWAP ₹109.24 or breaches S1 ₹108.36 (-1.37%), expect 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only) toward S2 ₹106.85 (-2.75%) and 5D Low ₹93.00 (Stop-Loss ₹92.26)."
       ],
       "bull_rebuttal": "🐂 Agent 1 (Bull) Rebuts Agent 2 (Bear): \"Agent 2 warns of a 1 to 2 Trading Sessions (Brief Profit-Booking Dip Only) pullback from ₹110.12, but NSE data + Google News favor the bulls: THOMASCOOK holds +9.56% 5-day momentum (5 Bull Days vs 0 Bear Days) with volume at 0.81x of the 5-day average (1,231,884 vs 1,516,665 avg) and ₹13.53 Cr turnover (Rank #771). Buyers defended ₹107.73 (90% candle close), supporting a 5 to 12 Trading Sessions (1–2.5 Weeks Bull Run) run toward R1 ₹110.75 and R2 ₹111.63!\"",
@@ -6814,10 +6814,10 @@
           "google_search_url": "https://news.google.com/search?q=THOMAS%20COOK%20%28INDIA%29%20THOMASCOOK%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
-          "title": "Thomas Cook (India) Share Price: 8.13% Fall Explained - Univest",
+          "title": "Thomas Cook (India) Share Price Fall Streak and Peers - Univest",
           "source": "Univest",
-          "published_at": "Thu, 26 Nov 2026 03:56:00",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1hM3pfYi00U2FfVlBzSm1DVEE1aFNFLW8xbzBJVGNBdVpsSVRNZGVTakN4V1FaNkpqM25UU3p3c29QZWNzVFV3UlNiT1J2M0NteVZ3N2pDSktYVmVmdGowQmRCSnRfZ3RWMEozcUJwd05FdVpqMm8zT0RIZjUzSlE?oc=5",
+          "published_at": "Fri, 27 Nov 2026 08:00:00",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY1hUQ3puOVZEWkxSeW4yU1Vsek1sbkpEUXJmaUphM0xVejR3ZFFUbzBEcENvTXgzQ2x2bDg3cWk4RGpPc3ByOWE0ZHNOdl95MW1HT2JIOTJFaGdiaFVad3cxZHJwUTZ5UzNab3hWSmdwTndRR2VjckY0M0psZTl6bDdyT19KcHc?oc=5",
           "sentiment": "BEARISH",
           "google_search_url": "https://news.google.com/search?q=THOMAS%20COOK%20%28INDIA%29%20THOMASCOOK%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
@@ -6883,7 +6883,7 @@
       "bear_case": [
         "📉 Overhead Supply & Upper-Wick Rejection (-2.14% from Day's High ₹260.19): Sellers capped VEEFIN at ₹260.19 and forced a close at ₹254.61 (3/5 bearish sessions in the last 5 days), leaving the stock -2.14% below its 5-day peak of ₹260.19.",
         "⚠️ Sub-Average Volume Conviction (0.24x of 5-Day Avg): Volume of 39,451 shares fell short of the 5-day average (165,534 shares), challenging Agent 1's claim that buyers have enough momentum to clear ₹260.19 / R1 ₹259.08.",
-        "📰 Google News Caution / Market Risk Reference (Elets BFSI): \"Veefin Migrates to NSE and BSE Main Boards From SME - Elets BFSI\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
+        "📰 Google News Caution / Market Risk Reference (scanx.trade): \"Veefin Solutions initiates BSE Main Board migration and proposes NSE listing - scanx.trade\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
         "⏳ Expected Bear Period (1 to 3 Trading Sessions (Short Pullback / Consolidation)) & Breakdown Risk: If VEEFIN stays below VWAP ₹255.71 or breaches S1 ₹251.23 (-1.33%), expect 1 to 3 Trading Sessions (Short Pullback / Consolidation) toward S2 ₹247.86 (-2.65%) and 5D Low ₹231.05 (Stop-Loss ₹229.20)."
       ],
       "bull_rebuttal": "🐂 Agent 1 (Bull) Rebuts Agent 2 (Bear): \"Agent 2 warns of a 1 to 3 Trading Sessions (Short Pullback / Consolidation) pullback from ₹260.19, but NSE data + Google News favor the bulls: VEEFIN holds +2.84% 5-day momentum (2 Bull Days vs 3 Bear Days) with volume at 0.24x of the 5-day average (39,451 vs 165,534 avg) and ₹1.00 Cr turnover (Rank #1742). Buyers defended ₹252.34 (29% candle close), supporting a 3 to 7 Trading Sessions (1–1.5 Weeks Swing Upside) run toward R1 ₹259.08 and R2 ₹263.56!\"",
@@ -6916,10 +6916,10 @@
           "google_search_url": "https://news.google.com/search?q=VEEFIN%20SOLUTIONS%20VEEFIN%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
-          "title": "Veefin Solutions initiates BSE Main Board migration and proposes NSE listing - scanx.trade",
-          "source": "scanx.trade",
-          "published_at": "Wed, 09 Sep 2026 07:00:00",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQczM2bTVFdzNxV040d3I3b045b2laamhZdGE0c3VNd0ppRlllbWl5djRPXzVscDdNc1J3WWRHZVI2eEk0SndUSGpId2NnRHFOakE4S2s5TDlSc01wcEZNdWNlY25TaVRFbVE0YTZPUWI5R0NwaFJtekJ3M1BWTkNBbXZKQzc3X0lxUFE3ZTdzWGgwOXlMejZicHFuMjJIN3hEMWo2dUcyVTVpcWZoRkM2dHY3R3piRk5CMHYyd013?oc=5",
+          "title": "Veefin Migrates to NSE and BSE Main Boards From SME - Elets BFSI",
+          "source": "Elets BFSI",
+          "published_at": "Fri, 13 Nov 2026 08:00:00",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lVEJsTjZwWFJsdzZFclhoVnFhYU5Vb1hWaGFNUHBjSFNvWEliYUswUG1wUzd2U0dsdHlVM2YzRG5YUl9pZ1ByQXBQaTNPZFBRcFBCSkZsNm9lZ3pCOXEweks5TWo?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=VEEFIN%20SOLUTIONS%20VEEFIN%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
@@ -6932,10 +6932,10 @@
           "google_search_url": "https://news.google.com/search?q=VEEFIN%20SOLUTIONS%20VEEFIN%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
-          "title": "Veefin Migrates to NSE and BSE Main Boards From SME - Elets BFSI",
-          "source": "Elets BFSI",
-          "published_at": "Fri, 13 Nov 2026 08:00:00",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lVEJsTjZwWFJsdzZFclhoVnFhYU5Vb1hWaGFNUHBjSFNvWEliYUswUG1wUzd2U0dsdHlVM2YzRG5YUl9pZ1ByQXBQaTNPZFBRcFBCSkZsNm9lZ3pCOXEweks5TWo?oc=5",
+          "title": "Veefin Solutions initiates BSE Main Board migration and proposes NSE listing - scanx.trade",
+          "source": "scanx.trade",
+          "published_at": "Wed, 09 Sep 2026 07:00:00",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQczM2bTVFdzNxV040d3I3b045b2laamhZdGE0c3VNd0ppRlllbWl5djRPXzVscDdNc1J3WWRHZVI2eEk0SndUSGpId2NnRHFOakE4S2s5TDlSc01wcEZNdWNlY25TaVRFbVE0YTZPUWI5R0NwaFJtekJ3M1BWTkNBbXZKQzc3X0lxUFE3ZTdzWGgwOXlMejZicHFuMjJIN3hEMWo2dUcyVTVpcWZoRkM2dHY3R3piRk5CMHYyd013?oc=5",
           "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=VEEFIN%20SOLUTIONS%20VEEFIN%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         }
@@ -7010,6 +7010,14 @@
       },
       "google_news": [
         {
+          "title": "Swiggy Share Price - Upstox",
+          "source": "Upstox",
+          "published_at": "Fri, 11 Dec 2026 12:09:36",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1kSTBYUzVoYkx0cXI1VWV4cmxTaFZNRGN2SUVlaWpaRjFxdXFCUzFoZ0NGY0w4SlY0a2VJS0FPNzZveGQzWHZFdXZOaG5BaS1kNDF5OXFLR2g3eXFFQUlWTHFLMA?oc=5",
+          "sentiment": "NEUTRAL",
+          "google_search_url": "https://news.google.com/search?q=SWIGGY%20SWIGGY%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
           "title": "SWIGGY Share Price Today - Swiggy on NSE/BSE - scanx.trade",
           "source": "scanx.trade",
           "published_at": "Fri, 11 Dec 2026 10:24:41",
@@ -7039,14 +7047,6 @@
           "published_at": "Fri, 23 Oct 2026 07:00:00",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbk9pX1l2cmZDU29vWmJMNEUxMm1DakxYdi1BS3FwMWQxVlN1T3R6RDl6Q1JMeUVxbDBxU0lfZmZFdWdzSkpxVGZDRU9BVkVBUzlabEtralRkUWZ1Vk5lVUl2S3dqZHVFdXIyUk9VSWhlQy10WjV4MnVaZFJEU05FN00zbFZhS3VGaHFiZ0p4ZE55bmhLemFWdDlJc0JveXA5Zi1NN2lhdmliX2tuUDNJd0NUOWxfSk5nS2dZQ0owX1k?oc=5",
           "sentiment": "BEARISH",
-          "google_search_url": "https://news.google.com/search?q=SWIGGY%20SWIGGY%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
-          "title": "Swiggy Instamart Recalibrates Tier-II, III Presence | NSE:SWIGGY - Kalkine India",
-          "source": "Kalkine India",
-          "published_at": "Thu, 10 Dec 2026 09:56:00",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdGtQVzZTbW5OWVc4MGVQNTZvcU10dlNaWGtzRDZmXzR0QzZNLUEwWEhaNHJKajFDRF9MdUx6OVFnSng4STNqSFhPSlNabzU4NGtib3BTZndyYmg3WUZTSFBiUlp0N19pWkhobXZ0LXdNTk9YaERmZXAyT3A0WUJGZG02QnFYOHI2U29RYlIxX2N1cy11a3NCUW1uN3NwTEMzUExUM0s5NzVCbzhiRy1Ec1JSWVpxTDFFeHoyTEdRVk5fRFF3NnR4WkNJRms4bEJ3RzVr?oc=5",
-          "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=SWIGGY%20SWIGGY%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         }
       ],
@@ -7086,53 +7086,45 @@
       "security_key": "NSE:id:INE302V01026",
       "symbol": "ENCUBE",
       "company_name": "ENCUBE ETHICALS LIMITED",
-      "verdict": "STRONG BEARISH — AVOID / EXIT",
+      "verdict": "MODERATE BEARISH — SELL ON RISE / REDUCE",
       "debate_winner": "🐻 AGENT 2 (BEAR) WINS THE DEBATE",
-      "bull_score": 31,
-      "bear_score": 69,
-      "confidence_score": 69,
-      "risk_score": 69,
+      "bull_score": 34,
+      "bear_score": 66,
+      "confidence_score": 66,
+      "risk_score": 66,
       "watchlist_action": "AVOID",
-      "analyst_summary": "Open-Source NSE + Google News Analysis for ENCUBE ETHICALS LIMITED (ENCUBE) on 2026-12-11: Close ₹979.70 (1D -1.71%, 5D -1.71%), Bull Period: 1 to 2 Trading Sessions (Dead-Cat Bounce Only), Bear Period: 6 to 12 Trading Sessions (1.5–2.5 Weeks Bearish Downtrend).",
+      "analyst_summary": "Open-Source NSE + Google News Analysis for ENCUBE ETHICALS LIMITED (ENCUBE) on 2026-12-11: Close ₹979.70 (1D -1.71%, 5D -1.71%), Bull Period: 1 to 3 Trading Sessions (Short Relief Bounce Only), Bear Period: 4 to 8 Trading Sessions (1–1.5 Weeks Corrective Pressure).",
       "bull_case": [
         "📈 Demand Absorption Near Support (₹979.70 close vs ₹966.10 intraday low): Despite a -1.71% 1D pullback, buyers stepped in at ₹966.10 to lift ENCUBE +1.41% off the day's low (28% candle recovery) while holding +7.90% above the 5-day floor of ₹908.00.",
         "🏛️ Bullish Volume Dry-Up on Pullback (0.40x of 5-Day Avg): Today's -1.71% dip occurred on just 13,810,227 shares vs the 5-day average of 34,380,958 shares (₹1352.99 Cr turnover, NSE Rank #850 / 3456), proving institutions are not dumping shares.",
         "📰 Google News Bullish Reference (India News Network): \"Encube Ethicals Debuts on Indian Stock Exchanges with Strong Premium - India News Network\" — supports positive catalyst attention for ENCUBE.",
-        "⏳ Expected Bull Period (1 to 2 Trading Sessions (Dead-Cat Bounce Only)) & Upside Targets (Risk:Reward 2.69x): Holding S1 ₹958.90 projects a 1 to 2 Trading Sessions (Dead-Cat Bounce Only) upside window toward R1 ₹1007.70 (+2.86%), R2 ₹1035.70 (+5.72%), and 5D High ₹1026.80."
+        "⏳ Expected Bull Period (1 to 3 Trading Sessions (Short Relief Bounce Only)) & Upside Targets (Risk:Reward 2.69x): Holding S1 ₹958.90 projects a 1 to 3 Trading Sessions (Short Relief Bounce Only) upside window toward R1 ₹1007.70 (+2.86%), R2 ₹1035.70 (+5.72%), and 5D High ₹1026.80."
       ],
       "bear_case": [
         "📉 Overhead Supply & Upper-Wick Rejection (-3.47% from Day's High ₹1014.90): Sellers capped ENCUBE at ₹1014.90 and forced a close at ₹979.70 (4/5 bearish sessions in the last 5 days), leaving the stock -4.59% below its 5-day peak of ₹1026.80.",
         "⚠️ Sub-Average Volume Conviction (0.40x of 5-Day Avg): Volume of 13,810,227 shares fell short of the 5-day average (34,380,958 shares), challenging Agent 1's claim that buyers have enough momentum to clear ₹1014.90 / R1 ₹1007.70.",
-        "📰 Google News Caution / Market Risk Reference (Kotak Neo): \"Encube Ethicals Share Price Falls Over 2% on Day 2 of Listing, Stock 48% Above IPO Price - Kotak Neo\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
-        "⏳ Expected Bear Period (6 to 12 Trading Sessions (1.5–2.5 Weeks Bearish Downtrend)) & Breakdown Risk: If ENCUBE stays below VWAP ₹986.90 or breaches S1 ₹958.90 (-2.12%), expect 6 to 12 Trading Sessions (1.5–2.5 Weeks Bearish Downtrend) toward S2 ₹938.10 (-4.25%) and 5D Low ₹908.00 (Stop-Loss ₹900.74)."
+        "📰 Google News Caution / Market Risk Reference (TradingView): \"Debt to equity ratio of Encube Ethicals Limited – NSE:ENCUBE - TradingView\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
+        "⏳ Expected Bear Period (4 to 8 Trading Sessions (1–1.5 Weeks Corrective Pressure)) & Breakdown Risk: If ENCUBE stays below VWAP ₹986.90 or breaches S1 ₹958.90 (-2.12%), expect 4 to 8 Trading Sessions (1–1.5 Weeks Corrective Pressure) toward S2 ₹938.10 (-4.25%) and 5D Low ₹908.00 (Stop-Loss ₹900.74)."
       ],
-      "bull_rebuttal": "🐂 Agent 1 (Bull) Rebuts Agent 2 (Bear): \"Agent 2 warns of a 6 to 12 Trading Sessions (1.5–2.5 Weeks Bearish Downtrend) pullback from ₹1014.90, but NSE data + Google News favor the bulls: ENCUBE holds -1.71% 5-day momentum (1 Bull Days vs 4 Bear Days) with volume at 0.40x of the 5-day average (13,810,227 vs 34,380,958 avg) and ₹1352.99 Cr turnover (Rank #850). Buyers defended ₹966.10 (28% candle close), supporting a 1 to 2 Trading Sessions (Dead-Cat Bounce Only) run toward R1 ₹1007.70 and R2 ₹1035.70!\"",
-      "bear_rebuttal": "🐻 Agent 2 (Bear) Rebuts Agent 1 (Bull): \"Agent 1 claims a 1 to 2 Trading Sessions (Dead-Cat Bounce Only) rally to R1 ₹1007.70, yet buyers could not hold ₹1014.90 today and settled at ₹979.70 vs VWAP ₹986.90 (-4.59% off the 5-day high ₹1026.80). Unless ENCUBE breaks above ₹1007.70 on volume > 34,380,958 shares, a slip below S1 ₹958.90 activates 6 to 12 Trading Sessions (1.5–2.5 Weeks Bearish Downtrend) toward S2 ₹938.10!\"",
+      "bull_rebuttal": "🐂 Agent 1 (Bull) Rebuts Agent 2 (Bear): \"Agent 2 warns of a 4 to 8 Trading Sessions (1–1.5 Weeks Corrective Pressure) pullback from ₹1014.90, but NSE data + Google News favor the bulls: ENCUBE holds -1.71% 5-day momentum (1 Bull Days vs 4 Bear Days) with volume at 0.40x of the 5-day average (13,810,227 vs 34,380,958 avg) and ₹1352.99 Cr turnover (Rank #850). Buyers defended ₹966.10 (28% candle close), supporting a 1 to 3 Trading Sessions (Short Relief Bounce Only) run toward R1 ₹1007.70 and R2 ₹1035.70!\"",
+      "bear_rebuttal": "🐻 Agent 2 (Bear) Rebuts Agent 1 (Bull): \"Agent 1 claims a 1 to 3 Trading Sessions (Short Relief Bounce Only) rally to R1 ₹1007.70, yet buyers could not hold ₹1014.90 today and settled at ₹979.70 vs VWAP ₹986.90 (-4.59% off the 5-day high ₹1026.80). Unless ENCUBE breaks above ₹1007.70 on volume > 34,380,958 shares, a slip below S1 ₹958.90 activates 4 to 8 Trading Sessions (1–1.5 Weeks Corrective Pressure) toward S2 ₹938.10!\"",
       "period_analysis": {
         "historical_bull_sessions_5d": "1 of 5 Sessions Bullish",
         "historical_bear_sessions_5d": "4 of 5 Sessions Bearish",
-        "expected_bull_period": "1 to 2 Trading Sessions (Dead-Cat Bounce Only)",
-        "expected_bear_period": "6 to 12 Trading Sessions (1.5–2.5 Weeks Bearish Downtrend)",
-        "dominant_cycle": "🐻 BEAR DOWNTREND DOMINANT (6 to 12 Trading Sessions (1.5–2.5 Weeks Bearish Downtrend))",
+        "expected_bull_period": "1 to 3 Trading Sessions (Short Relief Bounce Only)",
+        "expected_bear_period": "4 to 8 Trading Sessions (1–1.5 Weeks Corrective Pressure)",
+        "dominant_cycle": "🐻 BEAR CORRECTION CYCLE (4 to 8 Trading Sessions (1–1.5 Weeks Corrective Pressure))",
         "intraday_1d_bias": "🐻 Bearish / Below VWAP",
         "short_term_5d_bias": "🐻 Bearish (-1.71%)",
         "swing_10_15d_outlook": "🐻 Bearish Distribution"
       },
       "google_news": [
         {
-          "title": "Encube Ethicals shares list at up to 45% premium on BSE, NSE — should you buy, sell or hold? - Moneycontrol.com",
-          "source": "Moneycontrol.com",
-          "published_at": "Thu, 10 Dec 2026 04:23:38",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcFVrWU1yWk0yTEFXRU9sOVgtNG0wUmFWUVl0dW1tS19qVU5McGdVcVNHbXd2ZDVXcDZXdGRuZl9tU2Q5SXFsTkVZa25WbEphZ2JsNXN5ODFUcUdJbWwyck9ZZFVXS3Y3NVR6cFQ5T0JxZnotNXRRLVZ3Ylhvc3QtUEJkYzBtSWs2R2dzcjZnd2hXQldMdHQ2T0J6Q0YwbzNwYjc3ck1oQkMzd2lMUXExWHI4bzFRNktpUmdsa1BxSjhhZGlCNFlwVWVuVGlNSkxaY1lLeTVORzRneE9BRkFFMdIB5gFBVV95cUxNVzQ0aEhBWU91SndydjhlMFpUTU1ZeVQyUGtFVHA5NWI1Y25KZHg1dmN2MktvT1F1QUd0aHhrZEd4OTJHNTUtM240XzliN3FxaXlGX2M0RksxMGJlSUYwR1IxOURLWjBxVnBFNno3T0NpZGFiX3l2U0JtQmdwby1VWWF0ZEl0OER4YmtCTUVRZ1BpOXZfZy1HMXVLcDF2dFQ4ZkNvNUg4VFdZY2VLRWh4a245Tm5kTDdHZ1ZrdUNrNHprWmxtazVzRGJoeDV0bGpCeWdTS1FzMUhGVVg0X005NndaSWZEQQ?oc=5",
-          "sentiment": "NEUTRAL",
-          "google_search_url": "https://news.google.com/search?q=ENCUBE%20ETHICALS%20ENCUBE%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
-          "title": "Encube Ethicals Share Price Falls Over 2% on Day 2 of Listing, Stock 48% Above IPO Price - Kotak Neo",
+          "title": "Encube Ethicals Share Price Today Live NSE/BSE Graph & Chart - Kotak Neo",
           "source": "Kotak Neo",
-          "published_at": "Fri, 11 Dec 2026 07:14:49",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQTRtR1lCSmMtdDlyNmt5MFhsWF9HQ0dMaHUyNGVtWWdpTXltdDF5MHI0bmNaQy1UOHRhZ0pqSmk0Z3Rvb29MRWhCWUdTdnBEN0tlQlllaU1TdUQ2b2Ywam1uQ2wza0sxWGJkTk5BRVFrLTltZEZOY2tKRkdkbjRsd1J3QXJkTjd1b1FleEdocEQ0VDczaFlkS0NiVGk5dk84NWNtZVZSb2RWU2lUUURRb1RpMHBSWnB2dzVEZC1vVFVmLVdBSVJ0ZE9MdUZlZE51eTA4?oc=5",
-          "sentiment": "BEARISH",
+          "published_at": "Thu, 10 Dec 2026 05:14:41",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wX1Vqbl9SUDdYTVJuNV8wOVhDYWdEbXRvODJSazc0SWF0LVU0YkZGaHlJVjhjWkpjSnpYSDJDOEtQcU9JNkF0TS1Xc1FTWUMtSm9tMEFfMUdYbDhqUUZzTzM1eDZuMms2eVdtYg?oc=5",
+          "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=ENCUBE%20ETHICALS%20ENCUBE%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
@@ -7144,19 +7136,27 @@
           "google_search_url": "https://news.google.com/search?q=ENCUBE%20ETHICALS%20ENCUBE%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
-          "title": "Debt to equity ratio of Encube Ethicals Limited – NSE:ENCUBE - TradingView",
-          "source": "TradingView",
-          "published_at": "Fri, 11 Dec 2026 07:03:02",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVzhVV19mSnBFUTBQbmJONi1aQ2FPMEdWVDhNQjREcXU4cHZFczNaNTRLRWNzUW1Xa2sxWVRhMlZEWXpYa05zbnBZZmpBZTJiLWk0QUp2MGlWc3ZTWVRObkNBRWdyMWMtNjBGR0J4ODNlUHlyS0Q0OGIzSU9SZmhGS054TThfU0NPcnd1aklJT3FVdURMRjcxWE1sNA?oc=5",
-          "sentiment": "NEUTRAL",
-          "google_search_url": "https://news.google.com/search?q=ENCUBE%20ETHICALS%20ENCUBE%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
           "title": "Encube Ethicals Debuts on Indian Stock Exchanges with Strong Premium - India News Network",
           "source": "India News Network",
           "published_at": "Thu, 10 Dec 2026 08:45:12",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbS1OUXI5VXpVQTlPV29MM0lLNG10a21rbkRUOHNHblpkUFM4cUVybU5rc2doQWpza241bjJXU2dvbUlROWhTOG9yekRqMlFGT1BWQ2ZSOVhmQlF3ZkJyQ3dqSHFEWm13elRsWEdXOWRfU0poZG9aR0NMeHJBV25ObUVCenBIczEwUkV1dzRmREIzQ2N2TV9KdVlRU1VWU3NZdkY5Vm1ralQ?oc=5",
           "sentiment": "BULLISH",
+          "google_search_url": "https://news.google.com/search?q=ENCUBE%20ETHICALS%20ENCUBE%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
+          "title": "Encube Ethicals shares list at up to 45% premium on BSE, NSE — should you buy, sell or hold? - Moneycontrol.com",
+          "source": "Moneycontrol.com",
+          "published_at": "Thu, 10 Dec 2026 04:23:38",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcFVrWU1yWk0yTEFXRU9sOVgtNG0wUmFWUVl0dW1tS19qVU5McGdVcVNHbXd2ZDVXcDZXdGRuZl9tU2Q5SXFsTkVZa25WbEphZ2JsNXN5ODFUcUdJbWwyck9ZZFVXS3Y3NVR6cFQ5T0JxZnotNXRRLVZ3Ylhvc3QtUEJkYzBtSWs2R2dzcjZnd2hXQldMdHQ2T0J6Q0YwbzNwYjc3ck1oQkMzd2lMUXExWHI4bzFRNktpUmdsa1BxSjhhZGlCNFlwVWVuVGlNSkxaY1lLeTVORzRneE9BRkFFMdIB5gFBVV95cUxNVzQ0aEhBWU91SndydjhlMFpUTU1ZeVQyUGtFVHA5NWI1Y25KZHg1dmN2MktvT1F1QUd0aHhrZEd4OTJHNTUtM240XzliN3FxaXlGX2M0RksxMGJlSUYwR1IxOURLWjBxVnBFNno3T0NpZGFiX3l2U0JtQmdwby1VWWF0ZEl0OER4YmtCTUVRZ1BpOXZfZy1HMXVLcDF2dFQ4ZkNvNUg4VFdZY2VLRWh4a245Tm5kTDdHZ1ZrdUNrNHprWmxtazVzRGJoeDV0bGpCeWdTS1FzMUhGVVg0X005NndaSWZEQQ?oc=5",
+          "sentiment": "NEUTRAL",
+          "google_search_url": "https://news.google.com/search?q=ENCUBE%20ETHICALS%20ENCUBE%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
+          "title": "Debt to equity ratio of Encube Ethicals Limited – NSE:ENCUBE - TradingView",
+          "source": "TradingView",
+          "published_at": "Fri, 11 Dec 2026 07:03:02",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVzhVV19mSnBFUTBQbmJONi1aQ2FPMEdWVDhNQjREcXU4cHZFczNaNTRLRWNzUW1Xa2sxWVRhMlZEWXpYa05zbnBZZmpBZTJiLWk0QUp2MGlWc3ZTWVRObkNBRWdyMWMtNjBGR0J4ODNlUHlyS0Q0OGIzSU9SZmhGS054TThfU0NPcnd1aklJT3FVdURMRjcxWE1sNA?oc=5",
+          "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=ENCUBE%20ETHICALS%20ENCUBE%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         }
       ],
@@ -7164,7 +7164,7 @@
         "Intraday volatility band is 5.05% (₹966.10–₹1014.90); breach of S1 ₹958.90 exposes S2 ₹938.10 (Stop-Loss ₹900.74).",
         "5-Day range spans ₹908.00 to ₹1026.80; overhead supply sits at R1 ₹1007.70 and R2 ₹1035.70."
       ],
-      "judge_verdict_reasoning": "⚖️ COURTROOM RULING (🐻 AGENT 2 (BEAR) WINS THE DEBATE | Bull Score: 31/100 vs. Bear Score: 69/100): After hearing Agent 1 (Bull) and Agent 2 (Bear) cross-examine the official NSE dataset and Google News references for ENCUBE ETHICALS LIMITED (ENCUBE) as of 2026-12-11, the Judge rules: (1) Price & 5D History: Close ₹979.70 (1D -1.71%, 5D -1.71%, 1 Bull Days vs 4 Bear Days, 28% intraday candle close vs VWAP ₹986.90); (2) Bull vs. Bear Period Forecast: Expected Bull Window = 1 to 2 Trading Sessions (Dead-Cat Bounce Only) | Expected Bear Risk Window = 6 to 12 Trading Sessions (1.5–2.5 Weeks Bearish Downtrend); (3) Google News Pulse: 1 Bullish / 1 Bearish / 3 Neutral headlines tracked; (4) Final Directive [STRONG BEARISH — AVOID / EXIT]: Stay defensive / exit rallies near ₹986.90 during 6 to 12 Trading Sessions (1.5–2.5 Weeks Bearish Downtrend); heavy supply pressure risks a slide below S1 ₹958.90 toward S2 ₹938.10.",
+      "judge_verdict_reasoning": "⚖️ COURTROOM RULING (🐻 AGENT 2 (BEAR) WINS THE DEBATE | Bull Score: 34/100 vs. Bear Score: 66/100): After hearing Agent 1 (Bull) and Agent 2 (Bear) cross-examine the official NSE dataset and Google News references for ENCUBE ETHICALS LIMITED (ENCUBE) as of 2026-12-11, the Judge rules: (1) Price & 5D History: Close ₹979.70 (1D -1.71%, 5D -1.71%, 1 Bull Days vs 4 Bear Days, 28% intraday candle close vs VWAP ₹986.90); (2) Bull vs. Bear Period Forecast: Expected Bull Window = 1 to 3 Trading Sessions (Short Relief Bounce Only) | Expected Bear Risk Window = 4 to 8 Trading Sessions (1–1.5 Weeks Corrective Pressure); (3) Google News Pulse: 1 Bullish / 0 Bearish / 4 Neutral headlines tracked; (4) Final Directive [MODERATE BEARISH — SELL ON RISE / REDUCE]: Avoid fresh longs during 4 to 8 Trading Sessions (1–1.5 Weeks Corrective Pressure) below VWAP ₹986.90 / R1 ₹1007.70; breakdown below S1 ₹958.90 targets S2 ₹938.10 and 5D Low ₹908.00.",
       "trade_levels": {
         "latest_date": "2026-12-11",
         "open": 991.05,
@@ -7175,8 +7175,8 @@
         "return_1d_pct": -1.71,
         "return_5d_pct": -1.71,
         "up_sessions_5d": "1 Bull / 4 Bear",
-        "bull_period_forecast": "1 to 2 Trading Sessions (Dead-Cat Bounce Only)",
-        "bear_period_forecast": "6 to 12 Trading Sessions (1.5–2.5 Weeks Bearish Downtrend)",
+        "bull_period_forecast": "1 to 3 Trading Sessions (Short Relief Bounce Only)",
+        "bear_period_forecast": "4 to 8 Trading Sessions (1–1.5 Weeks Corrective Pressure)",
         "volume": 13810227,
         "avg_volume_5d": 34380958,
         "volume_ratio_5d": 0.4,
@@ -7427,13 +7427,13 @@
       "bull_case": [
         "📈 Demand Absorption Near Support (₹1714.80 close vs ₹1702.50 intraday low): Despite a -1.46% 1D pullback, buyers stepped in at ₹1702.50 to lift PIIND +0.72% off the day's low (32% candle recovery) while holding +0.91% above the 5-day floor of ₹1699.40.",
         "🏛️ Bullish Volume Dry-Up on Pullback (0.45x of 5-Day Avg): Today's -1.46% dip occurred on just 564,364 shares vs the 5-day average of 1,254,661 shares (₹96.78 Cr turnover, NSE Rank #267 / 3456), proving institutions are not dumping shares.",
-        "📰 Google News Bullish Reference (Kalkine India): \"PI Industries PIIND Physical Share Re-Lodgement Window Dec 2026 - Kalkine India\" — supports positive catalyst attention for PIIND.",
+        "📰 Google News Bullish Reference (NDTV Profit): \"P I Industries Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit\" — supports positive catalyst attention for PIIND.",
         "⏳ Expected Bull Period (1 to 3 Trading Sessions (Short Relief Bounce Only)) & Upside Targets (Risk:Reward 2.55x): Holding S1 ₹1697.86 projects a 1 to 3 Trading Sessions (Short Relief Bounce Only) upside window toward R1 ₹1736.36 (+1.26%), R2 ₹1757.93 (+2.52%), and 5D High ₹1778.80."
       ],
       "bear_case": [
         "📉 Overhead Supply & Upper-Wick Rejection (-1.50% from Day's High ₹1741.00): Sellers capped PIIND at ₹1741.00 and forced a close at ₹1714.80 (4/5 bearish sessions in the last 5 days), leaving the stock -3.60% below its 5-day peak of ₹1778.80.",
         "⚠️ Sub-Average Volume Conviction (0.45x of 5-Day Avg): Volume of 564,364 shares fell short of the 5-day average (1,254,661 shares), challenging Agent 1's claim that buyers have enough momentum to clear ₹1741.00 / R1 ₹1736.36.",
-        "📰 Google News Caution / Market Risk Reference (Kalkine Media): \"PI Industries (NSE:PIIND) Announces Special Window for Physical Share Re-Lodgement: What Shareholders Should Know - Kalkine Media\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
+        "📰 Google News Caution / Market Risk Reference (Alice Blue): \"P I Industries Ltd Share Price Today NSE/BSE Charts - Alice Blue\" — Agent 2 warns that headlines and sector rotation can cap near-term multiples.",
         "⏳ Expected Bear Period (4 to 8 Trading Sessions (1–1.5 Weeks Corrective Pressure)) & Breakdown Risk: If PIIND stays below VWAP ₹1719.43 or breaches S1 ₹1697.86 (-0.99%), expect 4 to 8 Trading Sessions (1–1.5 Weeks Corrective Pressure) toward S2 ₹1680.93 (-1.98%) and 5D Low ₹1699.40 (Stop-Loss ₹1680.93)."
       ],
       "bull_rebuttal": "🐂 Agent 1 (Bull) Rebuts Agent 2 (Bear): \"Agent 2 warns of a 4 to 8 Trading Sessions (1–1.5 Weeks Corrective Pressure) pullback from ₹1741.00, but NSE data + Google News favor the bulls: PIIND holds -1.16% 5-day momentum (1 Bull Days vs 4 Bear Days) with volume at 0.45x of the 5-day average (564,364 vs 1,254,661 avg) and ₹96.78 Cr turnover (Rank #267). Buyers defended ₹1702.50 (32% candle close), supporting a 1 to 3 Trading Sessions (Short Relief Bounce Only) run toward R1 ₹1736.36 and R2 ₹1757.93!\"",
@@ -7458,18 +7458,18 @@
           "google_search_url": "https://news.google.com/search?q=PI%20INDUSTRIES%20PIIND%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
-          "title": "PI Industries PIIND Physical Share Re-Lodgement Window Dec 2026 - Kalkine India",
-          "source": "Kalkine India",
-          "published_at": "Thu, 03 Dec 2026 09:29:00",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR0gyYzJlYjJzaWNfTjYzczRkTG5TVmptekNDSFRjaEZISmtZOVdRQzlkWHI0bndwYzQ3X1BfX1Mzd1NzN19jakVzREE5QkZ2Rkd3Y1R6VmRhd3U3MDJfSFBNdjc0bnBSSERjUDRwM3Npay1mNG9MSnNnemFVUC1FMlJPUEJXYVU1S1ZNMzRWQm1HaGpJZ09ZZFE0ekpYcUhubFo5QVFVTUVsYW9KLXp5azFYX3JlM3F1NVdXNVNtUmg5OERkTXdJTlBLU2xjVUI5QmR3R0JhVzQ?oc=5",
-          "sentiment": "BULLISH",
-          "google_search_url": "https://news.google.com/search?q=PI%20INDUSTRIES%20PIIND%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
-        },
-        {
           "title": "P I Industries Share Price, Stock Price Today - NSE/BSE Live - NDTV Profit",
           "source": "NDTV Profit",
           "published_at": "Wed, 20 May 2026 14:40:39",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5BZk4xc0JUb2V0UEtEaXdqVzdjdl9CSDZKcExKbEY3U0FZbGtxZVUzS01qNzZzSDJIdmxQMFVHUGlSYmxpa0VWSTduY3ZXYjhVRUVSci13SGtlVUtLenE2NEpFR0psTjRwTVVncGNlNVFtU0NxZVFrbg?oc=5",
+          "sentiment": "BULLISH",
+          "google_search_url": "https://news.google.com/search?q=PI%20INDUSTRIES%20PIIND%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
+        },
+        {
+          "title": "PI Industries PIIND Physical Share Re-Lodgement Window Dec 2026 - Kalkine India",
+          "source": "Kalkine India",
+          "published_at": "Thu, 03 Dec 2026 09:29:00",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQR0gyYzJlYjJzaWNfTjYzczRkTG5TVmptekNDSFRjaEZISmtZOVdRQzlkWHI0bndwYzQ3X1BfX1Mzd1NzN19jakVzREE5QkZ2Rkd3Y1R6VmRhd3U3MDJfSFBNdjc0bnBSSERjUDRwM3Npay1mNG9MSnNnemFVUC1FMlJPUEJXYVU1S1ZNMzRWQm1HaGpJZ09ZZFE0ekpYcUhubFo5QVFVTUVsYW9KLXp5azFYX3JlM3F1NVdXNVNtUmg5OERkTXdJTlBLU2xjVUI5QmR3R0JhVzQ?oc=5",
           "sentiment": "BULLISH",
           "google_search_url": "https://news.google.com/search?q=PI%20INDUSTRIES%20PIIND%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
@@ -7482,11 +7482,11 @@
           "google_search_url": "https://news.google.com/search?q=PI%20INDUSTRIES%20PIIND%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         },
         {
-          "title": "PI Industries (NSE:PIIND) Announces Special Window for Physical Share Re-Lodgement: What Shareholders Should Know - Kalkine Media",
-          "source": "Kalkine Media",
-          "published_at": "Thu, 03 Dec 2026 09:29:00",
-          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWVZfcnFaVTlSWkFjZGNsVDhGNWtyTVZxMXc4S3pkVVNvNG5hZmN1ODBZOWZ6MFBqNy0xQlJPV1BtcGZFR2I3RG44WGZsZTV6RFhaSUJmMWt4TnRfUkZhYmJFTGpSTXhFWVl6bVlsSm5wNFlRY3RKdWY2b3BPZ2dvVjExeTFBdzMyS2hiNjRpQjh2SWF6QUxKNnUtSWlyTW1JMDRUTDRneXR5UXM0NHU2LVQwT3hWSkJibGVORGdqN185ZDdVWk52TVdIZHVEU2RFZFQ0RVdlUktreGxWLVFpRkxzRTFsMFNaQU5ieQ?oc=5",
-          "sentiment": "BULLISH",
+          "title": "P I Industries Ltd Share Price Today NSE/BSE Charts - Alice Blue",
+          "source": "Alice Blue",
+          "published_at": "Thu, 27 Aug 2026 23:13:14",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5dnh1VFpDel8tdEFhVG1BVzR4eURoRTRFSnlZYXVPWW9pVW9aQjhJajcySWd0dHhHVVFCNEU0S1pVNkdKZnZiaDBuZWJkbzFkdEdXazdHSHFwelRkYzgzMlpRa01WY2ZxWmt3cll1Y3VKQQ?oc=5",
+          "sentiment": "NEUTRAL",
           "google_search_url": "https://news.google.com/search?q=PI%20INDUSTRIES%20PIIND%20NSE%20stock%20India&hl=en-IN&gl=IN&ceid=IN%3Aen"
         }
       ],
@@ -7494,7 +7494,7 @@
         "Intraday volatility band is 2.26% (₹1702.50–₹1741.00); breach of S1 ₹1697.86 exposes S2 ₹1680.93 (Stop-Loss ₹1680.93).",
         "5-Day range spans ₹1699.40 to ₹1778.80; overhead supply sits at R1 ₹1736.36 and R2 ₹1757.93."
       ],
-      "judge_verdict_reasoning": "⚖️ COURTROOM RULING (🐻 AGENT 2 (BEAR) WINS THE DEBATE | Bull Score: 36/100 vs. Bear Score: 64/100): After hearing Agent 1 (Bull) and Agent 2 (Bear) cross-examine the official NSE dataset and Google News references for PI INDUSTRIES LTD (PIIND) as of 2026-11-13, the Judge rules: (1) Price & 5D History: Close ₹1714.80 (1D -1.46%, 5D -1.16%, 1 Bull Days vs 4 Bear Days, 32% intraday candle close vs VWAP ₹1719.43); (2) Bull vs. Bear Period Forecast: Expected Bull Window = 1 to 3 Trading Sessions (Short Relief Bounce Only) | Expected Bear Risk Window = 4 to 8 Trading Sessions (1–1.5 Weeks Corrective Pressure); (3) Google News Pulse: 3 Bullish / 0 Bearish / 2 Neutral headlines tracked; (4) Final Directive [MODERATE BEARISH — SELL ON RISE / REDUCE]: Avoid fresh longs during 4 to 8 Trading Sessions (1–1.5 Weeks Corrective Pressure) below VWAP ₹1719.43 / R1 ₹1736.36; breakdown below S1 ₹1697.86 targets S2 ₹1680.93 and 5D Low ₹1699.40.",
+      "judge_verdict_reasoning": "⚖️ COURTROOM RULING (🐻 AGENT 2 (BEAR) WINS THE DEBATE | Bull Score: 36/100 vs. Bear Score: 64/100): After hearing Agent 1 (Bull) and Agent 2 (Bear) cross-examine the official NSE dataset and Google News references for PI INDUSTRIES LTD (PIIND) as of 2026-11-13, the Judge rules: (1) Price & 5D History: Close ₹1714.80 (1D -1.46%, 5D -1.16%, 1 Bull Days vs 4 Bear Days, 32% intraday candle close vs VWAP ₹1719.43); (2) Bull vs. Bear Period Forecast: Expected Bull Window = 1 to 3 Trading Sessions (Short Relief Bounce Only) | Expected Bear Risk Window = 4 to 8 Trading Sessions (1–1.5 Weeks Corrective Pressure); (3) Google News Pulse: 2 Bullish / 0 Bearish / 3 Neutral headlines tracked; (4) Final Directive [MODERATE BEARISH — SELL ON RISE / REDUCE]: Avoid fresh longs during 4 to 8 Trading Sessions (1–1.5 Weeks Corrective Pressure) below VWAP ₹1719.43 / R1 ₹1736.36; breakdown below S1 ₹1697.86 targets S2 ₹1680.93 and 5D Low ₹1699.40.",
       "trade_levels": {
         "latest_date": "2026-11-13",
         "open": 1740.2,
@@ -7531,7 +7531,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
       "added_at": "2026-11-15T06:18:33.537762+00:00",
-      "updated_at": "2026-12-11T20:06:34.903142+00:00"
+      "updated_at": "2026-12-12T06:09:15.785035+00:00"
     },
     {
       "security_key": "NSE:id:INE294Z01018",
@@ -7540,7 +7540,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
       "added_at": "2026-11-15T06:18:34.077343+00:00",
-      "updated_at": "2026-12-11T20:06:34.905686+00:00"
+      "updated_at": "2026-12-12T06:09:15.787590+00:00"
     },
     {
       "security_key": "NSE:id:INE702C01027",
@@ -7549,7 +7549,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=78/100)",
       "added_at": "2026-11-24T14:26:36.214175+00:00",
-      "updated_at": "2026-12-11T20:06:35.263436+00:00"
+      "updated_at": "2026-12-12T06:09:16.074042+00:00"
     },
     {
       "security_key": "NSE:id:INE713T01028",
@@ -7558,7 +7558,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
       "added_at": "2026-11-15T06:18:33.918561+00:00",
-      "updated_at": "2026-12-11T20:06:35.265777+00:00"
+      "updated_at": "2026-12-12T06:09:16.077770+00:00"
     },
     {
       "security_key": "NSE:id:INE885A01032",
@@ -7567,7 +7567,7 @@
       "added_by": "user",
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=62/100)",
       "added_at": "2026-11-15T05:55:01.910436+00:00",
-      "updated_at": "2026-12-11T20:06:35.268132+00:00"
+      "updated_at": "2026-12-12T06:09:16.080403+00:00"
     },
     {
       "security_key": "NSE:id:INE296A01032",
@@ -7576,7 +7576,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=89/100)",
       "added_at": "2026-11-18T13:07:06.479367+00:00",
-      "updated_at": "2026-12-11T20:06:35.596215+00:00"
+      "updated_at": "2026-12-12T06:09:16.361240+00:00"
     },
     {
       "security_key": "NSE:id:INE618N01022",
@@ -7585,7 +7585,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=66/100)",
       "added_at": "2026-11-18T13:07:08.378654+00:00",
-      "updated_at": "2026-12-11T20:06:35.834894+00:00"
+      "updated_at": "2026-12-12T06:09:16.595482+00:00"
     },
     {
       "security_key": "NSE:id:INE213C01025",
@@ -7594,7 +7594,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=73/100)",
       "added_at": "2026-12-11T12:48:28.178971+00:00",
-      "updated_at": "2026-12-11T20:06:36.114702+00:00"
+      "updated_at": "2026-12-12T06:09:16.934727+00:00"
     },
     {
       "security_key": "NSE:id:INE258A01024",
@@ -7603,7 +7603,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=68/100)",
       "added_at": "2026-11-29T06:35:30.402872+00:00",
-      "updated_at": "2026-12-11T20:06:36.533249+00:00"
+      "updated_at": "2026-12-12T06:09:17.282196+00:00"
     },
     {
       "security_key": "NSE:id:INE465A01025",
@@ -7612,16 +7612,16 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=55/100)",
       "added_at": "2026-12-08T13:14:54.788037+00:00",
-      "updated_at": "2026-12-11T20:06:36.848799+00:00"
+      "updated_at": "2026-12-12T06:09:17.563749+00:00"
     },
     {
       "security_key": "NSE:id:INE397D01024",
       "symbol": "BHARTIARTL",
       "company_name": "BHARTI AIRTEL LIMITED",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=60/100)",
+      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=63/100)",
       "added_at": "2026-11-16T14:36:28.175348+00:00",
-      "updated_at": "2026-12-11T20:06:37.220081+00:00"
+      "updated_at": "2026-12-12T06:09:17.858664+00:00"
     },
     {
       "security_key": "NSE:id:INE0ZCQ01019",
@@ -7630,7 +7630,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
       "added_at": "2026-11-15T06:18:33.777784+00:00",
-      "updated_at": "2026-12-11T20:06:37.222307+00:00"
+      "updated_at": "2026-12-12T06:09:17.860742+00:00"
     },
     {
       "security_key": "NSE:id:INE0R4Z01018",
@@ -7639,7 +7639,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=76/100)",
       "added_at": "2026-11-25T16:05:52.679380+00:00",
-      "updated_at": "2026-12-11T20:06:37.460873+00:00"
+      "updated_at": "2026-12-12T06:09:18.073793+00:00"
     },
     {
       "security_key": "NSE:id:INE118H01025",
@@ -7648,7 +7648,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=88/100)",
       "added_at": "2026-11-18T13:07:03.061588+00:00",
-      "updated_at": "2026-12-11T20:06:37.753083+00:00"
+      "updated_at": "2026-12-12T06:09:18.373744+00:00"
     },
     {
       "security_key": "NSE:id:INE120A01034",
@@ -7657,7 +7657,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=66/100)",
       "added_at": "2026-12-11T12:48:29.487266+00:00",
-      "updated_at": "2026-12-11T20:06:38.036635+00:00"
+      "updated_at": "2026-12-12T06:09:18.670257+00:00"
     },
     {
       "security_key": "NSE:id:INE0IX101010",
@@ -7666,7 +7666,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=90/100)",
       "added_at": "2026-12-08T13:14:53.968838+00:00",
-      "updated_at": "2026-12-11T20:06:38.368831+00:00"
+      "updated_at": "2026-12-12T06:09:18.972009+00:00"
     },
     {
       "security_key": "NSE:id:INE385W01011",
@@ -7675,16 +7675,16 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=76/100)",
       "added_at": "2026-11-16T14:36:35.411963+00:00",
-      "updated_at": "2026-12-11T20:06:38.590771+00:00"
+      "updated_at": "2026-12-12T06:09:19.202206+00:00"
     },
     {
       "security_key": "NSE:id:INE726L01027",
       "symbol": "DELPHIFX",
       "company_name": "DELPHI WORLD MONEY LTD",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=87/100)",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=90/100)",
       "added_at": "2026-11-16T14:36:34.007471+00:00",
-      "updated_at": "2026-12-11T20:06:38.854988+00:00"
+      "updated_at": "2026-12-12T06:09:19.425263+00:00"
     },
     {
       "security_key": "NSE:id:INE124G01033",
@@ -7693,7 +7693,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=79/100)",
       "added_at": "2026-11-30T15:07:31.106304+00:00",
-      "updated_at": "2026-12-11T20:06:39.162969+00:00"
+      "updated_at": "2026-12-12T06:09:19.767437+00:00"
     },
     {
       "security_key": "NSE:id:INE066A01021",
@@ -7702,7 +7702,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=71/100)",
       "added_at": "2026-11-16T14:36:31.521835+00:00",
-      "updated_at": "2026-12-11T20:06:39.563239+00:00"
+      "updated_at": "2026-12-12T06:09:20.079755+00:00"
     },
     {
       "security_key": "NSE:id:INE0R9I01021",
@@ -7711,7 +7711,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=83/100)",
       "added_at": "2026-12-03T13:53:01.047307+00:00",
-      "updated_at": "2026-12-11T20:06:39.815808+00:00"
+      "updated_at": "2026-12-12T06:09:20.326407+00:00"
     },
     {
       "security_key": "NSE:id:INE0RHD01013",
@@ -7720,7 +7720,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=60/100)",
       "added_at": "2026-11-20T15:40:45.118680+00:00",
-      "updated_at": "2026-12-11T20:06:40.057454+00:00"
+      "updated_at": "2026-12-12T06:09:20.558207+00:00"
     },
     {
       "security_key": "NSE:id:INE705X01026",
@@ -7729,16 +7729,16 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=61/100)",
       "added_at": "2026-11-29T06:35:33.714386+00:00",
-      "updated_at": "2026-12-11T20:06:40.292534+00:00"
+      "updated_at": "2026-12-12T06:09:20.773700+00:00"
     },
     {
       "security_key": "NSE:id:INE0HOQ01053",
       "symbol": "GROWW",
       "company_name": "BILLIONBRAINS GARAGE VN L",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=80/100)",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=77/100)",
       "added_at": "2026-11-19T12:37:17.192621+00:00",
-      "updated_at": "2026-12-11T20:06:40.520926+00:00"
+      "updated_at": "2026-12-12T06:09:21.039674+00:00"
     },
     {
       "security_key": "NSE:id:INE236A01020",
@@ -7747,7 +7747,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=69/100)",
       "added_at": "2026-11-24T14:26:40.206073+00:00",
-      "updated_at": "2026-12-11T20:06:40.839813+00:00"
+      "updated_at": "2026-12-12T06:09:21.317230+00:00"
     },
     {
       "security_key": "NSE:id:INE040A01034",
@@ -7756,7 +7756,7 @@
       "added_by": "user",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=70/100)",
       "added_at": "2026-11-14T17:13:54.108257+00:00",
-      "updated_at": "2026-12-11T20:06:40.842026+00:00"
+      "updated_at": "2026-12-12T06:09:21.319396+00:00"
     },
     {
       "security_key": "NSE:id:INE1B7I01014",
@@ -7765,16 +7765,16 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=69/100)",
       "added_at": "2026-11-16T14:36:34.749970+00:00",
-      "updated_at": "2026-12-11T20:06:41.167494+00:00"
+      "updated_at": "2026-12-12T06:09:21.608078+00:00"
     },
     {
       "security_key": "NSE:id:INE0ECP01024",
       "symbol": "HMAAGRO",
       "company_name": "HMA AGRO INDUSTRIES LTD",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=65/100)",
+      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=62/100)",
       "added_at": "2026-11-20T15:40:41.211884+00:00",
-      "updated_at": "2026-12-11T20:06:41.436819+00:00"
+      "updated_at": "2026-12-12T06:09:21.868782+00:00"
     },
     {
       "security_key": "NSE:id:INE495S01016",
@@ -7783,7 +7783,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=62/100)",
       "added_at": "2026-12-11T12:48:28.859090+00:00",
-      "updated_at": "2026-12-11T20:06:41.810343+00:00"
+      "updated_at": "2026-12-12T06:09:22.159017+00:00"
     },
     {
       "security_key": "NSE:id:INE090A01021",
@@ -7792,7 +7792,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=72/100)",
       "added_at": "2026-11-15T06:18:33.603556+00:00",
-      "updated_at": "2026-12-11T20:06:41.812619+00:00"
+      "updated_at": "2026-12-12T06:09:22.161194+00:00"
     },
     {
       "security_key": "NSE:id:INE0RRU20024",
@@ -7810,7 +7810,7 @@
       "added_by": "user",
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=61/100)",
       "added_at": "2026-11-15T06:19:28.248515+00:00",
-      "updated_at": "2026-12-11T20:06:41.814875+00:00"
+      "updated_at": "2026-12-12T06:09:22.163282+00:00"
     },
     {
       "security_key": "NSE:id:INE009A01021",
@@ -7826,9 +7826,9 @@
       "symbol": "IREDA",
       "company_name": "INDIAN RENEWABLE ENERGY",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=67/100)",
+      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=64/100)",
       "added_at": "2026-11-19T12:37:18.609886+00:00",
-      "updated_at": "2026-12-11T20:06:42.274766+00:00"
+      "updated_at": "2026-12-12T06:09:22.491254+00:00"
     },
     {
       "security_key": "NSE:id:INE154A01025",
@@ -7837,7 +7837,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=65/100)",
       "added_at": "2026-11-16T14:36:30.323053+00:00",
-      "updated_at": "2026-12-11T20:06:42.735943+00:00"
+      "updated_at": "2026-12-12T06:09:22.909373+00:00"
     },
     {
       "security_key": "NSE:id:INE209L01016",
@@ -7855,7 +7855,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=68/100)",
       "added_at": "2026-11-15T06:18:33.857328+00:00",
-      "updated_at": "2026-12-11T20:06:43.031536+00:00"
+      "updated_at": "2026-12-12T06:09:23.227536+00:00"
     },
     {
       "security_key": "NSE:id:INE918Z01012",
@@ -7864,7 +7864,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=63/100)",
       "added_at": "2026-11-16T14:36:25.432073+00:00",
-      "updated_at": "2026-12-11T20:06:43.446220+00:00"
+      "updated_at": "2026-12-12T06:09:23.606517+00:00"
     },
     {
       "security_key": "NSE:id:INE237A01036",
@@ -7873,7 +7873,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=70/100)",
       "added_at": "2026-11-18T13:07:05.352839+00:00",
-      "updated_at": "2026-12-11T20:06:43.916018+00:00"
+      "updated_at": "2026-12-12T06:09:23.967176+00:00"
     },
     {
       "security_key": "NSE:id:INE947Q01028",
@@ -7882,16 +7882,16 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=74/100)",
       "added_at": "2026-11-16T14:36:29.192880+00:00",
-      "updated_at": "2026-12-11T20:06:44.195799+00:00"
+      "updated_at": "2026-12-12T06:09:24.254224+00:00"
     },
     {
       "security_key": "NSE:id:INE956O01016",
       "symbol": "LENSKART",
       "company_name": "LENSKART SOLUTIONS LTD",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=57/100)",
+      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=60/100)",
       "added_at": "2026-11-30T15:07:29.753519+00:00",
-      "updated_at": "2026-12-11T20:06:44.644744+00:00"
+      "updated_at": "2026-12-12T06:09:24.683991+00:00"
     },
     {
       "security_key": "NSE:id:INE018A01030",
@@ -7900,7 +7900,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (NEUTRAL / HOLD — WATCH BREAKOUT, Bull Score=52/100)",
       "added_at": "2026-11-14T17:16:01.931454+00:00",
-      "updated_at": "2026-12-11T20:06:34.898425+00:00"
+      "updated_at": "2026-12-12T06:09:15.779517+00:00"
     },
     {
       "security_key": "NSE:id:INE585B01010",
@@ -7909,7 +7909,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=56/100)",
       "added_at": "2026-11-19T12:37:15.175902+00:00",
-      "updated_at": "2026-12-11T20:06:45.463863+00:00"
+      "updated_at": "2026-12-12T06:09:25.109333+00:00"
     },
     {
       "security_key": "NSE:id:INE0ECC01022",
@@ -7918,7 +7918,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=66/100)",
       "added_at": "2026-11-18T13:07:09.525854+00:00",
-      "updated_at": "2026-12-11T20:06:45.686716+00:00"
+      "updated_at": "2026-12-12T06:09:25.326689+00:00"
     },
     {
       "security_key": "NSE:id:INE0VDM01015",
@@ -7927,7 +7927,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
       "added_at": "2026-11-30T15:07:25.496917+00:00",
-      "updated_at": "2026-12-11T20:06:46.082557+00:00"
+      "updated_at": "2026-12-12T06:09:25.694499+00:00"
     },
     {
       "security_key": "NSE:id:INE255X01014",
@@ -7936,7 +7936,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
       "added_at": "2026-11-15T06:18:34.016953+00:00",
-      "updated_at": "2026-12-11T20:06:46.084768+00:00"
+      "updated_at": "2026-12-12T06:09:25.696643+00:00"
     },
     {
       "security_key": "NSE:id:INE0OUT01027",
@@ -7945,7 +7945,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=61/100)",
       "added_at": "2026-11-18T13:07:10.273604+00:00",
-      "updated_at": "2026-12-11T20:06:46.376842+00:00"
+      "updated_at": "2026-12-12T06:09:25.978345+00:00"
     },
     {
       "security_key": "NSE:id:INE982J01020",
@@ -7954,7 +7954,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=89/100)",
       "added_at": "2026-11-19T12:37:13.940985+00:00",
-      "updated_at": "2026-12-11T20:06:46.800938+00:00"
+      "updated_at": "2026-12-12T06:09:26.314416+00:00"
     },
     {
       "security_key": "NSE:id:INE418E01018",
@@ -7963,7 +7963,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
       "added_at": "2026-11-24T14:26:41.431415+00:00",
-      "updated_at": "2026-12-11T20:06:47.063068+00:00"
+      "updated_at": "2026-12-12T06:09:26.531969+00:00"
     },
     {
       "security_key": "NSE:id:INE07Y701011",
@@ -7972,7 +7972,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
       "added_at": "2026-11-15T06:18:33.441886+00:00",
-      "updated_at": "2026-12-11T20:06:47.065361+00:00"
+      "updated_at": "2026-12-12T06:09:26.534173+00:00"
     },
     {
       "security_key": "NSE:id:INE002A01018",
@@ -7981,7 +7981,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=67/100)",
       "added_at": "2026-11-14T17:16:01.912899+00:00",
-      "updated_at": "2026-12-11T20:06:34.896137+00:00"
+      "updated_at": "2026-12-12T06:09:15.776413+00:00"
     },
     {
       "security_key": "NSE:id:INE062A01020",
@@ -7990,7 +7990,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=70/100)",
       "added_at": "2026-11-15T06:18:33.715976+00:00",
-      "updated_at": "2026-12-11T20:06:47.067505+00:00"
+      "updated_at": "2026-12-12T06:09:26.536252+00:00"
     },
     {
       "security_key": "NSE:id:INE385F01024",
@@ -7999,7 +7999,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
       "added_at": "2026-11-25T16:05:53.233379+00:00",
-      "updated_at": "2026-12-11T20:06:47.327927+00:00"
+      "updated_at": "2026-12-12T06:09:26.794880+00:00"
     },
     {
       "security_key": "NSE:id:INE0SN801015",
@@ -8008,7 +8008,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=82/100)",
       "added_at": "2026-12-03T13:52:58.962916+00:00",
-      "updated_at": "2026-12-11T20:06:47.788599+00:00"
+      "updated_at": "2026-12-12T06:09:27.081717+00:00"
     },
     {
       "security_key": "NSE:id:INE260E01014",
@@ -8017,7 +8017,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=79/100)",
       "added_at": "2026-12-11T12:48:31.279005+00:00",
-      "updated_at": "2026-12-11T20:06:48.102640+00:00"
+      "updated_at": "2026-12-12T06:09:27.310004+00:00"
     },
     {
       "security_key": "NSE:id:INE0RYR01018",
@@ -8026,7 +8026,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
       "added_at": "2026-11-16T14:36:36.344109+00:00",
-      "updated_at": "2026-12-11T20:06:48.405902+00:00"
+      "updated_at": "2026-12-12T06:09:27.538630+00:00"
     },
     {
       "security_key": "NSE:id:INE467B01029",
@@ -8035,7 +8035,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BEARISH — AVOID / EXIT, Bull Score=18/100)",
       "added_at": "2026-11-14T17:16:01.951627+00:00",
-      "updated_at": "2026-12-11T20:06:34.900779+00:00"
+      "updated_at": "2026-12-12T06:09:15.782343+00:00"
     },
     {
       "security_key": "NSE:id:INE419M01035",
@@ -8044,7 +8044,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=73/100)",
       "added_at": "2026-11-15T06:18:33.367280+00:00",
-      "updated_at": "2026-12-11T20:06:48.408392+00:00"
+      "updated_at": "2026-12-12T06:09:27.540721+00:00"
     },
     {
       "security_key": "NSE:id:INE014B01011",
@@ -8053,7 +8053,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=87/100)",
       "added_at": "2026-12-08T13:14:59.873278+00:00",
-      "updated_at": "2026-12-11T20:06:48.660254+00:00"
+      "updated_at": "2026-12-12T06:09:27.759913+00:00"
     },
     {
       "security_key": "NSE:id:INE152A01029",
@@ -8062,7 +8062,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=75/100)",
       "added_at": "2026-12-03T13:52:54.991853+00:00",
-      "updated_at": "2026-12-11T20:06:48.989503+00:00"
+      "updated_at": "2026-12-12T06:09:28.068464+00:00"
     },
     {
       "security_key": "NSE:id:INE332A01027",
@@ -8071,7 +8071,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
       "added_at": "2026-11-25T16:05:50.276882+00:00",
-      "updated_at": "2026-12-11T20:06:49.302810+00:00"
+      "updated_at": "2026-12-12T06:09:28.365759+00:00"
     },
     {
       "security_key": "NSE:id:INE0Q0M01015",
@@ -8080,7 +8080,7 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=60/100)",
       "added_at": "2026-11-19T12:37:19.693653+00:00",
-      "updated_at": "2026-12-11T20:06:49.577190+00:00"
+      "updated_at": "2026-12-12T06:09:28.610368+00:00"
     },
     {
       "security_key": "NSE:id:INE0OWX01025",
