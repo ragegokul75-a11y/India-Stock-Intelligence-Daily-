@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:20:44.638748+00:00",
+  "updated_at": "2026-12-16T14:20:44.668326+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE371P01015",
@@ -121,11 +121,11 @@
     {
       "security_key": "NSE:id:INE118H01025",
       "symbol": "BSE",
-      "company_name": "BSE Limited",
+      "company_name": "BSE LIMITED",
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=85/100)",
       "added_at": "2026-11-18T13:07:03.061588+00:00",
-      "updated_at": "2026-12-11T12:48:44.121067+00:00"
+      "updated_at": "2026-12-16T14:20:44.668326+00:00"
     },
     {
       "security_key": "NSE:id:INE120A01034",
