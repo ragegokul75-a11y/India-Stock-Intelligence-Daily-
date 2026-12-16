@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:20:45.905912+00:00",
+  "updated_at": "2026-12-16T14:20:47.799510+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE371P01015",
@@ -256,20 +256,20 @@
     {
       "security_key": "NSE:id:INE495S01016",
       "symbol": "HPL",
-      "company_name": "HPL Electric & Power Limited",
+      "company_name": "HPL ELECTRIC & POWER LTD",
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=62/100)",
       "added_at": "2026-12-11T12:48:28.859090+00:00",
-      "updated_at": "2026-12-11T12:48:47.622400+00:00"
+      "updated_at": "2026-12-16T14:20:47.119459+00:00"
     },
     {
       "security_key": "NSE:id:INE090A01021",
       "symbol": "ICICIBANK",
-      "company_name": "ICICI Bank Limited",
+      "company_name": "ICICI BANK LTD.",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=78/100)",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=72/100)",
       "added_at": "2026-11-15T06:18:33.603556+00:00",
-      "updated_at": "2026-12-11T12:48:45.136876+00:00"
+      "updated_at": "2026-12-16T14:20:47.183086+00:00"
     },
     {
       "security_key": "NSE:id:INE0RRU20024",
@@ -283,11 +283,11 @@
     {
       "security_key": "NSE:id:INE562A01011",
       "symbol": "INDIANB",
-      "company_name": "Indian Bank",
+      "company_name": "INDIAN BANK",
       "added_by": "user",
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=58/100)",
       "added_at": "2026-11-15T06:19:28.248515+00:00",
-      "updated_at": "2026-12-11T12:48:45.187081+00:00"
+      "updated_at": "2026-12-16T14:20:47.298726+00:00"
     },
     {
       "security_key": "NSE:id:INE009A01021",
@@ -301,74 +301,74 @@
     {
       "security_key": "NSE:id:INE202E01016",
       "symbol": "IREDA",
-      "company_name": "Indian Renewable Energy Development Agency Limited",
+      "company_name": "INDIAN RENEWABLE ENERGY",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=61/100)",
+      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=64/100)",
       "added_at": "2026-11-19T12:37:18.609886+00:00",
-      "updated_at": "2026-12-11T12:48:45.248185+00:00"
+      "updated_at": "2026-12-16T14:20:47.364527+00:00"
     },
     {
       "security_key": "NSE:id:INE154A01025",
       "symbol": "ITC",
-      "company_name": "ITC Limited",
+      "company_name": "ITC LTD",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=74/100)",
+      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=65/100)",
       "added_at": "2026-11-16T14:36:30.323053+00:00",
-      "updated_at": "2026-12-11T12:48:45.280557+00:00"
+      "updated_at": "2026-12-16T14:20:47.426463+00:00"
     },
     {
       "security_key": "NSE:id:INE209L01016",
       "symbol": "JWL",
-      "company_name": "Jupiter Wagons Limited",
+      "company_name": "JUPITER WAGONS LIMITED",
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=56/100)",
       "added_at": "2026-11-25T16:05:51.417787+00:00",
-      "updated_at": "2026-12-11T12:48:45.320658+00:00"
+      "updated_at": "2026-12-16T14:20:47.465053+00:00"
     },
     {
       "security_key": "NSE:id:INE303R01014",
       "symbol": "KALYANKJIL",
-      "company_name": "Kalyan Jewellers India Limited",
+      "company_name": "KALYAN JEWELLERS IND LTD",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=65/100)",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=71/100)",
       "added_at": "2026-11-15T06:18:33.857328+00:00",
-      "updated_at": "2026-12-11T12:48:45.354250+00:00"
+      "updated_at": "2026-12-16T14:20:47.506558+00:00"
     },
     {
       "security_key": "NSE:id:INE918Z01012",
       "symbol": "KAYNES",
-      "company_name": "Kaynes Technology India Limited",
+      "company_name": "KAYNES TECHNOLOGY IND LTD",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=60/100)",
+      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=63/100)",
       "added_at": "2026-11-16T14:36:25.432073+00:00",
-      "updated_at": "2026-12-11T12:48:45.439642+00:00"
+      "updated_at": "2026-12-16T14:20:47.557689+00:00"
     },
     {
       "security_key": "NSE:id:INE237A01036",
       "symbol": "KOTAKBANK",
-      "company_name": "Kotak Mahindra Bank Limited",
+      "company_name": "KOTAK MAHINDRA BANK LTD",
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=70/100)",
       "added_at": "2026-11-18T13:07:05.352839+00:00",
-      "updated_at": "2026-12-11T12:48:45.689739+00:00"
+      "updated_at": "2026-12-16T14:20:47.587167+00:00"
     },
     {
       "security_key": "NSE:id:INE947Q01028",
       "symbol": "LAURUSLABS",
-      "company_name": "Laurus Labs Limited",
+      "company_name": "LAURUS LABS LIMITED",
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=74/100)",
       "added_at": "2026-11-16T14:36:29.192880+00:00",
-      "updated_at": "2026-12-11T12:48:45.863112+00:00"
+      "updated_at": "2026-12-16T14:20:47.631926+00:00"
     },
     {
       "security_key": "NSE:id:INE956O01016",
       "symbol": "LENSKART",
-      "company_name": "Lenskart Solutions Limited",
+      "company_name": "LENSKART SOLUTIONS LTD",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=57/100)",
+      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=63/100)",
       "added_at": "2026-11-30T15:07:29.753519+00:00",
-      "updated_at": "2026-12-11T12:48:45.915292+00:00"
+      "updated_at": "2026-12-16T14:20:47.673032+00:00"
     },
     {
       "security_key": "NSE:id:INE018A01030",
@@ -395,16 +395,16 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=66/100)",
       "added_at": "2026-11-18T13:07:09.525854+00:00",
-      "updated_at": "2026-12-11T12:48:45.958327+00:00"
+      "updated_at": "2026-12-16T14:20:47.734974+00:00"
     },
     {
       "security_key": "NSE:id:INE0VDM01015",
       "symbol": "MEESHO",
-      "company_name": "Meesho Limited",
+      "company_name": "MEESHO LIMITED",
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
       "added_at": "2026-11-30T15:07:25.496917+00:00",
-      "updated_at": "2026-12-11T12:48:46.020388+00:00"
+      "updated_at": "2026-12-16T14:20:47.799510+00:00"
     },
     {
       "security_key": "NSE:id:INE255X01014",
