@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:20:49.573309+00:00",
+  "updated_at": "2026-12-16T14:20:50.006016+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE371P01015",
@@ -207,6 +207,15 @@
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=61/100)",
       "added_at": "2026-11-29T06:35:33.714386+00:00",
       "updated_at": "2026-12-16T14:20:45.745905+00:00"
+    },
+    {
+      "security_key": "NSE:id:INE926B01016",
+      "symbol": "GRANDOAK",
+      "company_name": "GRAND OAK CANYONS DIST L",
+      "added_by": "independent_judge",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
+      "added_at": "2026-12-16T14:20:50.006016+00:00",
+      "updated_at": "2026-12-16T14:20:50.006016+00:00"
     },
     {
       "security_key": "NSE:id:INE0HOQ01053",
