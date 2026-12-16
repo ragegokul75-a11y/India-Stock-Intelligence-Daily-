@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:20:49.005977+00:00",
+  "updated_at": "2026-12-16T14:20:49.573309+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE371P01015",
@@ -378,6 +378,15 @@
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=55/100)",
       "added_at": "2026-11-14T17:16:01.931454+00:00",
       "updated_at": "2026-12-16T14:20:43.379085+00:00"
+    },
+    {
+      "security_key": "NSE:id:INE457A01014",
+      "symbol": "MAHABANK",
+      "company_name": "BANK OF MAHARASHTRA",
+      "added_by": "independent_judge",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=90/100)",
+      "added_at": "2026-12-16T14:20:49.573309+00:00",
+      "updated_at": "2026-12-16T14:20:49.573309+00:00"
     },
     {
       "security_key": "NSE:id:INE585B01010",
