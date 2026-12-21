@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T14:06:56.976091+00:00",
+  "updated_at": "2026-12-21T14:07:00.075885+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE371P01015",
@@ -441,6 +441,15 @@
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
       "added_at": "2026-11-15T06:18:34.016953+00:00",
       "updated_at": "2026-12-21T14:06:53.188342+00:00"
+    },
+    {
+      "security_key": "NSE:id:INE418L01047",
+      "symbol": "NAZARA",
+      "company_name": "NAZARA TECHNOLOGIES LTD",
+      "added_by": "independent_judge",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=89/100)",
+      "added_at": "2026-12-21T14:07:00.075885+00:00",
+      "updated_at": "2026-12-21T14:07:00.075885+00:00"
     },
     {
       "security_key": "NSE:id:INE0OUT01027",
