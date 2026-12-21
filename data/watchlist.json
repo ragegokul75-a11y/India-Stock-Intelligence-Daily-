@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T14:07:02.725781+00:00",
+  "updated_at": "2026-12-21T14:07:03.747649+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE371P01015",
@@ -612,6 +612,15 @@
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
       "added_at": "2026-11-15T06:18:34.167275+00:00",
       "updated_at": "2026-12-21T14:06:56.976091+00:00"
+    },
+    {
+      "security_key": "NSE:id:INE623Y01011",
+      "symbol": "WTICAB",
+      "company_name": "WISE TRAVEL INDIA LIMITED",
+      "added_by": "independent_judge",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=80/100)",
+      "added_at": "2026-12-21T14:07:03.747649+00:00",
+      "updated_at": "2026-12-21T14:07:03.747649+00:00"
     }
   ]
 }
