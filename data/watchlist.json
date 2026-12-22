@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T14:37:51.349938+00:00",
+  "updated_at": "2026-12-22T14:37:52.382716+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE371P01015",
@@ -513,6 +513,15 @@
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=64/100)",
       "added_at": "2026-11-15T06:18:33.715976+00:00",
       "updated_at": "2026-12-22T14:37:49.474862+00:00"
+    },
+    {
+      "security_key": "NSE:id:INE109A01011",
+      "symbol": "SCI",
+      "company_name": "SHIPPING CORP OF INDIA LT",
+      "added_by": "independent_judge",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=76/100)",
+      "added_at": "2026-12-22T14:37:52.382716+00:00",
+      "updated_at": "2026-12-22T14:37:52.382716+00:00"
     },
     {
       "security_key": "NSE:id:INE385F01024",
