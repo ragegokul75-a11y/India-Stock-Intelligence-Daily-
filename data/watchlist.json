@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-22T14:37:56.222505+00:00",
+  "updated_at": "2026-12-22T14:37:57.083519+00:00",
   "items": [
+    {
+      "security_key": "NSE:id:INE976R01033",
+      "symbol": "AGIIL",
+      "company_name": "AGI INFRA LIMITED",
+      "added_by": "independent_judge",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
+      "added_at": "2026-12-22T14:37:57.083519+00:00",
+      "updated_at": "2026-12-22T14:37:57.083519+00:00"
+    },
     {
       "security_key": "NSE:id:INE371P01015",
       "symbol": "AMBER",
