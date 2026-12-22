@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T14:37:52.382716+00:00",
+  "updated_at": "2026-12-22T14:37:53.780664+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE371P01015",
@@ -603,6 +603,15 @@
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=91/100)",
       "added_at": "2026-11-25T16:05:50.276882+00:00",
       "updated_at": "2026-12-22T14:37:50.669367+00:00"
+    },
+    {
+      "security_key": "NSE:id:INE0LDG01026",
+      "symbol": "TONBO",
+      "company_name": "TONBO IMAGING INDIA LTD",
+      "added_by": "independent_judge",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=82/100)",
+      "added_at": "2026-12-22T14:37:53.778647+00:00",
+      "updated_at": "2026-12-22T14:37:53.778647+00:00"
     },
     {
       "security_key": "NSE:id:INE0Q0M01015",
