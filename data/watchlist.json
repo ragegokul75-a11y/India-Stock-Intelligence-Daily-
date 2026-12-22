@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T14:37:53.780664+00:00",
+  "updated_at": "2026-12-22T14:37:56.222505+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE371P01015",
@@ -558,6 +558,15 @@
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
       "added_at": "2026-11-16T14:36:36.344109+00:00",
       "updated_at": "2026-12-22T14:37:50.292358+00:00"
+    },
+    {
+      "security_key": "NSE:id:INE187D01029",
+      "symbol": "TALBROAUTO",
+      "company_name": "TALBROS AUTO. COMP. LTD",
+      "added_by": "independent_judge",
+      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=56/100)",
+      "added_at": "2026-12-22T14:37:56.222505+00:00",
+      "updated_at": "2026-12-22T14:37:56.222505+00:00"
     },
     {
       "security_key": "NSE:id:INE467B01029",
