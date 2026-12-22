@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T14:37:46.866824+00:00",
+  "updated_at": "2026-12-22T14:37:47.146300+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE371P01015",
@@ -312,9 +312,9 @@
       "symbol": "INDIANB",
       "company_name": "INDIAN BANK",
       "added_by": "user",
-      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=58/100)",
+      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=64/100)",
       "added_at": "2026-11-15T06:19:28.248515+00:00",
-      "updated_at": "2026-12-21T14:06:52.160903+00:00"
+      "updated_at": "2026-12-22T14:37:46.959533+00:00"
     },
     {
       "security_key": "NSE:id:INE009A01021",
@@ -332,16 +332,16 @@
       "added_by": "independent_judge",
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=70/100)",
       "added_at": "2026-11-19T12:37:18.609886+00:00",
-      "updated_at": "2026-12-21T14:06:52.218453+00:00"
+      "updated_at": "2026-12-22T14:37:47.080427+00:00"
     },
     {
       "security_key": "NSE:id:INE154A01025",
       "symbol": "ITC",
       "company_name": "ITC LTD",
       "added_by": "independent_judge",
-      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=74/100)",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=71/100)",
       "added_at": "2026-11-16T14:36:30.323053+00:00",
-      "updated_at": "2026-12-21T14:06:52.252559+00:00"
+      "updated_at": "2026-12-22T14:37:47.146300+00:00"
     },
     {
       "security_key": "NSE:id:INE209L01016",
