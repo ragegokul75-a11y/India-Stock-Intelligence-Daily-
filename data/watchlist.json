@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:05:36.750139+00:00",
+  "updated_at": "2026-12-23T15:05:37.753693+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE976R01033",
@@ -144,6 +144,15 @@
       "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=66/100)",
       "added_at": "2026-12-11T12:48:29.487266+00:00",
       "updated_at": "2026-12-23T15:05:32.260452+00:00"
+    },
+    {
+      "security_key": "NSE:id:INE180C01042",
+      "symbol": "CGCL",
+      "company_name": "CAPRI GLOBAL CAPITAL LTD",
+      "added_by": "independent_judge",
+      "reason": "Auto-added by Judge (MODERATE BULLISH — BUY ON DIPS, Bull Score=58/100)",
+      "added_at": "2026-12-23T15:05:37.753693+00:00",
+      "updated_at": "2026-12-23T15:05:37.753693+00:00"
     },
     {
       "security_key": "NSE:id:INE0IX101010",
