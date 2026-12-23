@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:05:43.257708+00:00",
+  "updated_at": "2026-12-23T15:05:45.705572+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE976R01033",
@@ -45,6 +45,15 @@
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=92/100)",
       "added_at": "2026-11-15T06:18:33.918561+00:00",
       "updated_at": "2026-12-23T15:05:30.765794+00:00"
+    },
+    {
+      "security_key": "NSE:id:INE0YDV01010",
+      "symbol": "ARCIIL",
+      "company_name": "ARC INSULATION & INSU LTD",
+      "added_by": "independent_judge",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=76/100)",
+      "added_at": "2026-12-23T15:05:45.705572+00:00",
+      "updated_at": "2026-12-23T15:05:45.705572+00:00"
     },
     {
       "security_key": "NSE:id:INE885A01032",
