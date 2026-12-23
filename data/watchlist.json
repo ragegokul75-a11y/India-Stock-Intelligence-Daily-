@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:05:41.003919+00:00",
+  "updated_at": "2026-12-23T15:05:43.257708+00:00",
   "items": [
     {
       "security_key": "NSE:id:INE976R01033",
@@ -369,6 +369,15 @@
       "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=74/100)",
       "added_at": "2026-11-16T14:36:30.323053+00:00",
       "updated_at": "2026-12-23T15:05:34.120345+00:00"
+    },
+    {
+      "security_key": "NSE:id:INE742C01031",
+      "symbol": "JINDRILL",
+      "company_name": "JINDAL DRILLING IND. LTD",
+      "added_by": "independent_judge",
+      "reason": "Auto-added by Judge (STRONG BULLISH — BUY / ACCUMULATE, Bull Score=73/100)",
+      "added_at": "2026-12-23T15:05:43.257708+00:00",
+      "updated_at": "2026-12-23T15:05:43.257708+00:00"
     },
     {
       "security_key": "NSE:id:INE209L01016",
